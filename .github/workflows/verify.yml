@@ -1,0 +1,14 @@
+name: Offline Docker verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build verification image
+        run: docker build -t verigate-ui:verify .
+      - name: Verify without network or API credentials
+        run: docker run --rm --network none --ipc=host verigate-ui:verify

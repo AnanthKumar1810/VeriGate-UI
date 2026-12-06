@@ -1,0 +1,11 @@
+{
+  "current_files_scanned": 582,
+  "historical_blobs_scanned": 460,
+  "credential_signature_matches": 0,
+  "method": "Pattern scan for common provider tokens and private-key headers. Bounded detection, not a universal secret guarantee.",
+  "form_character_counts": {
+    "prototype_brief": 982,
+    "technology_stack": 915
+  },
+  "pdf_bytes": 574772
+}

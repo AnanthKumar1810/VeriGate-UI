@@ -15,9 +15,13 @@ Dense 12-row tables, visible radio/highlight selection and blocking modals are i
 - Fresh local installation, locked Node dependency, offline verification CLI, static viewer, observed hard negatives, source mapping and reproducible reports.
 - Original Gemini source report recovered from connected Drive and reviewed alongside the earlier critical review and actual December 3 winners report.
 
-## Still externally blocked
+## Submission preparation update
 
-1. Participant dashboard-specific submission schema, allowed model/API restrictions, upload limits and registration status need authenticated participant access.
+The participant dashboard and official guide have now been inspected. Required form fields, public links and the 5 MB PDF cap are recorded in submission/FINAL_FORM_DRAFTS.md. Docker verification has passed with 27 tests and all 162 rendered screenshot audits. The professional technical brief, template-based deck and current release status are in submission/. The current readiness document supersedes older preparation notes. Nothing has been submitted.
+
+## External limitations
+
+1. The reviewed guide supplies no additional Track 2 data schema or model allowlist. User-specific eligibility still requires the participant's confirmation.
 2. OpenAI comparison requires replacing its expired key. This does not block the completed Gemini run.
 3. Another physical machine / cross-OS test is unavailable; only a clean local Windows setup was verified.
 

@@ -1,18 +1,20 @@
-# Blockers and remaining limits
+# Blockers and disclosed limits
+
+## Submission preparation
+
+The benchmark has no missing response slots: 432 core and 54 GUI provider responses are recorded. The dashboard has been inspected and its required fields and PDF limit are documented. Docker verification has passed. Public publication, video and final-artifact checks are tracked in submission/SUBMISSION_READINESS.md rather than inferred from the presence of files.
+
+Submission remains deliberately pending user approval. No participant form has been submitted and no receipt exists. The user must confirm the account/team eligibility and review the final materials before authorizing submission.
 
 ## External dependencies
 
-The scoped cloud/finance benchmark is now fully evaluated: 432/432 provider responses after retry, zero unresolved infrastructure failures. The original report is retrieved, manual review and clean local setup are complete. The items below are external dependencies or limits, not hidden missing benchmark slots.
+- The optional OpenAI comparison remains unavailable because its key expired. The reviewed Track 2 guide does not mandate a second model; this does not leave missing Gemini cases.
+- A fresh independent model run requires working provider access and authorized quota. API responses do not prove free-tier billing status or actual charges. No billing settings were changed.
+- No separate physical-machine test has been performed. Local clean setup and a Linux Docker run verify different environments on the same computer.
+- The reviewed guide does not state a Track 2-specific JSON schema, minimum dataset count or model allowlist. These are unspecified details, not invented requirements. Any later participant announcement must be checked before submission.
 
-- Participant dashboard access: exact upload schema/file limits, event-specific model restrictions and registration status have not been verified. Public rules at https://hack2skill.com/event/innodata were read; no submission attempted.
-- OpenAI comparison: its key returned expired_secret_key. This does not block authorized Gemini evaluation.
-- Another physical machine/cross-OS rendering: unavailable. A fresh local directory/environment is a local reproducibility test, not evidence of another machine.
-- Future provider quota/network: current slots are complete, but future independent reruns require quota. The original 311 transport failures are preserved separately. run_full.py can resume missing/transport-failed slots and stops on quota errors; no billing settings were changed.
+## Research limits
 
-## Research scope limits
+The static synthetic factory implements the agreed cloud and finance scope, including dense tables, visual selection and blocking dialogs. It does not implement monetary/MFA policy, real financial compliance, actual OCR, RL training, autonomous model actions or broad multi-model replication. The local sandbox has no external business effects.
 
-This is a static synthetic evaluation factory, not production software or an RL environment. The original six-factor console benchmark remains frozen. The separate GUI extension now implements 12-row tables, visible selection, and genuinely blocking modals in both domains, with 54/54 real Gemini responses. Amount/MFA rules, actual OCR, multi-model replication and a model-driven clicking agent remain outside this build. See SOURCE_MAPPING.md. There are no pending response slots in either evaluated set.
-
-The original Gemini report has now been retrieved and reviewed; it is no longer an access blocker. The 144 grouped examples contain 110 unique screenshot/question inputs; public exports are deduplicated and statistics account for shared-input clusters.
-
-No registration, submission, organizer integration, production-readiness or prize claim is made.
+Core coverage gaps, repeated inputs, strict-format failures and legacy policy wording remain disclosed. The small GUI result cannot establish general model reliability. The original 311 transport failures remain archived separately; successful reruns do not erase them. There is no organizer-integration, production-readiness, prize or completed-submission claim.

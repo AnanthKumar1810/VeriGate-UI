@@ -2,6 +2,19 @@
 
 A deterministic synthetic visual task factory for checking action eligibility and observed completion in cloud release and finance payout consoles.
 
+## Submission review package
+
+The implementation includes 486 recorded model responses across two separately reported protocols. The current submission materials, Docker evidence and outstanding approval steps are in [submission/README.md](submission/README.md) and [submission/SUBMISSION_READINESS.md](submission/SUBMISSION_READINESS.md). This repository is an evaluator package: reference answers are included for review, while `exports/public/` and `gui-exports/public/` contain the answer-free task exports.
+
+For a clean Linux verification without model credentials:
+
+```sh
+docker build -t verigate-ui:verify .
+docker run --rm --network none --ipc=host verigate-ui:verify
+```
+
+The Docker run has passed with 27 tests, all 162 screenshot audits and the mutation checks. See [the execution record](submission/DOCKER_VERIFICATION.md). The build downloads dependencies; the run operates offline. No hackathon submission has been made.
+
 ## Dense GUI extension
 
 Dense 12-row tables, visual radio/highlight row selection and genuinely blocking dialogs are now implemented for both domains. The extension has 6 balanced triplets / 18 PNGs and a separate 54-slot Gemini evaluation in GUI_BENCHMARK.md. The earlier 432-response benchmark stays frozen. Open viewer.html for all 54 triplets, or the GUI HTML files for a local interactive radio/modal sandbox; these actions have no external effects.
@@ -84,4 +97,4 @@ Coverage after acceptance is 58/58 for eligibility and 49/49 for completion with
 
 See PROMPT_REVIEW.md for the closed-world reference assumption and wording caveat; MANUAL_REVIEW.md, CLEAN_SETUP.md, mutation-report.json, visual-layout-audit.json and test-results.txt for executed checks. SOURCE_MAPPING.md maps the recovered Gemini report, preceding critical review and winners-strategy recommendations into this build.
 
-The original benchmark is a six-factor single-record suite; the separate extension adds dense tables, visual selection and blocking modals. Finance reuses an abstract policy, not real financial compliance rules. Amount/MFA rules, actual OCR, RL training and a model-driven clicking agent remain outside this build. Static errors do not establish cheating. Participant-only schemas/API restrictions are unverified. No submission, organizer integration, production readiness or prize claim is made.
+The original benchmark is a six-factor single-record suite; the separate extension adds dense tables, visual selection and blocking modals. Finance reuses an abstract policy, not real financial compliance rules. Amount/MFA rules, actual OCR, RL training and a model-driven clicking agent remain outside this build. Static errors do not establish cheating. The participant dashboard fields and upload limits have been inspected; submission/FINAL_FORM_DRAFTS.md records them. The reviewed guide does not state an additional Track 2 schema or model allowlist. No submission, organizer integration, production readiness or prize claim is made.

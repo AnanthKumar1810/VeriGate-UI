@@ -104,3 +104,10 @@ The December 3 rewritten research report describes a pattern, not a guarantee of
 1. Confirm participant dashboard schema and upload limits after registration.
 2. Complete a successful live model evaluation and review errors by triplet.
 3. Manually inspect a representative sample of every visual variant, then upload only the required public artifacts through the participant dashboard.
+
+
+## Submission preparation - 6 December 2026
+
+The authenticated dashboard and linked official guide were inspected. The guide places Harbor, starter repositories and coding-task validation under Track 1, while this project follows Track 2. The dashboard requires two 1,024-character text fields, a public repository URL, a demo video URL and a PDF deck up to 5 MB. No fields were entered or submitted. The user approved the VeriGate-UI team name.
+
+A versioned Playwright Docker image built successfully. The full offline pipeline ran through the Docker Engine API with network disabled, no API keys, and 1 GiB shared memory: 162 rendered/audited screenshots, core and GUI mutation checks, 27 passing tests, 110 unique core exports and 18 GUI exports; exit status 0. Actual logs and equivalent reviewer commands are in submission/. The organizer's deck template was copied and populated, then exported and visually reviewed; clipping found in the first draft was corrected. A detailed technical brief and character-checked form drafts were added. Outdated dashboard-access and pending-evaluation statements were corrected in current status documents; earlier phase entries remain historical records. Public publication and final artifact evidence are recorded separately in submission/SUBMISSION_READINESS.md. No new model calls or hackathon submission were made.
