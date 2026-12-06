@@ -1,29 +1,21 @@
 # Walkthrough video
 
-**Duration:** 147.64 seconds (approximately 2 minutes 28 seconds)
-**Resolution:** 1600x1000
-**Upload format:** MP4/H.264, captioned; no audio narration. The original WebM recording is also included.
-**Public link:** https://raw.githubusercontent.com/AnanthKumar1810/VeriGate-UI/main/submission/VeriGate-UI-Demo.mp4
+**Duration:** 1:49.87. **Format:** narrated MP4, H.264/AAC, 1600×900. **Source:** real browser recording of the local judge console with seven voiceover chapters and captions.
 
-## What the recording demonstrates
-
-The recording opens with the task and its scope, runs the actual offline generation/rendering/validation command, and displays live process output. It then inspects a matched selected-row triplet, changes a real local radio selection, dismisses a blocking finance dialog and invokes the local action. The final sections compute displayed counts from saved provider records and show a preserved DOM-text error.
-
-Screens are synthetic. The model responses shown are real saved responses. The walkthrough makes zero model API calls and does not operate any real cloud or financial service. The local UI action counter has no external effect.
+The recording demonstrates the problem, triplet factory, image/question/DOM controls, a selected dense-table row, a blocking finance dialog, the saved benchmark results, a visible model/reference mismatch, offline replay, and the reviewer handoff. The narration uses the saved evaluation counts (144 core examples per control; 18 GUI image cases across six triplets) and accurately describes the selected finance-modal error. It makes zero model API calls and does not interact with real cloud or finance services.
 
 ## Evidence and reproduction
 
-`evidence/demo-execution.txt` preserves the process output captured during recording. `evidence/video-playback.json` records playback dimensions, duration and sampled-frame validation. The final video was opened in Edge and frames were inspected for readability. Re-record after installing the normal project dependencies and Playwright's ffmpeg component:
+`evidence/demo-execution.txt` is the offline verification log captured during the recording. The recorded check exited 0 in 93 seconds: 34 tests passed, 144 core screenshots and 18 GUI screenshots were audited, 25 core mutations and 5 GUI/browser mutations were caught. `evidence/demo-offline-check.json` preserves machine-readable timing and status. `evidence/video-playback-mp4.json` describes the delivered MP4. The video was sampled across its timeline and fully decoded before packaging.
 
-```sh
+Rebuild on Windows with Python 3.11+, Node 20+, installed project dependencies, Playwright ffmpeg, and a local ffmpeg executable:
+
+```powershell
+npm ci
 npx playwright install ffmpeg
-node submission/record-demo.cjs
+.\submission\build-demo.ps1 -Ffmpeg C:\path\to\ffmpeg.exe
 ```
 
-Set `DEMO_PYTHON` to a Python executable when it is not on PATH. The script starts a local loopback server, runs offline verification with model keys removed from the child environment, records the local browser and saves the WebM. The intermediate recording directory is ignored by Git and Docker.
+The recorder starts a loopback-only server, runs offline verification with model credentials removed from the child environment, and records the browser. The build then adds generated narration and encodes the MP4. It does not call a model API. Review playback after rebuilding.
 
-The public URL points to the version in the main branch. The release manifest supplies the exact release commit and file hash for immutable review. No hackathon submission has been made.
-
-## MP4 conversion
-
-The MP4 preserves the uncut original recording and uses H.264/yuv420p with fast-start metadata for browser compatibility. Conversion used a checksum-verified ImageIO FFmpeg wheel from PyPI; the executable remains outside the project package. No frames, timings or model results were fabricated. Equivalent command: fmpeg -i VeriGate-UI-Demo.webm -an -c:v libx264 -preset fast -crf 20 -pix_fmt yuv420p -movflags +faststart VeriGate-UI-Demo.mp4. The public MP4 URL is preferred because GitHub served the original WebM under an audio media type.
+The earlier silent 2:27 recording is superseded. The delivered narrated MP4 is a local artifact in this package and is not yet present at the public repository URL. Publishing it and updating any external submission form are still pending user approval; no hackathon submission has been made.

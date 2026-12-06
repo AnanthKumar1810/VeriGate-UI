@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>VeriGate-UI | Judge Console</title>
+  <link rel="stylesheet" href="/judge_console.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="VeriGate-UI home"><span class="brand-mark">V</span><span>VeriGate<span class="brand-light">-UI</span><small>JUDGE CONSOLE</small></span></a>
+    <nav aria-label="Project links">
+      <a href="https://github.com/AnanthKumar1810/VeriGate-UI" target="_blank" rel="noreferrer">Source repo ↗</a>
+      <a href="/artifact/demo">Demo video</a>
+      <a href="/artifact/deck">Solution deck</a>
+      <a href="/artifact/brief">Technical brief</a>
+    </nav>
+    <span class="local-pill"><span></span> LOCAL · OFFLINE</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">VISUAL TASK FACTORY · REPRODUCIBLE EVIDENCE</p>
+        <h1>Review the evidence.<br><em>Replay the checks.</em></h1>
+        <p class="intro">VeriGate-UI creates matched screenshots of cloud release and finance payout consoles, then checks whether a model can tell an allowed action from a completed one. Browse real cases, compare the saved model responses, and rerun the offline checks from this page.</p>
+        <div class="hero-actions"><a class="button primary" href="#cases">Explore the cases <span>↓</span></a><button id="run-checks-top" class="button quiet">Run offline verification</button></div>
+      </div>
+      <aside class="hero-proof" aria-label="Project evidence summary">
+        <div class="proof-title"><span class="proof-icon">✓</span><span><b>Evidence package</b><small>Recorded, inspectable, replayable</small></span></div>
+        <div class="proof-grid"><div><strong id="metric-groups">—</strong><small>matched triplets</small></div><div><strong id="metric-images">—</strong><small>screenshots</small></div><div><strong id="metric-responses">—</strong><small>saved responses</small></div></div>
+        <p class="proof-note">Synthetic examples · Gemini results are historical records · no API call is made by this console.</p>
+      </aside>
+    </section>
+
+    <section class="how-strip" aria-label="How to review the project">
+      <div><span>01</span><b>Choose a case</b><small>Cloud or finance, core or GUI.</small></div>
+      <div><span>02</span><b>Compare evidence</b><small>Same question; inspect the three screen variants.</small></div>
+      <div><span>03</span><b>Verify the result</b><small>Reveal reference facts or replay the offline checks.</small></div>
+    </section>
+
+    <section class="metrics-row" aria-label="Recorded benchmark status">
+      <article><small>CORE PROTOCOL</small><b id="metric-core">—</b><span>image · DOM text · question only</span></article>
+      <article><small>DENSE GUI EXTENSION</small><b id="metric-gui">—</b><span>tables · row selection · blocking dialogs</span></article>
+      <article><small>MODEL</small><b id="metric-model">—</b><span>Responses already recorded in this release</span></article>
+      <article><small>CHECKS</small><b>34 tests · 30 mutations</b><span>162 screenshot audits in the verified run</span></article>
+    </section>
+
+    <section class="evaluation-section" aria-labelledby="evaluation-title">
+      <div class="section-heading"><div><p class="eyebrow">RECORDED MODEL RESULTS</p><h2 id="evaluation-title">Compare the three input controls</h2><p>Results are preserved from the completed Gemini runs. Accuracy across every attempt counts format failures as incorrect; parsed accuracy is shown for context. Core and GUI protocols use different questions and are reported separately.</p></div><div class="suite-toggle" role="group" aria-label="Choose evaluation protocol"><button id="show-core-metrics" class="selected" type="button">Core · 432 slots</button><button id="show-gui-metrics" type="button">GUI · 54 slots</button></div></div>
+      <div class="evaluation-table-wrap"><table class="evaluation-table"><thead><tr><th>Input given to model</th><th>Correct / attempts</th><th>Accuracy, all attempts</th><th>Accuracy, parsed only</th><th>Format failures</th><th>Infrastructure failures</th></tr></thead><tbody id="evaluation-rows"><tr><td colspan="6">Loading recorded metrics…</td></tr></tbody></table></div>
+      <p id="evaluation-footnote" class="evaluation-footnote">Core benchmark: 144 screenshots × 3 controls. Accuracy treats failed parsing as an incorrect attempt.</p>
+    </section>
+
+    <section id="cases" class="case-section">
+      <div class="section-heading"><div><p class="eyebrow">CASE EXPLORER</p><h2>Inspect a matched triplet</h2><p>Each group keeps its question fixed. The semantic screen changes one decisive fact; the nuisance screen rearranges information without changing the answer.</p></div><span id="group-count" class="count-badge">Loading cases…</span></div>
+      <div class="explorer">
+        <aside class="filters" aria-label="Filter cases">
+          <label for="track-filter">Suite</label><select id="track-filter"><option value="all">All suites</option><option value="core">Core benchmark</option><option value="gui">Dense GUI extension</option></select>
+          <label for="domain-filter">Domain</label><select id="domain-filter"><option value="all">All domains</option><option value="cloud">Cloud release</option><option value="finance">Finance payout</option></select>
+          <label for="family-filter">Case type</label><select id="family-filter"><option value="all">All case types</option></select>
+          <label for="search-filter">Find a case</label><input id="search-filter" type="search" placeholder="Search IDs or question" autocomplete="off">
+          <p class="filter-help">Use <b>Open interactive screen</b> on GUI cases to try the row selection or dismiss a blocking dialog. These are local simulations; no release or payment is sent.</p>
+          <div class="group-list-head"><b>Triplets</b><span id="visible-count"></span></div>
+          <div id="group-list" class="group-list" role="listbox" aria-label="Triplets"></div>
+        </aside>
+
+        <div class="case-workspace">
+          <div id="empty-state" class="empty-state"><div class="empty-icon">◎</div><h3>Choose a triplet to begin</h3><p>Pick a case at left to see its screenshots, question, and previously recorded model outputs.</p></div>
+          <div id="case-detail" hidden>
+            <div class="case-title-row"><div><div class="case-tags"><span id="case-domain" class="tag"></span><span id="case-family" class="tag muted"></span></div><h3 id="case-title"></h3><p id="case-question" class="question"></p></div><a id="case-interactive" class="button secondary" target="_blank" rel="noreferrer" hidden>Open interactive screen ↗</a></div>
+            <div id="variant-grid" class="variant-grid"></div>
+            <div class="reference-row"><div><b>Reference answer and visible facts</b><small>Hidden until you choose to reveal them. These are local evaluator references, not model inputs.</small></div><button id="reveal-reference" class="button secondary">Reveal reference</button></div>
+            <div id="reference-panel" class="reference-panel" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="verification" class="verify-section">
+      <div class="verify-copy"><p class="eyebrow">ONE-CLICK REPLAY</p><h2>Can a judge run it?</h2><p>Run the project’s complete offline verification from this page: deterministic regeneration, 34 unit tests, screenshot and browser interaction audits, mutation checks, and answer-free exports. The run removes model credentials from its child process and makes no network or model calls.</p><p class="fine-print">Requires the project’s Python and Node dependencies to be installed. It may refresh generated export files. It does not alter benchmark responses or submit anything.</p></div>
+      <div class="verify-card"><div class="verify-status"><span id="check-dot" class="status-dot idle"></span><div><b id="check-title">Ready to verify</b><small id="check-subtitle">Full local visual and test suite · about one minute</small></div></div><button id="run-checks" class="button primary wide">Run full offline verification</button><pre id="check-log" class="check-log" hidden aria-live="polite"></pre></div>
+    </section>
+
+    <section class="limits"><div class="limits-mark">i</div><div><b>Read the evidence with the right scope</b><p>Gemini results are saved evaluation records, not live calls from this interface. The finance screens use an abstract benchmark policy, not real financial controls. Static model answers are not autonomous actions. See the reports and technical brief for protocols, failure examples, denominators, and limitations.</p><div class="limit-links"><a href="/artifact/core-report">Core benchmark report ↗</a><a href="/artifact/gui-report">GUI benchmark report ↗</a><a href="/artifact/readme">Setup and architecture ↗</a></div></div></section>
+  </main>
+  <footer><span>VeriGate-UI · local evidence console</span><span>No organizer integration · no real payout or deployment actions</span></footer>
+  <script src="/judge_console.js" defer></script>
+</body>
+</html>

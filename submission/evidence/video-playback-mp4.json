@@ -1,10 +1,21 @@
 {
-  "duration_seconds": 147.64,
+  "duration_seconds": 109.87,
   "width": 1600,
-  "height": 1000,
-  "ready_state": 4,
-  "bytes": 6185110,
-  "sampled_frames": 7,
-  "narration": "On-screen captions; no audio narration",
+  "height": 900,
+  "container": "MP4",
+  "video_codec": "H.264",
+  "audio_codec": "AAC",
+  "audio": "narrated voiceover with captions",
+  "decoded_full_file": true,
+  "sampled_timeline_seconds": [
+    0,
+    30,
+    68,
+    105
+  ],
+  "sampled_frames_visually_reviewed": [
+    "delivered-000.png",
+    "delivered-068.png"
+  ],
   "new_model_calls": 0
 }

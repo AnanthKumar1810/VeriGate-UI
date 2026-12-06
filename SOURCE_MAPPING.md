@@ -17,6 +17,8 @@ The original “Document from Siddhu” was retrieved from the connected Google 
 | Winners report: evidence before claims | Raw responses, phase log, offline verification, public/private export and demo; no prize probability or invented performance |
 | Winners report: verifier negative tests | Mutation audit and adversarial fixtures |
 | Winners report: zero-key replay | Saved dataset, reports and run_all.py work without a model key |
+| Winners report: help a reviewer verify the claim quickly | New local judge console summarizes evidence, filters 54 triplets, compares all three recorded controls, reveals references on demand, and starts the offline verifier with no model credentials |
+| Winners report: a short, structured demonstration | Rebuilt narrated walkthrough uses a chapter strip and captions, shows actual cases, interactions, saved metrics, a concrete error, and the review path; it is targeted under three minutes rather than copying the reference demo's 5:20 runtime |
 
 ## Deliberately outside this revised build
 

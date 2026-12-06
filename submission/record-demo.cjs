@@ -1,45 +1,91 @@
-/* Records actual offline execution and browser interaction. Makes no model calls. */
-const fs=require('fs'),path=require('path'),http=require('http'),{spawn}=require('child_process');
-const {chromium}=require('playwright');
-const root=path.resolve(__dirname,'..');
-const out=path.join(__dirname,'evidence');fs.mkdirSync(out,{recursive:true});
-const esc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const controls=['image','dom_text','question_only'];
-const core=JSON.parse(fs.readFileSync(path.join(root,'full-evaluation.json'))),gui=JSON.parse(fs.readFileSync(path.join(root,'gui-dataset/evaluation.json')));
-const records=[['Core',core.records],['GUI extension',gui.records]];
-const rows=records.flatMap(([name,rs])=>controls.map(c=>{const a=rs.filter(x=>x.control===c);return `<tr><td>${name}</td><td>${c}</td><td>${a.filter(x=>x.parsed!==null&&x.parsed===x.truth).length} / ${a.length}</td><td>${a.filter(x=>x.parsed===null).length}</td></tr>`})).join('');
-const error=gui.records.find(x=>x.id==='gui-finance-modal-semantic'&&x.control==='dom_text');
-const style='body{margin:0;padding:36px;font:24px Arial;color:#17263d;background:#f3f6fb}h1{font-size:42px}h2{font-size:30px}p{max-width:1250px;line-height:1.5}td,th{padding:14px 24px;border-bottom:1px solid #bcc9d9;text-align:left}table{border-collapse:collapse;background:white}pre{white-space:pre-wrap;font:18px Consolas;line-height:1.3}';
-const pages={
- '/demo':`<style>body{margin:0;background:#14243e}header{height:88px;box-sizing:border-box;padding:15px 25px;color:white;font:24px Arial}small{display:block;margin-top:7px;font:16px Arial;color:#c7d7ec}iframe{width:100%;height:900px;border:0;background:white}</style><header><span id=caption>VeriGate-UI: automated visual task generation and model evaluation</span><small>Synthetic console screens. Real saved model responses. This walkthrough makes no model API calls.</small></header><iframe src=/intro></iframe>`,
- '/intro':`<style>${style}</style><h1>VeriGate-UI</h1><h2>Visual Task Factory / Team VeriGate-UI</h2><p>Can a multimodal model distinguish an eligible action from an observed completed outcome?</p><p>The factory generates matched cloud and finance console tasks, independently checks their reference answers, and compares image, question-only and DOM-text inputs.</p><p><b>162 grouped screenshots. 54 triplets. 486 recorded provider responses.</b></p><p>Watch actual offline verification, inspect a decisive visual change, test local selection and modal behavior, then review recorded model errors.</p>`,
- '/terminal':`<style>${style}body{background:#101c30;color:#e5edf9;padding:25px}h2{margin-top:0}pre{font-size:19px}</style><h2>Actual process output: python run_all.py --render</h2><pre id=log>Starting offline verification...</pre>`,
- '/results':`<style>${style}</style><h1>Recorded Gemini evaluation findings</h1><table><tr><th>Protocol</th><th>Input control</th><th>Correct / attempted</th><th>Format failures</th></tr>${rows}</table><p>Core: 48 triplets, 110 unique image/question inputs. GUI: 6 triplets. Read protocols separately.</p><p>Question-only lacks case facts. DOM text omits selection marks. These differences limit causal interpretation.</p><p>Current scored slots have provider response IDs. The earlier 311 transport failures remain archived separately.</p>`,
- '/error':`<style>${style}</style><h1>An inspectable model failure</h1><h2>Finance / blocking modal / DOM-text control</h2><p>Case: ${esc(error.id)}. Recorded response: <b>${esc(error.raw)}</b>. Reference: <b>${error.truth?'YES':'NO'}</b>.</p><p>The visible dialog blocks direct invocation; the deterministic browser test confirms pointer interception. This is a static prediction error, not an executed model action.</p><p>Selection-control failures can also reflect missing visual evidence. Do not generalize from these small synthetic samples.</p><h2>Reproduce without keys</h2><pre>docker build -t verigate-ui:verify .\ndocker run --rm --network none --ipc=host verigate-ui:verify</pre><p>Public repository: github.com/AnanthKumar1810/VeriGate-UI<br>Reference answers and raw evidence remain available for inspection.</p>`
-};
-const mime={'.html':'text/html','.png':'image/png','.json':'application/json','.js':'text/javascript'};
-const server=http.createServer((req,res)=>{const name=new URL(req.url,'http://localhost').pathname;if(pages[name]){res.setHeader('Content-Type','text/html');return res.end(pages[name])}
- const file=path.resolve(root,'.'+decodeURIComponent(name));if(!file.startsWith(root+path.sep)){res.statusCode=403;return res.end()}
- try{res.setHeader('Content-Type',mime[path.extname(file)]||'text/plain');res.end(fs.readFileSync(file))}catch{res.statusCode=404;res.end('Not found')}
-});
-async function main(){await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
- let browser;try{browser=await chromium.launch({channel:'msedge',headless:true})}catch{browser=await chromium.launch({headless:true})}
- const context=await browser.newContext({viewport:{width:1600,height:1000},recordVideo:{dir:path.join(out,'recording'),size:{width:1600,height:1000}}});
- const page=await context.newPage(),video=page.video();await page.goto(base+'/demo');
- const hold=ms=>new Promise(r=>setTimeout(r,ms));const stage=async(caption,url)=>{await page.locator('#caption').evaluate((e,t)=>e.textContent=t,caption);await page.locator('iframe').evaluate((e,u)=>e.src=u,base+url);await hold(500)};
- await hold(6500);await stage('1. Regenerate, render and verify: actual offline execution','/terminal');
- let log='',dirty=false;const python=process.env.DEMO_PYTHON||(process.platform==='win32'?'python':'python3');
- const child=spawn(python,['run_all.py','--render'],{cwd:root,env:{...process.env,GEMINI_API_KEY:'',OPENAI_API_KEY:''}});
- const add=x=>{log+=x.toString();dirty=true};child.stdout.on('data',add);child.stderr.on('data',add);
- const timer=setInterval(async()=>{if(!dirty)return;dirty=false;try{await page.frameLocator('iframe').locator('#log').evaluate((e,s)=>e.textContent=s,log.split('\n').slice(-29).join('\n'))}catch{}},250);
- const code=await new Promise((resolve,reject)=>{child.on('error',reject);child.on('exit',resolve)});clearInterval(timer);fs.writeFileSync(path.join(out,'demo-execution.txt'),log);if(code)throw Error('Verification failed with status '+code);
- await page.frameLocator('iframe').locator('#log').evaluate((e,s)=>e.textContent=s,log.split('\n').slice(-29).join('\n'));await hold(4500);
- await stage('2. Inspect matched triplets: identical question, one decisive change','/viewer.html');let frame=page.frameLocator('iframe');await frame.locator('#group').selectOption({label:'gui-cloud-selection'});await frame.locator('#reveal').click();await hold(8500);
- await stage('3. Select a different row: the marked record changes visibly','/gui-dataset/gui-cloud-selection-base.html');frame=page.frameLocator('iframe');await hold(4000);await frame.locator('input[aria-label="Mark REL-403"]').click();await hold(4000);await frame.locator('input[aria-label="Mark REL-407"]').click();await hold(3500);
- await stage('4. A blocking finance modal prevents direct action until dismissal','/gui-dataset/gui-finance-modal-semantic.html');frame=page.frameLocator('iframe');await hold(5000);const dialog=frame.locator('[role=dialog]');await dialog.locator('button').click();await hold(2000);await frame.locator('#primary').click();await hold(3500);
- await stage('5. Compare actual saved model responses across all three controls','/results');await hold(11000);
- await stage('6. Review an observed failure and the limits of the evidence','/error');await hold(11000);
- await context.close();const dest=path.join(__dirname,'VeriGate-UI-Demo.webm');await video.saveAs(dest);await browser.close();server.close();
- console.log(JSON.stringify({video:dest,bytes:fs.statSync(dest).size,verification_exit:code,model_calls:0}));
+/* Records a narrated, evidence-led tour of the actual local judge console. */
+const fs = require('fs');
+const path = require('path');
+const { spawn } = require('child_process');
+const { chromium } = require('playwright');
+const project = path.resolve(__dirname, '..');
+const work = process.env.DEMO_WORK || path.join(project, 'work', 'demo');
+const timing = JSON.parse(fs.readFileSync(path.join(work, 'narration-timing.json'), 'utf8'));
+const serverPort = Number(process.env.DEMO_PORT || 8766);
+const narration = JSON.parse(fs.readFileSync(path.join(__dirname, 'demo-narration.json'), 'utf8'));
+const python = process.env.DEMO_PYTHON || 'python';
+const children = [];
+let browser;
+
+function wait(ms) { return new Promise(resolve => setTimeout(resolve, ms)); }
+function overlay() {
+  return `(() => {
+    document.querySelector('#demo-overlay')?.remove();
+    const root=document.createElement('div');root.id='demo-overlay';root.innerHTML='<div class="demo-chapters"></div><div class="demo-caption"></div><div class="demo-brand">VERIGATE-UI · LOCAL EVIDENCE REVIEW</div>';
+    Object.assign(root.style,{position:'fixed',zIndex:2147483647,left:'0',right:'0',bottom:'0',height:'112px',background:'linear-gradient(90deg,rgba(10,24,44,.98),rgba(20,45,72,.96))',color:'white',fontFamily:'Arial,sans-serif',boxSizing:'border-box',padding:'12px 38px 10px',boxShadow:'0 -8px 28px rgba(0,0,0,.18)'});
+    root.querySelector('.demo-chapters').style.cssText='display:flex;gap:24px;align-items:center;height:28px;font-size:13px;letter-spacing:1.2px;color:#b7c9de';
+    root.querySelector('.demo-caption').style.cssText='font-size:21px;font-weight:600;margin-top:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis';
+    root.querySelector('.demo-brand').style.cssText='position:absolute;right:38px;bottom:12px;font-size:11px;color:#9bb4cf;letter-spacing:1.4px';document.body.append(root);
+  })()`;
 }
-main().catch(e=>{console.error(e);server.close();process.exitCode=1});
+
+async function main() {
+  fs.mkdirSync(work,{recursive:true});
+  const env={...process.env};
+  for (const key of ['GEMINI_API_KEY','GOOGLE_API_KEY','OPENAI_API_KEY']) delete env[key];
+  const server=spawn(python,['judge_console.py','--host','127.0.0.1','--port',String(serverPort)],{cwd:project,env,stdio:'ignore',windowsHide:true});children.push(server);
+  const base=`http://127.0.0.1:${serverPort}`;
+  let ready=false;for(let i=0;i<100;i++){try{const r=await fetch(base+'/api/summary');if(r.ok){ready=true;break}}catch{}await wait(200)}
+  if(!ready)throw Error('Local judge console did not start');
+  try { browser=await chromium.launch({channel:'msedge',headless:true}); } catch { browser=await chromium.launch({headless:true}); }
+  const context=await browser.newContext({viewport:{width:1600,height:900},deviceScaleFactor:1,recordVideo:{dir:work,size:{width:1600,height:900}}});
+  const page=await context.newPage();
+  await page.setContent(`<!doctype html><html lang="en"><meta charset="utf-8"><style>*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#10213c;font-family:Arial,sans-serif}.brand{height:74px;padding:22px 7%;background:#fff;border-bottom:1px solid #dce4ef;font-weight:700;font-size:23px}.brand span{color:#2961d2}.hero{padding:8vh 8% 5vh;background:linear-gradient(135deg,#fff 30%,#eaf1ff)}.eyebrow{font-size:14px;font-weight:700;letter-spacing:2px;color:#285bc2}.hero h1{font-size:58px;line-height:1.06;max-width:900px;margin:22px 0}.hero h1 span{color:#285bc2}.lede{font-size:25px;line-height:1.45;max-width:1060px;color:#44546b}.stats{display:flex;gap:18px;margin-top:32px}.stats div{background:#102f57;color:white;border-radius:12px;padding:18px 26px;min-width:180px}.stats b{display:block;font-size:32px}.stats small{font-size:15px;color:#d3e0f4}.scope{margin-top:34px;font-size:18px;color:#526680}</style><body><header class="brand"><span>V</span> VeriGate-UI <small> · JUDGE CONSOLE</small></header><main class="hero"><p class="eyebrow">VISUAL TASK FACTORY · REPRODUCIBLE EVIDENCE</p><h1>Review the evidence.<br><span>Replay the checks.</span></h1><p class="lede">Can a model tell an allowed action from an observed completed outcome? Browse matched console screens, compare saved responses, and replay the offline tests.</p><div class="stats"><div><b>54</b><small>matched triplets</small></div><div><b>162</b><small>screenshots</small></div><div><b>486</b><small>saved model responses</small></div></div><p class="scope">Synthetic cases · Gemini responses are historical records · this demo makes no model API calls</p></main></body></html>`);
+  await page.evaluate(overlay());
+  const chapters=timing.segments.map(s=>s.chapter);
+  const show=async(i)=>{
+    await page.evaluate(overlay());
+    await page.evaluate(({s,chapters})=>{
+    const bar=document.querySelector('.demo-chapters');bar.replaceChildren(...chapters.map((title,n)=>{const el=document.createElement('span');el.textContent=title;el.style.color=n===s.index?'#fff':'#91a8c2';el.style.fontWeight=n===s.index?'700':'400';el.style.borderBottom=n===s.index?'2px solid #70d7c4':'2px solid transparent';el.style.paddingBottom='6px';return el}));
+    document.querySelector('.demo-caption').textContent=s.caption;
+    },{s:{...timing.segments[i],index:i},chapters});
+  };
+  const holdSegment=async(i,extra=0)=>{await show(i);await wait(timing.segments[i].duration_seconds*1000+extra)};
+
+  await page.evaluate(()=>window.scrollTo(0,0));await holdSegment(0,1600);
+  await page.goto(base,{waitUntil:'networkidle'});
+  await page.locator('#track-filter').selectOption('core');await wait(400);
+  const eligible = page.locator('#group-list [role=option]').filter({hasText:'cloud-eligible-000'});
+  await eligible.click();await page.locator('#case-detail').scrollIntoViewIfNeeded();await page.locator('#reveal-reference').click();await wait(300);
+  await holdSegment(1,1500);
+  await page.locator('#search-filter').fill('cloud');await wait(300);
+  await page.locator('#group-list [role=option]').first().click();await page.locator('#variant-grid').scrollIntoViewIfNeeded();await holdSegment(2,1200);
+  await page.locator('#track-filter').selectOption('gui');await wait(400);
+  await page.locator('#group-list [role=option]').first().click();await page.locator('#case-interactive').waitFor({state:'visible'});
+  const guiCase=await fetch(base+'/api/groups?track=gui').then(r=>r.json());
+  const rowGroup=guiCase.groups.find(g=>g.id==='gui-cloud-selection');
+  const htmlUrl=base+rowGroup.cases[0].interactive_url;
+  // Navigate directly to the already-listed local simulation so the demo stays in one recorded tab.
+  await page.goto(htmlUrl,{waitUntil:'domcontentloaded'});
+  const rowInputs=page.locator('input[type=radio], input[type=checkbox]');
+  if(await rowInputs.count()) { await rowInputs.nth(2).check().catch(async()=>rowInputs.nth(2).click()); await wait(400); }
+  await show(3);await wait(3300);
+  const modalGroup=guiCase.groups.find(g=>g.id==='gui-finance-modal');
+  const modalCase=modalGroup.cases.find(c=>c.variant==='Semantic');
+  await page.goto(base+modalCase.interactive_url,{waitUntil:'domcontentloaded'});await show(3);
+  await wait(Math.max(0,timing.segments[3].duration_seconds*1000-3300+900));
+  await page.goto(base,{waitUntil:'networkidle'});await page.locator('#show-core-metrics').click();await page.locator('.evaluation-table-wrap').scrollIntoViewIfNeeded();await show(4);await wait(8000);await page.locator('#show-gui-metrics').click();await wait(4200);await page.locator('#track-filter').selectOption('gui');await wait(250);await page.locator('#group-list [role=option]').filter({hasText:'gui-finance-modal'}).click();await page.locator('#case-detail').scrollIntoViewIfNeeded();await page.locator('#reveal-reference').click();await wait(Math.max(0,timing.segments[4].duration_seconds*1000-12200+900));
+  await page.locator('#run-checks').click();await wait(1100);
+  await page.locator('#verification').scrollIntoViewIfNeeded();await holdSegment(5,1000);
+  const runStarted=Date.now();
+  // Show the actual in-progress verifier during the spoken handoff.
+  await page.locator('#check-log').scrollIntoViewIfNeeded();await holdSegment(6,1000);
+  await context.close();
+  let done=false;
+  for(let n=0;n<1200;n++) { const s=await fetch(base+'/api/check-status').then(r=>r.json()); if(!s.run.running&&s.run.exit_code!==null){done=s.run.exit_code===0;fs.writeFileSync(path.join(work,'demo-offline-check.json'),JSON.stringify({exit_code:s.run.exit_code,finished:s.run.finished,elapsed_seconds:Math.round((Date.now()-runStarted)/1000),log:s.run.log},null,2));break;} await wait(500); }
+  if(!done)throw Error('Offline verification did not finish successfully within ten minutes');
+  const video=await page.video().path().catch(()=>null);
+  const files=fs.readdirSync(work).filter(f=>f.endsWith('.webm')).map(f=>path.join(work,f));
+  const source=video||files.sort((a,b)=>fs.statSync(b).mtimeMs-fs.statSync(a).mtimeMs)[0];
+  if(!source)throw Error('Playwright recording was not created');
+  const dest=path.join(work,'VeriGate-UI-Demo.webm');if(path.resolve(source)!==path.resolve(dest))fs.copyFileSync(source,dest);
+  const manifest={video:dest,bytes:fs.statSync(dest).size,chapters:chapters.length,model_calls:0,offline_verification_exit_code:0,verification_elapsed_seconds:JSON.parse(fs.readFileSync(path.join(work,'demo-offline-check.json'),'utf8')).elapsed_seconds};
+  fs.writeFileSync(path.join(work,'demo-recording.json'),JSON.stringify(manifest,null,2));console.log(JSON.stringify(manifest));
+  await browser.close();
+}
+main().catch(async e=>{console.error(e.stack||e);if(browser)await browser.close().catch(()=>{});process.exitCode=1;}).finally(()=>{for(const c of children)c.kill();});

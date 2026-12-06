@@ -137,20 +137,7 @@ Rendered/audited 18 GUI screenshots; modal pointer tests passed
     }
   ]
 }
-test_constrained_coverage_and_twins (test_core.CoreTests.test_constrained_coverage_and_twins) ... ok
-test_distinct_predicates (test_core.CoreTests.test_distinct_predicates) ... ok
-test_handwritten_adversarial_fixtures (test_core.CoreTests.test_handwritten_adversarial_fixtures) ... ok
-test_metrics_separate_failures (test_core.CoreTests.test_metrics_separate_failures) ... ok
-test_mutation_detectors_on_production_triplet (test_core.CoreTests.test_mutation_detectors_on_production_triplet) ... ok
-test_oracle_rejects_incomplete (test_core.CoreTests.test_oracle_rejects_incomplete) ... ok
-test_pipeline_and_leak_mutation (test_core.CoreTests.test_pipeline_and_leak_mutation) ... ok
-test_policy_mutation_rejected_by_independent_oracle (test_core.CoreTests.test_policy_mutation_rejected_by_independent_oracle) ... ok
-test_auth_failure_stops_and_is_saved (test_evaluation.EvaluationTests.test_auth_failure_stops_and_is_saved) ... ok
-test_controls_send_browser_text_without_private_truth (test_evaluation.EvaluationTests.test_controls_send_browser_text_without_private_truth) ... ok
-test_exact_paired_test_and_failure_denominators (test_evaluation.EvaluationTests.test_exact_paired_test_and_failure_denominators) ... ok
-test_flip_is_not_correctness (test_evaluation.EvaluationTests.test_flip_is_not_correctness) ... ok
-test_public_export_is_opaque_and_deduplicated (test_export.ExportTests.test_public_export_is_opaque_and_deduplicated) ... ok
-test_resume_skips_success_and_parse_failures (test_full.FullRunTests.test_resume_skips_success_and_parse_failures) ... Exported 110 unique opaque public tasks from 144 grouped examples; truth kept outside public/
+Exported 110 unique opaque public tasks from 144 grouped examples; truth kept outside public/
 saved=1/18 cloud-eligible-000-base image ok
 saved=2/18 cloud-eligible-000-base question_only ok
 saved=3/18 cloud-eligible-000-base dom_text ok
@@ -171,16 +158,7 @@ saved=17/18 cloud-eligible-001-nuisance question_only ok
 saved=18/18 cloud-eligible-001-nuisance dom_text ok
 Finished; results in full-evaluation.json
 Finished; results in full-evaluation.json
-ok
-test_image_payload_and_response (test_gemini.GeminiTests.test_image_payload_and_response) ... ok
-test_quota_error_sanitized (test_gemini.GeminiTests.test_quota_error_sanitized) ... ok
-test_browser_oracle_and_dom_selection_control (test_gui.GUITests.test_browser_oracle_and_dom_selection_control) ... ok
-test_handwritten_oracle_boundaries (test_gui.GUITests.test_handwritten_oracle_boundaries) ... ok
-test_model_control_prompts_are_unchanged_within_triplets (test_gui.GUITests.test_model_control_prompts_are_unchanged_within_triplets) ... ok
-test_oracle_import_isolation (test_gui.GUITests.test_oracle_import_isolation) ... ok
-test_twins_balanced_and_minimal (test_gui.GUITests.test_twins_balanced_and_minimal) ... ok
-test_wrong_row_and_multiple_blockers (test_gui.GUITests.test_wrong_row_and_multiple_blockers) ... ok
-test_resume_and_changed_input_guard (test_gui_runner.GUIRunnerTests.test_resume_and_changed_input_guard) ... Generated 18 GUI examples / 6 balanced triplets; 54 evaluation slots
+Generated 18 GUI examples / 6 balanced triplets; 54 evaluation slots
 saved 1/54 gui-cloud-dense-base image ok
 saved 2/54 gui-cloud-dense-base question_only ok
 saved 3/54 gui-cloud-dense-base dom_text ok
@@ -235,17 +213,48 @@ saved 51/54 gui-finance-modal-semantic dom_text ok
 saved 52/54 gui-finance-modal-nuisance image ok
 saved 53/54 gui-finance-modal-nuisance question_only ok
 saved 54/54 gui-finance-modal-nuisance dom_text ok
-ok
+Generated 18 GUI examples / 6 balanced triplets; 54 evaluation slots
+Exported 110 unique opaque public tasks from 144 grouped examples; truth kept outside public/
+Exported 18 opaque GUI public tasks, answers kept separately
+Offline verification passed: deterministic manifests, tests, mutation audit and public export
+
+test_constrained_coverage_and_twins (test_core.CoreTests.test_constrained_coverage_and_twins) ... ok
+test_distinct_predicates (test_core.CoreTests.test_distinct_predicates) ... ok
+test_handwritten_adversarial_fixtures (test_core.CoreTests.test_handwritten_adversarial_fixtures) ... ok
+test_metrics_separate_failures (test_core.CoreTests.test_metrics_separate_failures) ... ok
+test_mutation_detectors_on_production_triplet (test_core.CoreTests.test_mutation_detectors_on_production_triplet) ... ok
+test_oracle_rejects_incomplete (test_core.CoreTests.test_oracle_rejects_incomplete) ... ok
+test_pipeline_and_leak_mutation (test_core.CoreTests.test_pipeline_and_leak_mutation) ... ok
+test_policy_mutation_rejected_by_independent_oracle (test_core.CoreTests.test_policy_mutation_rejected_by_independent_oracle) ... ok
+test_auth_failure_stops_and_is_saved (test_evaluation.EvaluationTests.test_auth_failure_stops_and_is_saved) ... ok
+test_controls_send_browser_text_without_private_truth (test_evaluation.EvaluationTests.test_controls_send_browser_text_without_private_truth) ... ok
+test_exact_paired_test_and_failure_denominators (test_evaluation.EvaluationTests.test_exact_paired_test_and_failure_denominators) ... ok
+test_flip_is_not_correctness (test_evaluation.EvaluationTests.test_flip_is_not_correctness) ... ok
+test_public_export_is_opaque_and_deduplicated (test_export.ExportTests.test_public_export_is_opaque_and_deduplicated) ... ok
+test_resume_skips_success_and_parse_failures (test_full.FullRunTests.test_resume_skips_success_and_parse_failures) ... ok
+test_image_payload_and_response (test_gemini.GeminiTests.test_image_payload_and_response) ... ok
+test_quota_error_sanitized (test_gemini.GeminiTests.test_quota_error_sanitized) ... ok
+test_browser_oracle_and_dom_selection_control (test_gui.GUITests.test_browser_oracle_and_dom_selection_control) ... ok
+test_handwritten_oracle_boundaries (test_gui.GUITests.test_handwritten_oracle_boundaries) ... ok
+test_model_control_prompts_are_unchanged_within_triplets (test_gui.GUITests.test_model_control_prompts_are_unchanged_within_triplets) ... ok
+test_oracle_import_isolation (test_gui.GUITests.test_oracle_import_isolation) ... ok
+test_twins_balanced_and_minimal (test_gui.GUITests.test_twins_balanced_and_minimal) ... ok
+test_wrong_row_and_multiple_blockers (test_gui.GUITests.test_wrong_row_and_multiple_blockers) ... ok
+test_resume_and_changed_input_guard (test_gui_runner.GUIRunnerTests.test_resume_and_changed_input_guard) ... ok
+test_case_browser_does_not_leak_reference_truth (test_judge_console.JudgeConsoleTests.test_case_browser_does_not_leak_reference_truth) ... ok
+test_cross_origin_check_trigger_is_rejected (test_judge_console.JudgeConsoleTests.test_cross_origin_check_trigger_is_rejected) ... ok
+test_domain_filter_and_interactive_case (test_judge_console.JudgeConsoleTests.test_domain_filter_and_interactive_case) ... ok
+test_home_loads_interface_without_remote_font_dependency (test_judge_console.JudgeConsoleTests.test_home_loads_interface_without_remote_font_dependency) ... ok
+test_overview_and_groups_are_loaded (test_judge_console.JudgeConsoleTests.test_overview_and_groups_are_loaded) ... ok
+test_reference_is_revealed_only_by_reference_route (test_judge_console.JudgeConsoleTests.test_reference_is_revealed_only_by_reference_route) ... ok
+test_unlisted_artifacts_and_paths_are_denied (test_judge_console.JudgeConsoleTests.test_unlisted_artifacts_and_paths_are_denied) ... ok
 test_actual_browser_facts_match_oracle (test_references.ReferenceTests.test_actual_browser_facts_match_oracle) ... ok
 test_fifteen_handwritten_cases_both_domains (test_references.ReferenceTests.test_fifteen_handwritten_cases_both_domains) ... ok
 test_oracle_import_isolation (test_references.ReferenceTests.test_oracle_import_isolation) ... ok
 test_strict_state (test_references.ReferenceTests.test_strict_state) ... ok
 
 ----------------------------------------------------------------------
-Ran 27 tests in 1.552s
+Ran 34 tests in 2.134s
 
 OK
-Generated 18 GUI examples / 6 balanced triplets; 54 evaluation slots
-Exported 110 unique opaque public tasks from 144 grouped examples; truth kept outside public/
-Exported 18 opaque GUI public tasks, answers kept separately
-Offline verification passed: deterministic manifests, tests, mutation audit and public export
+

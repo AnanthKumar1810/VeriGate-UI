@@ -2,6 +2,18 @@
 
 A deterministic synthetic visual task factory for checking action eligibility and observed completion in cloud release and finance payout consoles.
 
+## Judge console
+
+Start a local browser interface that makes the project easier to inspect:
+
+```powershell
+python judge_console.py
+```
+
+Open `http://127.0.0.1:8765`. The console provides a guided case browser for all 54 triplets, side-by-side screenshots, the three saved Gemini controls, a deliberate reference-answer reveal, links to the reports and submission materials, and a button that replays the complete offline verification. It binds to the local computer only, uses no external web fonts or services, strips model credentials from the verification child process, and makes no model calls. See [JUDGE_GUIDE.md](JUDGE_GUIDE.md) for a reviewer walkthrough.
+
+Requires Python 3.11+ and Node 20+ with the project’s locked Playwright dependency installed (`npm ci`).
+
 ## Submission review package
 
 The implementation includes 486 recorded model responses across two separately reported protocols. The current submission materials, Docker evidence and outstanding approval steps are in [submission/README.md](submission/README.md) and [submission/SUBMISSION_READINESS.md](submission/SUBMISSION_READINESS.md). This repository is an evaluator package: reference answers are included for review, while `exports/public/` and `gui-exports/public/` contain the answer-free task exports.
@@ -13,7 +25,7 @@ docker build -t verigate-ui:verify .
 docker run --rm --network none --ipc=host verigate-ui:verify
 ```
 
-The Docker run has passed with 27 tests, all 162 screenshot audits and the mutation checks. See [the execution record](submission/DOCKER_VERIFICATION.md). The build downloads dependencies; the run operates offline. No hackathon submission has been made.
+A prior Docker run passed with 27 tests and 162 screenshot audits, but it predates the new judge console. Docker is unavailable in the current environment, so fresh container verification is pending. Current working-tree offline evidence covers 34 tests, 144 core and 18 GUI screenshots, and 25 core plus 5 GUI/browser mutations; see submission/SUBMISSION_READINESS.md. No hackathon submission has been made.
 
 ## Dense GUI extension
 
@@ -34,7 +46,8 @@ The runner resumes saved GUI responses, verifies audited PNG hashes and oracle v
 
 - BENCHMARK.md: actual Gemini results and interpretation.
 - benchmark-summary.json and full-evaluation.json: reproducible metrics and primary raw responses.
-- viewer.html: offline triplet viewer with optional reference answers (evaluator-only).
+- judge_console.html: guided local judge interface; start it with `python judge_console.py`.
+- viewer.html: standalone offline triplet viewer with optional reference answers (evaluator-only).
 - exports/public/: 110 unique tasks with opaque filenames; private grouping/answers stay outside that folder.
 - BLOCKERS.md and SOURCE_MAPPING.md: external dependencies and reviewed research. Nothing has been submitted.
 
@@ -98,3 +111,4 @@ Coverage after acceptance is 58/58 for eligibility and 49/49 for completion with
 See PROMPT_REVIEW.md for the closed-world reference assumption and wording caveat; MANUAL_REVIEW.md, CLEAN_SETUP.md, mutation-report.json, visual-layout-audit.json and test-results.txt for executed checks. SOURCE_MAPPING.md maps the recovered Gemini report, preceding critical review and winners-strategy recommendations into this build.
 
 The original benchmark is a six-factor single-record suite; the separate extension adds dense tables, visual selection and blocking modals. Finance reuses an abstract policy, not real financial compliance rules. Amount/MFA rules, actual OCR, RL training and a model-driven clicking agent remain outside this build. Static errors do not establish cheating. The participant dashboard fields and upload limits have been inspected; submission/FINAL_FORM_DRAFTS.md records them. The reviewed guide does not state an additional Track 2 schema or model allowlist. No submission, organizer integration, production readiness or prize claim is made.
+

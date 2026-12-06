@@ -1,0 +1,48 @@
+{
+  "voice": "Microsoft Ravi",
+  "language": "English (India)",
+  "segments": [
+    {
+      "id": "01-problem",
+      "chapter": "THE PROBLEM",
+      "caption": "Can a model tell an allowed action from a completed one?",
+      "speech": "A release or payout may look ready while its approval, security check, or completion record says otherwise. VeriGate-UI tests whether a model reads the screen evidence before answering."
+    },
+    {
+      "id": "02-factory",
+      "chapter": "THE TASK FACTORY",
+      "caption": "Matched cases · independent oracle · no hand-labelled shortcuts",
+      "speech": "Each balanced set keeps the same question. One screen changes a decisive fact; another only rearranges details. A separate rule checker verifies the expected answers."
+    },
+    {
+      "id": "03-controls",
+      "chapter": "COMPARE THE INPUTS",
+      "caption": "The same case is tested with a full image, visible DOM text, and question only.",
+      "speech": "Compare this cloud release triplet: the question stays fixed, while approval changes in one screen. Each card shows saved Gemini answers from the image, visible page text, and question-only controls."
+    },
+    {
+      "id": "04-interactions",
+      "chapter": "TEST THE INTERACTION",
+      "caption": "Selection marks move. A blocking dialog stops the primary action.",
+      "speech": "The GUI cases add dense tables, row selection, and blocking dialogs. Try a different row. These local simulations never deploy software or send payments."
+    },
+    {
+      "id": "05-results",
+      "chapter": "READ THE RESULTS",
+      "caption": "432 core attempts · 54 GUI attempts · failures kept in the denominator",
+      "speech": "Across one hundred and forty-four core examples per control, image input was correct on ninety-eight, page text on eighty-four, and question only on twenty. The GUI image result was eighteen of eighteen across just six triplets. In this finance dialog, page text says NO while the reference says YES. That mismatch counts as a wrong answer."
+    },
+    {
+      "id": "06-replay",
+      "chapter": "REPLAY OFFLINE",
+      "caption": "One click reruns tests, browser audits, mutations, and answer-free exports.",
+      "speech": "Run offline verification here or with Docker. It removes API keys, makes no model calls, and preserves these saved responses."
+    },
+    {
+      "id": "07-handoff",
+      "chapter": "YOUR REVIEW PATH",
+      "caption": "Start the local console · choose a triplet · inspect · reveal · verify",
+      "speech": "Start the judge console at localhost port eighty-seven sixty-five. Browse, compare, reveal, and verify. This is a synthetic benchmark, not financial compliance software or an autonomous agent."
+    }
+  ]
+}
