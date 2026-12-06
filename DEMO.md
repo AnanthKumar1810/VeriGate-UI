@@ -1,6 +1,6 @@
 # Judge walkthrough
 
-The actual captioned video is submission/VeriGate-UI-Demo.webm. It lasts 147.64 seconds and shows real offline pipeline execution, triplet inspection, selected-row interaction, modal dismissal and recorded model findings. See submission/VIDEO.md for the public link, playback checks and reproduction instructions. It makes no model calls and has no audio narration.
+The upload-ready captioned video is submission/VeriGate-UI-Demo.mp4; the original WebM recording is also included. It lasts 147.64 seconds and shows real offline pipeline execution, triplet inspection, selected-row interaction, modal dismissal and recorded model findings. See submission/VIDEO.md for the public link, playback checks and reproduction instructions. It makes no model calls and has no audio narration.
 
 ## Suggested live explanation
 

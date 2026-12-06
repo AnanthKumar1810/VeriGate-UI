@@ -11,7 +11,7 @@
 | Local Linux Docker verification | Full pipeline passes offline: 162 rendered/audited screenshots, mutation checks and 27 tests; evidence/docker-verification.txt |
 | Independent hosted verification | GitHub-hosted Ubuntu Docker job passed for implementation commit fc97e7f169d680f54c8a73dbc1da4ac661a18e2e: https://github.com/AnanthKumar1810/VeriGate-UI/actions/runs/47666567297 |
 | PDF deck | 11 slides using organizer template; every final slide visually inspected; 574,772 bytes, below 5 MB |
-| Walkthrough video | VeriGate-UI-Demo.webm; 147.64 seconds; 1600x1000; actual process and browser recording with on-screen captions; no audio narration |
+| Walkthrough video | VeriGate-UI-Demo.mp4 (H.264), with original WebM; 147.64 seconds; 1600x1000; actual process and browser recording with on-screen captions; no audio narration |
 | Technical explanation | TECHNICAL_BRIEF.md documents design, assumptions, reused tools, model protocol, findings and limitations |
 | Form drafts | FINAL_FORM_DRAFTS.md and final-form.json; prototype brief 982/1,024 characters; stack 915/1,024 |
 | Documentation | Dashboard-access and pending-evaluation statements corrected in current docs; historical evidence labeled |

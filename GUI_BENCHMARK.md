@@ -24,7 +24,7 @@ The DOM-text control is actual body.innerText. Selection base/semantic twins int
 
 Five actual browser mutations test hidden radio marks, lost selection, corrupted target approval, nonblocking overlays and target occlusion. See gui-dataset/mutations.json. Public tasks use opaque filenames in gui-exports/public, with private answers outside that folder. Raw responses and input hashes remain in gui-dataset/evaluation.json; no label or variant metadata is sent to the model.
 
-Temperature 0; maxOutputTokens 256; strict YES/NO parser. Format and infrastructure failures are separated and preserved. Requests are paced and stop on any connection or quota error. At most 54 new calls are planned, bringing the two benchmark sets to 486 response slots; no billing settings are changed. Actual project quota/billing is not inferred from an API response. A quota stop means remaining slots are blocked, not fabricated.
+Temperature 0; maxOutputTokens 256; strict YES/NO parser. Format and infrastructure failures are separated and preserved. This report contains 54/54 provider responses; the core benchmark separately contains 432 responses. Report regeneration makes no model calls. Optional evaluation runners resume missing slots, pace requests and stop on connection or quota errors. No billing settings are changed, and API responses do not establish project billing or actual charges.
 
 Metrics, including triplet bootstrap and pair correctness, are in gui-dataset/summary.json. Only two triplets per family support these rates; confidence intervals do not establish population reliability. Actual OCR, amount/MFA rules, RL training and a model-driven clicking agent remain outside this extension. Nothing was submitted.
 

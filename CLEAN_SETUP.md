@@ -1,5 +1,11 @@
 # Clean local setup verification — December 6, 2026
 
+## Current release verification
+
+The original clean-install record below predates the GUI extension. The current release passes 27 tests, 162 rendered screenshot audits and the mutation checks in both a local Linux Docker container and an independent GitHub-hosted Ubuntu Docker job. See submission/DOCKER_VERIFICATION.md and submission/evidence/ for the executed results. The old 18-test record remains historical evidence; it is not the current full-suite count. Linux regeneration runs in a temporary directory and never replaces the frozen evaluated PNGs. Pixel-for-pixel cross-OS equivalence is not claimed.
+
+## Historical Windows clean-install record
+
 Created a separate copy under work/clean-install-check, excluding .git, node_modules, __pycache__ and .env. Created a fresh Python virtual environment with the bundled Python runtime and no pip-installed Python dependencies. Installed the exact Node lockfile with `npm ci --ignore-scripts --no-audit --no-fund` (2 packages installed).
 
 Executed these actual commands in the clean directory:

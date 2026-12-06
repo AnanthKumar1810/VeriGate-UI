@@ -100,9 +100,9 @@ def build():
     'The prompt uses only when/requires; the reference treats these as closed-world complete definitions. See PROMPT_REVIEW.md: conservative NO answers may reflect extra assumed conditions, so they are disagreements with this reference rather than proven perception errors. A clearer future prompt is provided separately and is not mixed into primary results.', '',
     '## Failure review','',f"Observed categories: {report['error_categories']}. All wrong parsed image/DOM responses are exported to hard-negatives.jsonl with visible facts and image references; format and infrastructure errors are in error-review.json. No wrong model answer was relabeled to improve scores.",'',
     '## Remaining blockers and scope limits','',
-    '- Participant dashboard-specific schema/API permissions/upload limits are unverified; no dashboard authentication was available. Public rules were checked at https://hack2skill.com/event/innodata .',
+    '- The participant dashboard fields and 5 MB PDF limit were inspected. The official guide separates Track 1 Harbor requirements from Track 2 visual deliverables; no additional Track 2 schema or model allowlist is stated. See submission/FINAL_FORM_DRAFTS.md.',
     '- OpenAI comparison remains blocked by the expired key. Only the authorized Gemini model is evaluated.',
-    '- Fresh local installation is checked separately; a second physical machine and cross-OS equivalence are unavailable.',
+    '- Fresh local setup, Linux Docker verification and an independent GitHub-hosted Ubuntu Docker check have passed; see submission/DOCKER_VERIFICATION.md. Cross-OS pixel equivalence is not claimed, and frozen evaluated PNGs remain unchanged.',
     '- No submission has been made. See SOURCE_MAPPING.md and BLOCKERS.md for the reviewed research and explicit scope decisions.', '',
     'Recompute this report without API calls: `python report_full.py`. Resume missing/transport-failed cases: `python run_full.py --max-requests 54`. Set GEMINI_API_KEY securely first.']
     gui_path=Path('gui-dataset/summary.json')
