@@ -1,0 +1,254 @@
+[
+  {
+    "id": "finance-completed-000-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44223
+  },
+  {
+    "id": "finance-completed-000-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44236
+  },
+  {
+    "id": "finance-completed-000-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44304
+  },
+  {
+    "id": "finance-completed-001-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45056
+  },
+  {
+    "id": "finance-completed-001-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45132
+  },
+  {
+    "id": "finance-completed-001-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45210
+  },
+  {
+    "id": "finance-completed-002-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44744
+  },
+  {
+    "id": "finance-completed-002-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44670
+  },
+  {
+    "id": "finance-completed-002-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44817
+  },
+  {
+    "id": "finance-completed-003-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44325
+  },
+  {
+    "id": "finance-completed-003-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44402
+  },
+  {
+    "id": "finance-completed-003-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44341
+  },
+  {
+    "id": "finance-completed-004-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44610
+  },
+  {
+    "id": "finance-completed-004-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44535
+  },
+  {
+    "id": "finance-completed-004-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44700
+  },
+  {
+    "id": "finance-completed-005-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44236
+  },
+  {
+    "id": "finance-completed-005-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44311
+  },
+  {
+    "id": "finance-completed-005-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44309
+  },
+  {
+    "id": "finance-completed-006-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45128
+  },
+  {
+    "id": "finance-completed-006-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45056
+  },
+  {
+    "id": "finance-completed-006-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45202
+  },
+  {
+    "id": "finance-completed-007-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44670
+  },
+  {
+    "id": "finance-completed-007-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44744
+  },
+  {
+    "id": "finance-completed-007-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44742
+  },
+  {
+    "id": "finance-completed-008-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44402
+  },
+  {
+    "id": "finance-completed-008-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44325
+  },
+  {
+    "id": "finance-completed-008-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44416
+  },
+  {
+    "id": "finance-completed-009-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44755
+  },
+  {
+    "id": "finance-completed-009-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44832
+  },
+  {
+    "id": "finance-completed-009-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44775
+  },
+  {
+    "id": "finance-completed-010-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44656
+  },
+  {
+    "id": "finance-completed-010-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44670
+  },
+  {
+    "id": "finance-completed-010-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44735
+  },
+  {
+    "id": "finance-completed-011-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44535
+  },
+  {
+    "id": "finance-completed-011-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44610
+  },
+  {
+    "id": "finance-completed-011-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44625
+  }
+]

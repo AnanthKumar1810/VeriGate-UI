@@ -1,0 +1,134 @@
+{
+  "model": "gpt-4.1-mini",
+  "live_api_calls_attempted": 9,
+  "metrics": {
+    "image": {
+      "attempts": 3,
+      "valid": 0,
+      "parse_failures": 0,
+      "infrastructure_failures": 3,
+      "accuracy": null,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 0,
+      "semantic_correct_rate": null,
+      "nuisance_consistency_rate": null
+    },
+    "question_only": {
+      "attempts": 3,
+      "valid": 0,
+      "parse_failures": 0,
+      "infrastructure_failures": 3,
+      "accuracy": null,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 0,
+      "semantic_correct_rate": null,
+      "nuisance_consistency_rate": null
+    },
+    "dom_text": {
+      "attempts": 3,
+      "valid": 0,
+      "parse_failures": 0,
+      "infrastructure_failures": 3,
+      "accuracy": null,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 0,
+      "semantic_correct_rate": null,
+      "nuisance_consistency_rate": null
+    }
+  },
+  "records": [
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": true,
+      "status": "infrastructure_failure",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": true,
+      "status": "infrastructure_failure",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": true,
+      "status": "infrastructure_failure",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "cloud-eligible-000-nuisance",
+      "group": "cloud-eligible-000",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "cloud-eligible-000-nuisance",
+      "group": "cloud-eligible-000",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "id": "cloud-eligible-000-nuisance",
+      "group": "cloud-eligible-000",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "HTTP Error 401: Unauthorized"
+    }
+  ]
+}

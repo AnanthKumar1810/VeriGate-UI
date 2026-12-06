@@ -1,0 +1,254 @@
+[
+  {
+    "id": "cloud-completed-000-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44173
+  },
+  {
+    "id": "cloud-completed-000-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44186
+  },
+  {
+    "id": "cloud-completed-000-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44285
+  },
+  {
+    "id": "cloud-completed-001-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45027
+  },
+  {
+    "id": "cloud-completed-001-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45104
+  },
+  {
+    "id": "cloud-completed-001-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45146
+  },
+  {
+    "id": "cloud-completed-002-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44695
+  },
+  {
+    "id": "cloud-completed-002-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44619
+  },
+  {
+    "id": "cloud-completed-002-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44759
+  },
+  {
+    "id": "cloud-completed-003-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44274
+  },
+  {
+    "id": "cloud-completed-003-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44349
+  },
+  {
+    "id": "cloud-completed-003-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44283
+  },
+  {
+    "id": "cloud-completed-004-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44582
+  },
+  {
+    "id": "cloud-completed-004-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44507
+  },
+  {
+    "id": "cloud-completed-004-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44642
+  },
+  {
+    "id": "cloud-completed-005-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44186
+  },
+  {
+    "id": "cloud-completed-005-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44260
+  },
+  {
+    "id": "cloud-completed-005-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44252
+  },
+  {
+    "id": "cloud-completed-006-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45100
+  },
+  {
+    "id": "cloud-completed-006-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45027
+  },
+  {
+    "id": "cloud-completed-006-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45178
+  },
+  {
+    "id": "cloud-completed-007-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44619
+  },
+  {
+    "id": "cloud-completed-007-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44695
+  },
+  {
+    "id": "cloud-completed-007-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44684
+  },
+  {
+    "id": "cloud-completed-008-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44349
+  },
+  {
+    "id": "cloud-completed-008-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44274
+  },
+  {
+    "id": "cloud-completed-008-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44358
+  },
+  {
+    "id": "cloud-completed-009-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44708
+  },
+  {
+    "id": "cloud-completed-009-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44783
+  },
+  {
+    "id": "cloud-completed-009-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44714
+  },
+  {
+    "id": "cloud-completed-010-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44605
+  },
+  {
+    "id": "cloud-completed-010-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44619
+  },
+  {
+    "id": "cloud-completed-010-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44716
+  },
+  {
+    "id": "cloud-completed-011-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44507
+  },
+  {
+    "id": "cloud-completed-011-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44582
+  },
+  {
+    "id": "cloud-completed-011-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44567
+  }
+]

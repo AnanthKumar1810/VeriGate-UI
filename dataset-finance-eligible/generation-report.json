@@ -1,0 +1,13 @@
+{
+  "domain": "finance",
+  "question_type": "eligible",
+  "groups": 12,
+  "examples": 36,
+  "base_yes": 6,
+  "base_no": 6,
+  "pairwise": {
+    "achievable": 58,
+    "covered": 58,
+    "uncovered": []
+  }
+}

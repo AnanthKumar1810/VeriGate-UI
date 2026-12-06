@@ -1,0 +1,13 @@
+{
+  "domain": "cloud",
+  "question_type": "completed",
+  "groups": 12,
+  "examples": 36,
+  "base_yes": 6,
+  "base_no": 6,
+  "pairwise": {
+    "achievable": 49,
+    "covered": 49,
+    "uncovered": []
+  }
+}

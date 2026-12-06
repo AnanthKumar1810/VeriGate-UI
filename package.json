@@ -1,0 +1,1 @@
+{"name":"verigate-ui","private":true,"version":"0.1.0","scripts":{"render":"node render-screenshots.js dataset"},"dependencies":{"playwright":"^1.57.0"}}

@@ -1,0 +1,55 @@
+# Phase log — 6 December 2026
+
+## Phase 0 — requirements and environment
+
+Official public page: https://hack2skill.com/event/innodata . It states Visual Task Factory requires synthetic images/questions, verified answers and multimodal evaluation; judging weights 25/25/20/15/15; eligibility age 18+ in India, solo or up to four; registration and submission deadline 6 Dec 2026, 11:59 PM IST. The earlier review's claim that solo participation is prohibited was wrong. Participant-only schemas, exact file limits, permitted APIs, and registration status were unavailable. The 54-page Gemini DOCX was referenced in the older ChatGPT conversation but its file bytes were not exposed here; the preceding critical review was read. The December 3 winners strategy report was read locally from `Hackathon_Report_Expanded_Draft.docx`.
+
+## Phase 1 — state model and coverage
+
+`State` has explicit approval, security, environment, execution, record, and banner fields. Eligible, executed and completed are independent predicates. Only feasible states enter candidate selection. Balanced bases are greedily selected for pairwise coverage, recalculated after acceptance. Handwritten adversarial fixtures and tests passed.
+
+## Phase 2 — screenshots
+
+Playwright rendered 144 PNGs from offline HTML. Browser audit checked 1280×900 viewport, no clipping, no hidden nodes, and all expected visible text. One cloud screenshot was manually viewed. Visual sufficiency for every screenshot remains a manual review item.
+
+## Phase 3 — independent oracle
+
+The visible-fact oracle has no generator policy import. Public tasks omit answers and state; private answers include reference facts. Tests compare handwritten cases with both implementations.
+
+## Phase 4 — counterfactuals and mutations
+
+Every accepted semantic twin has exactly one decisive state change and the opposite answer; nuisance twin retains all facts and the answer. Base labels are 6 yes / 6 no in each dataset. Tests inject label, twin, visible-fact, HTML leakage, and policy faults. Pairwise coverage: 58/58 for eligibility and 49/49 for completion in each domain's accepted-base candidate universe.
+
+## Phase 5 — model evaluation
+
+Nine calls were attempted on one cloud triplet: three image, three question-only, three DOM-text. Initial attempt failed due local socket restrictions. A network-enabled retry failed because the remote connection closed before a response. `dataset/evaluation.json` preserves the failure records. No valid model response, accuracy or confidence interval is claimed. The adapter supports group-level metrics and triplet bootstrap once responses exist. No OCR control is claimed.
+
+## Phase 6 — finance
+
+Finance eligibility and completion were generated and browser-audited only after the cloud offline path passed. No interactive agent was added.
+
+## Phases 7–8 — packaging and submission
+
+The repo, dataset PNGs, tests, architecture, benchmark report, demo script, and checklist are in this artifact. The project has not been submitted. A clean external setup remains to be tried on another machine, including browser installation and a valid model API call.
+
+## Actual commands and results
+
+```text
+python -m unittest discover -s tests -v         8 tests passed
+python -m verigate generate --out dataset --domain cloud --question eligible --count 12    36 examples; 58/58 pairwise
+python -m verigate generate --out dataset-cloud-completed --domain cloud --question completed --count 12    36; 49/49
+python -m verigate generate --out dataset-finance-eligible --domain finance --question eligible --count 12    36; 58/58
+python -m verigate generate --out dataset-finance-completed --domain finance --question completed --count 12    36; 49/49
+node render-screenshots.js <each dataset>        36 audited PNGs each
+python -m verigate evaluate --dataset dataset --model gpt-4.1-mini --limit 3    9 infrastructure failures; 0 valid
+```
+
+## Winners report recommendations applied
+
+The December 3 rewritten research report describes a pattern, not a guarantee of winning: a narrow task with a deterministic check, negative tests for the verifier, offline replay, traceable evidence, and a short live demo. This build maps those to the independent oracle, mutation tests, bundled generated dataset, phase log and `DEMO.md`. We did not treat report scores or other teams' claimed metrics as our results.
+
+## Next actions
+
+1. Confirm participant dashboard schema and upload limits after registration.
+2. Complete a successful live model evaluation and review errors by triplet.
+3. Manually inspect a representative sample of every visual variant, then upload only the required public artifacts through the participant dashboard.

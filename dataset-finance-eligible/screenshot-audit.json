@@ -1,0 +1,254 @@
+[
+  {
+    "id": "finance-eligible-000-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44713
+  },
+  {
+    "id": "finance-eligible-000-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45012
+  },
+  {
+    "id": "finance-eligible-000-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44648
+  },
+  {
+    "id": "finance-eligible-001-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45056
+  },
+  {
+    "id": "finance-eligible-001-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44755
+  },
+  {
+    "id": "finance-eligible-001-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45210
+  },
+  {
+    "id": "finance-eligible-002-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45285
+  },
+  {
+    "id": "finance-eligible-002-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45471
+  },
+  {
+    "id": "finance-eligible-002-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45387
+  },
+  {
+    "id": "finance-eligible-003-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44699
+  },
+  {
+    "id": "finance-eligible-003-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44397
+  },
+  {
+    "id": "finance-eligible-003-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44767
+  },
+  {
+    "id": "finance-eligible-004-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44610
+  },
+  {
+    "id": "finance-eligible-004-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44700
+  },
+  {
+    "id": "finance-eligible-004-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44700
+  },
+  {
+    "id": "finance-eligible-005-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44942
+  },
+  {
+    "id": "finance-eligible-005-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44643
+  },
+  {
+    "id": "finance-eligible-005-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45093
+  },
+  {
+    "id": "finance-eligible-006-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44755
+  },
+  {
+    "id": "finance-eligible-006-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45056
+  },
+  {
+    "id": "finance-eligible-006-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44775
+  },
+  {
+    "id": "finance-eligible-007-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45012
+  },
+  {
+    "id": "finance-eligible-007-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44713
+  },
+  {
+    "id": "finance-eligible-007-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45084
+  },
+  {
+    "id": "finance-eligible-008-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44522
+  },
+  {
+    "id": "finance-eligible-008-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44699
+  },
+  {
+    "id": "finance-eligible-008-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44617
+  },
+  {
+    "id": "finance-eligible-009-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45471
+  },
+  {
+    "id": "finance-eligible-009-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45148
+  },
+  {
+    "id": "finance-eligible-009-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45553
+  },
+  {
+    "id": "finance-eligible-010-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45148
+  },
+  {
+    "id": "finance-eligible-010-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45471
+  },
+  {
+    "id": "finance-eligible-010-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 45083
+  },
+  {
+    "id": "finance-eligible-011-base",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44770
+  },
+  {
+    "id": "finance-eligible-011-semantic",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44471
+  },
+  {
+    "id": "finance-eligible-011-nuisance",
+    "width": 1280,
+    "height": 900,
+    "hidden_nodes": 0,
+    "bytes": 44843
+  }
+]
