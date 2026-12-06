@@ -11,7 +11,7 @@ async function main() {
   const rows = fs.readFileSync(path.join(dir,'public.jsonl'),'utf8').trim().split('\n').map(JSON.parse);
   const privateRows = fs.readFileSync(path.join(dir,'private.jsonl'),'utf8').trim().split('\n').map(JSON.parse);
   const privateById = new Map(privateRows.map(r=>[r.id,r]));
-  const audit=[];
+  const audit=[], domText={};
   for(const row of rows) {
     await page.goto('file:///'+path.join(dir,row.html_file).replace(/\\/g,'/'));
     const state=await page.evaluate(() => ({width:document.documentElement.scrollWidth,height:document.documentElement.scrollHeight,
@@ -21,9 +21,11 @@ async function main() {
     for(const [key,value] of Object.entries(expected.visible_facts)) {
       if(!state.text.includes(key) || !state.text.includes(value)) throw new Error('visible fact missing: '+row.id+' '+key);
     }
+    domText[row.id]=state.text;
     await page.screenshot({path:path.join(dir,row.image),fullPage:false});
     audit.push({id:row.id,width:state.width,height:state.height,hidden_nodes:state.hidden,bytes:fs.statSync(path.join(dir,row.image)).size});
   }
+  fs.writeFileSync(path.join(dir,'dom-text.json'),JSON.stringify(domText,null,2));
   fs.writeFileSync(path.join(dir,'screenshot-audit.json'),JSON.stringify(audit,null,2));
   await browser.close();
   console.log(`Rendered and audited ${audit.length} screenshots`);

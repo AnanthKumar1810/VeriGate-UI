@@ -1,5 +1,9 @@
 # Phase log — 6 December 2026
 
+## API repair follow-up
+
+The replacement Node fetch transport reached the API and exposed HTTP 401 `expired_secret_key`; direct API diagnosis confirmed the same cause. The repaired evaluator records one rejected request and stops rather than repeating an invalid credential. The earlier nine-request failure log is archived. Actual browser DOM text was exported for all 144 screenshots and wired into the text control. All controls now receive the same explicit policy. Semantic answer flips and triplet correctness have separate names. New regression tests cover authentication stop/checkpoint behavior, control payloads, and consistently wrong answer flips. See `test-results.txt` for the executed results and `API_FIX.md` for diagnosis. The user chose to finish packaging with this blocker recorded; successful model evaluations remain pending replacement credentials.
+
 ## Phase 0 — requirements and environment
 
 Official public page: https://hack2skill.com/event/innodata . It states Visual Task Factory requires synthetic images/questions, verified answers and multimodal evaluation; judging weights 25/25/20/15/15; eligibility age 18+ in India, solo or up to four; registration and submission deadline 6 Dec 2026, 11:59 PM IST. The earlier review's claim that solo participation is prohibited was wrong. Participant-only schemas, exact file limits, permitted APIs, and registration status were unavailable. The 54-page Gemini DOCX was referenced in the older ChatGPT conversation but its file bytes were not exposed here; the preceding critical review was read. The December 3 winners strategy report was read locally from `Hackathon_Report_Expanded_Draft.docx`.
