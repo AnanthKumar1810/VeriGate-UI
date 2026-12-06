@@ -10,6 +10,7 @@ if(await page.locator('option').filter({hasText:'gui-cloud-selection'}).count())
   await page.locator('#group').selectOption({label:'gui-cloud-selection'});
   if(!(await page.locator('#question').textContent()).includes('marked row'))throw Error('GUI viewer switch failed');
 }
+await page.waitForFunction(()=>[...document.images].every(x=>x.complete&&x.naturalWidth===1280));
 for(const img of await page.locator('img').all()){if(!await img.evaluate(x=>x.complete&&x.naturalWidth===1280))throw Error('image broken')}
 await page.screenshot({path:'viewer-preview.png',fullPage:true});await browser.close();console.log('Viewer group, images and answer toggle passed');
 })().catch(e=>{console.error(e);process.exit(1)});
