@@ -64,5 +64,6 @@ def generate(out: Path, domain: str = 'cloud', q: str = 'eligible', count: int =
             'base_yes':sum(answer(s,q) for s in bases), 'base_no':sum(not answer(s,q) for s in bases),
             'pairwise_accepted_bases':cov,
             'pairwise_accepted_triplets':coverage(accepted_states,[s for s in configurations(domain) if decisive_twin(s,q)])}
+    report['pairwise_all_feasible_states']=coverage(accepted_states,configurations(domain))
     (out/'generation-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
     return report

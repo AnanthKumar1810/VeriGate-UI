@@ -25,42 +25,42 @@
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45056
+    "bytes": 45271
   },
   {
     "id": "finance-eligible-001-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44755
+    "bytes": 44960
   },
   {
     "id": "finance-eligible-001-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45210
+    "bytes": 45440
   },
   {
     "id": "finance-eligible-002-base",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45285
+    "bytes": 45503
   },
   {
     "id": "finance-eligible-002-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45471
+    "bytes": 45691
   },
   {
     "id": "finance-eligible-002-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45387
+    "bytes": 45610
   },
   {
     "id": "finance-eligible-003-base",
@@ -130,21 +130,21 @@
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44755
+    "bytes": 44960
   },
   {
     "id": "finance-eligible-006-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45056
+    "bytes": 45271
   },
   {
     "id": "finance-eligible-006-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44775
+    "bytes": 44978
   },
   {
     "id": "finance-eligible-007-base",
@@ -193,42 +193,42 @@
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45471
+    "bytes": 45691
   },
   {
     "id": "finance-eligible-009-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45148
+    "bytes": 45363
   },
   {
     "id": "finance-eligible-009-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45553
+    "bytes": 45767
   },
   {
     "id": "finance-eligible-010-base",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45148
+    "bytes": 45363
   },
   {
     "id": "finance-eligible-010-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45471
+    "bytes": 45691
   },
   {
     "id": "finance-eligible-010-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45083
+    "bytes": 45297
   },
   {
     "id": "finance-eligible-011-base",

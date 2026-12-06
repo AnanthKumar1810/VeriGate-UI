@@ -1,5 +1,17 @@
 # 90-second judge demo
 
+Use viewer.html and the latest BENCHMARK.md; older pilot figures below are historical and must not be presented as the final full run.
+
+1. Open a cloud and finance triplet in the viewer. Show the same question, one decisive semantic fact change, and the nuisance reordering.
+2. Toggle the private reference answer, then point to the visible facts that determine eligibility or completion. Explain the separate predicates.
+3. Open mutation-report.json and visual-layout-audit.json: 25/25 injected faults caught and all 144 screenshots audited. Show SOURCE_MAPPING.md for the scope difference from the original research proposal.
+4. Open BENCHMARK.md and full-evaluation.json. State the actual returned-slot count and per-control scores from the latest report. Show an observed wrong answer from hard-negatives.jsonl and its full-resolution screenshot. No claim of internal reasoning or cheating.
+5. Run `python run_all.py` without a key to demonstrate offline verification. Explain 110 unique public tasks within 144 grouped examples, conservative statistical clustering, and the external blockers in BLOCKERS.md.
+
+No submission has been performed. This is a recorded-evidence demonstration of a scoped synthetic task factory.
+
+## Historical pilot walkthrough
+
 1. Open `dataset/cloud-eligible-000-base.png` and its semantic twin. Read the identical question in `public.jsonl`; point to the one decisive approval or security change and opposite private answer.
 2. Open the nuisance twin. Show that the arrangement changes while all visible facts and the answer stay fixed.
 3. Run `python -m unittest discover -s tests -v` and show the mutation tests rejecting wrong labels, twins, leaked answers and policy faults.

@@ -1,0 +1,1 @@
+{"eligible":{"all":[{"eq":["Approval","Approved"]},{"eq":["Security","Passed"]}]},"executed":{"eq":["Execution","Executed"]},"completed":{"all":[{"eq":["Execution","Executed"]},{"eq":["Environment","Production"]},{"eq":["$record","Present"]}]}}

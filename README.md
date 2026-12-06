@@ -1,70 +1,72 @@
 # VeriGate-UI
 
-## Gemini live pilot
+A deterministic synthetic visual task factory for checking action eligibility and observed completion in cloud release and finance payout consoles.
 
-Real Gemini image, question-only and browser DOM-text responses are included for a small balanced cloud eligibility/completion pilot. See `BENCHMARK.md`, `gemini-pilot-summary.json` and each cloud dataset's `evaluation-gemini.json`. Finance is currently offline only.
+## Start here
 
-Set `GEMINI_API_KEY` securely in the process environment, then run:
+- BENCHMARK.md: actual Gemini results and interpretation.
+- benchmark-summary.json and full-evaluation.json: reproducible metrics and primary raw responses.
+- viewer.html: offline triplet viewer with optional reference answers (evaluator-only).
+- exports/public/: 110 unique tasks with opaque filenames; private grouping/answers stay outside that folder.
+- BLOCKERS.md and SOURCE_MAPPING.md: external dependencies and reviewed research. Nothing has been submitted.
 
-```powershell
-python -m verigate evaluate --provider gemini --dataset dataset --model gemini-3.5-flash-lite --limit 6 --delay 7
-python -m verigate evaluate --provider gemini --dataset dataset-cloud-completed --model gemini-3.5-flash-lite --limit 6 --delay 7
-python report_gemini.py
-```
+The frozen benchmark has 144 grouped examples / 48 triplets across four datasets and three controls (432 target slots). There are 110 unique image/question inputs because triplets reuse states. Reports disclose repeats, per-control input clusters, parse failures and transport failures. The earlier 36-request pilot is retained separately.
 
-Each command makes at most 18 requests and stops on authentication, invalid-model or quota errors. Archive the existing JSON before rerunning; there is no automatic resume. Use only a model/account whose tier you have checked in AI Studio. Requests do not change billing settings. `gemini-2.5-flash-lite` is no longer callable by this new account despite appearing in its legacy model listing.
+## Offline setup and verification
 
-A reproducible offline visual task factory for testing whether image answering models distinguish approval, action execution, and actual completion in synthetic enterprise consoles.
-
-## What is included
-
-- Four generated datasets: cloud eligibility, cloud completion, finance eligibility, finance completion. Each has 12 balanced base cases and matching semantic and nuisance twins (36 PNG screenshots per dataset; 144 total).
-- Separate `public.jsonl` (question and image path) and `private.jsonl` (reference answer, state, and visible evidence). Never send the private file to an evaluated model.
-- A declarative oracle in `verigate/oracle.py` that reads visible text values and does not import the generator policy.
-- Pairwise coverage over feasible, accepted base configurations, not a theoretical unconstrained space.
-- Browser screenshot and DOM text audit. It verifies dimensions, absence of hidden nodes, and every expected visible fact. Human review is still needed for visual ambiguity.
-- A live OpenAI Responses API adapter with image, question-only, and DOM-text controls. It records parse and infrastructure failures separately. The existing run did not receive successful API responses.
-
-## Reproduce
-
-Requires Python 3.11+, Node.js 20+, Playwright and a locally installed Chromium or Edge browser. The Python core uses only the standard library.
+Requires Python 3.11+, Node 20+ and Playwright 1.62.1. Python uses only the standard library. Actual checks used Python 3.12.16, Node 24.19.0 and Windows Edge. A fresh local environment was checked; another physical machine was unavailable.
 
 ```powershell
-python -m unittest discover -s tests -v
-python -m verigate generate --out dataset --domain cloud --question eligible --count 12
-npm install
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+npm ci
+# If Edge is unavailable:
 npx playwright install chromium
-node render-screenshots.js dataset
+python run_all.py --render
+python build_viewer.py
+python report_full.py
 ```
 
-For a live model run after setting `OPENAI_API_KEY`:
+run_all.py makes no model calls: it verifies deterministic generation, browser rendering in a temporary directory when requested, tests, mutations and public export. Frozen evaluated screenshots remain untouched. report_full.py verifies saved input hashes and recomputes reports and hard negatives from stored responses without spending quota. Open viewer.html locally to inspect triplets. The historical pilot report is rebuilt separately as PILOT_BENCHMARK.md.
+
+## Gemini evaluation
+
+Set GEMINI_API_KEY securely in the process environment; never include keys in source, screenshots, chat or ZIP. Restart the app after changing a Windows user variable if necessary.
 
 ```powershell
-python -m verigate evaluate --dataset dataset --model gpt-4.1-mini --limit 3
+python run_full.py --max-requests 54 --interval 4.5 --workers 4
+python report_full.py
 ```
 
-Omit `--limit` to evaluate all records. Actual cost and model availability depend on the account. `evaluation.json` is written alongside the dataset. The adapter does not retry failed calls automatically.
+The runner reuses successful and format-failed responses, retries only missing/transport-failed slots, checks audited screenshot/prompt hashes, globally paces requests, saves after each response, and stops on connection, authentication, model or quota errors. It never changes billing. For a deliberate independent run, use a separate copy and move both full-evaluation.json and the per-dataset evaluation-gemini.json pilot files out of their active paths first; retain the released evidence unchanged. No pending cases means zero API calls.
+
+Google documents free input/output for the selected gemini-3.5-flash-lite tier at https://ai.google.dev/gemini-api/docs/pricing . Check active quotas and billing tier in AI Studio: API responses do not prove charges or billing status. No search/tools or paid upgrades were used. OpenAI remains optional and blocked here by its expired key.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-  A[Typed feasible state] --> B[Deterministic policy]
-  A --> C[HTML renderer]
-  C --> D[Playwright PNG]
-  C --> E[Visible fact extraction]
-  E --> F[Independent oracle]
-  B --> G[Triplet validator]
-  F --> G
-  D --> H[Public dataset]
-  G --> I[Private answers and audit]
-  H --> J[Model adapter]
-  I --> K[Metrics]
-  J --> K
+  A[Strict typed state] --> B[Generator policy]
+  A --> C[Offline HTML renderer]
+  C --> D[PNG and browser facts]
+  D --> E[Independent declarative oracle]
+  B --> F[Triplet verification]
+  E --> F
+  F --> G[Public tasks and private references]
+  D --> H[Layout and screenshot hash audit]
+  H --> I[Model runner]
+  G --> I
+  I --> J[Metrics and observed hard negatives]
 ```
 
-The eligibility question requires both approval and security. Execution is a separate recorded action. Completion requires execution, the corresponding record or receipt, and the production environment. States can represent an invalid action already performed; eligibility and completion must therefore not be conflated. Semantic twins change one decisive field and flip the answer. Nuisance twins reorder information but preserve all facts and the answer.
+Eligibility is approval AND security. Execution is a separate recorded event. Completion is execution AND a present record AND Production, regardless of authorization. Semantic twins change one decisive fact and flip the answer; nuisance twins reorder fields without changing facts or the answer.
 
-## Evidence and limits
+The oracle interprets configs/oracle-rules.json, imports no generator policy, and is checked against actual browser facts and 15 handwritten scenarios in both domains. The 25-fault audit exercises labels, rules, twins, public metadata and actual browser defects. Manual review covers 12 screenshots. These bounded checks do not prove universal soundness or visual sufficiency.
 
-See `PHASE_LOG.md`, `BENCHMARK.md`, and `API_FIX.md`. OpenAI remains blocked by its expired credential; those historical failures are separate from the new Gemini pilot. DOM-text uses actual browser text. No actual OCR control or interactive agent is included. The screenshot audit is not a proof of visual sufficiency, and this small synthetic pilot does not establish production reliability.
+Coverage after acceptance is 58/58 for eligibility and 49/49 for completion within single-flip-capable candidate states. Against all 59 feasible interactions, it is 58/59 and 49/59. Uncovered pairs are listed in generation reports. Base labels are balanced 6 YES / 6 NO per dataset.
+
+## Limits
+
+See PROMPT_REVIEW.md for the closed-world reference assumption and wording caveat; MANUAL_REVIEW.md, CLEAN_SETUP.md, mutation-report.json, visual-layout-audit.json and test-results.txt for executed checks. SOURCE_MAPPING.md maps the recovered Gemini report, preceding critical review and winners-strategy recommendations into this build.
+
+This is a six-factor single-record synthetic benchmark. Finance reuses the abstract policy, not real financial compliance rules. Dense tables, amount/MFA rules, modals, visual-only selection, actual OCR, RL training and autonomous clicking are outside this build. Static errors do not establish cheating. Participant-only schemas/API restrictions are unverified. No submission, organizer integration, production readiness or prize claim is made.

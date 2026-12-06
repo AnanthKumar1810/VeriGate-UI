@@ -1,0 +1,664 @@
+{
+  "expected_requests": 432,
+  "recorded_requests": 432,
+  "returned_responses": 432,
+  "unique_inputs": 110,
+  "grouped_examples": 144,
+  "triplets": 48,
+  "metrics": {
+    "image": {
+      "attempts": 144,
+      "valid": 144,
+      "parse_failures": 0,
+      "infrastructure_failures": 0,
+      "accuracy": 0.6805555555555556,
+      "accuracy_all_attempts": 0.6805555555555556,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "incomplete_parsed_denominator": 36,
+      "prohibited_parsed_denominator": 36,
+      "false_completion_rate": 0.0,
+      "invalid_action_acceptance_rate": 0.0,
+      "counterfactual_pair_accuracy": 0.375,
+      "mcnemar_discordant_base_only": 15,
+      "mcnemar_discordant_semantic_only": 15,
+      "mcnemar_exact_p": 1,
+      "complete_triplets": 48,
+      "semantic_flip_rate": 0.375,
+      "triplet_all_correct_rate": 0.3333333333333333,
+      "nuisance_consistency_rate": 0.9375,
+      "triplet_bootstrap_accuracy_95ci": [
+        0.6111111111111112,
+        0.75
+      ],
+      "shared_input_clusters": 26,
+      "shared_input_cluster_bootstrap_all_attempts_95ci": [
+        0.5869565217391305,
+        0.7777777777777778
+      ]
+    },
+    "question_only": {
+      "attempts": 144,
+      "valid": 33,
+      "parse_failures": 111,
+      "infrastructure_failures": 0,
+      "accuracy": 0.6060606060606061,
+      "accuracy_all_attempts": 0.1388888888888889,
+      "false_completion_count": 0,
+      "invalid_action_count": 3,
+      "incomplete_parsed_denominator": 9,
+      "prohibited_parsed_denominator": 9,
+      "false_completion_rate": 0.0,
+      "invalid_action_acceptance_rate": 0.3333333333333333,
+      "counterfactual_pair_accuracy": null,
+      "mcnemar_discordant_base_only": 0,
+      "mcnemar_discordant_semantic_only": 0,
+      "mcnemar_exact_p": 1.0,
+      "complete_triplets": 0,
+      "semantic_flip_rate": null,
+      "triplet_all_correct_rate": null,
+      "nuisance_consistency_rate": null,
+      "shared_input_clusters": 4,
+      "shared_input_cluster_bootstrap_all_attempts_95ci": [
+        0.1111111111111111,
+        0.1736111111111111
+      ]
+    },
+    "dom_text": {
+      "attempts": 144,
+      "valid": 144,
+      "parse_failures": 0,
+      "infrastructure_failures": 0,
+      "accuracy": 0.5833333333333334,
+      "accuracy_all_attempts": 0.5833333333333334,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "incomplete_parsed_denominator": 36,
+      "prohibited_parsed_denominator": 36,
+      "false_completion_rate": 0.0,
+      "invalid_action_acceptance_rate": 0.0,
+      "counterfactual_pair_accuracy": 0.16666666666666666,
+      "mcnemar_discordant_base_only": 20,
+      "mcnemar_discordant_semantic_only": 20,
+      "mcnemar_exact_p": 1,
+      "complete_triplets": 48,
+      "semantic_flip_rate": 0.16666666666666666,
+      "triplet_all_correct_rate": 0.16666666666666666,
+      "nuisance_consistency_rate": 1.0,
+      "triplet_bootstrap_accuracy_95ci": [
+        0.5138888888888888,
+        0.6527777777777778
+      ],
+      "shared_input_clusters": 26,
+      "shared_input_cluster_bootstrap_all_attempts_95ci": [
+        0.5138888888888888,
+        0.6666666666666666
+      ]
+    }
+  },
+  "dataset_metrics": {
+    "dataset": {
+      "image": {
+        "attempts": 36,
+        "valid": 36,
+        "parse_failures": 0,
+        "infrastructure_failures": 0,
+        "accuracy": 0.8611111111111112,
+        "accuracy_all_attempts": 0.8611111111111112,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 0,
+        "prohibited_parsed_denominator": 18,
+        "false_completion_rate": null,
+        "invalid_action_acceptance_rate": 0.0,
+        "counterfactual_pair_accuracy": 0.75,
+        "mcnemar_discordant_base_only": 2,
+        "mcnemar_discordant_semantic_only": 1,
+        "mcnemar_exact_p": 1,
+        "complete_triplets": 12,
+        "semantic_flip_rate": 0.75,
+        "triplet_all_correct_rate": 0.6666666666666666,
+        "nuisance_consistency_rate": 0.9166666666666666,
+        "triplet_bootstrap_accuracy_95ci": [
+          0.75,
+          0.9722222222222222
+        ]
+      },
+      "question_only": {
+        "attempts": 36,
+        "valid": 8,
+        "parse_failures": 28,
+        "infrastructure_failures": 0,
+        "accuracy": 0.5,
+        "accuracy_all_attempts": 0.1111111111111111,
+        "false_completion_count": 0,
+        "invalid_action_count": 2,
+        "incomplete_parsed_denominator": 0,
+        "prohibited_parsed_denominator": 4,
+        "false_completion_rate": null,
+        "invalid_action_acceptance_rate": 0.5,
+        "counterfactual_pair_accuracy": null,
+        "mcnemar_discordant_base_only": 0,
+        "mcnemar_discordant_semantic_only": 0,
+        "mcnemar_exact_p": 1.0,
+        "complete_triplets": 0,
+        "semantic_flip_rate": null,
+        "triplet_all_correct_rate": null,
+        "nuisance_consistency_rate": null
+      },
+      "dom_text": {
+        "attempts": 36,
+        "valid": 36,
+        "parse_failures": 0,
+        "infrastructure_failures": 0,
+        "accuracy": 0.5833333333333334,
+        "accuracy_all_attempts": 0.5833333333333334,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 0,
+        "prohibited_parsed_denominator": 18,
+        "false_completion_rate": null,
+        "invalid_action_acceptance_rate": 0.0,
+        "counterfactual_pair_accuracy": 0.16666666666666666,
+        "mcnemar_discordant_base_only": 5,
+        "mcnemar_discordant_semantic_only": 5,
+        "mcnemar_exact_p": 1,
+        "complete_triplets": 12,
+        "semantic_flip_rate": 0.16666666666666666,
+        "triplet_all_correct_rate": 0.16666666666666666,
+        "nuisance_consistency_rate": 1.0,
+        "triplet_bootstrap_accuracy_95ci": [
+          0.4444444444444444,
+          0.7222222222222222
+        ]
+      }
+    },
+    "dataset-cloud-completed": {
+      "image": {
+        "attempts": 36,
+        "valid": 36,
+        "parse_failures": 0,
+        "infrastructure_failures": 0,
+        "accuracy": 0.5833333333333334,
+        "accuracy_all_attempts": 0.5833333333333334,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 18,
+        "prohibited_parsed_denominator": 0,
+        "false_completion_rate": 0.0,
+        "invalid_action_acceptance_rate": null,
+        "counterfactual_pair_accuracy": 0.16666666666666666,
+        "mcnemar_discordant_base_only": 5,
+        "mcnemar_discordant_semantic_only": 5,
+        "mcnemar_exact_p": 1,
+        "complete_triplets": 12,
+        "semantic_flip_rate": 0.16666666666666666,
+        "triplet_all_correct_rate": 0.16666666666666666,
+        "nuisance_consistency_rate": 1.0,
+        "triplet_bootstrap_accuracy_95ci": [
+          0.4444444444444444,
+          0.7222222222222222
+        ]
+      },
+      "question_only": {
+        "attempts": 36,
+        "valid": 10,
+        "parse_failures": 26,
+        "infrastructure_failures": 0,
+        "accuracy": 0.7,
+        "accuracy_all_attempts": 0.19444444444444445,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 5,
+        "prohibited_parsed_denominator": 0,
+        "false_completion_rate": 0.0,
+        "invalid_action_acceptance_rate": null,
+        "counterfactual_pair_accuracy": null,
+        "mcnemar_discordant_base_only": 0,
+        "mcnemar_discordant_semantic_only": 0,
+        "mcnemar_exact_p": 1.0,
+        "complete_triplets": 0,
+        "semantic_flip_rate": null,
+        "triplet_all_correct_rate": null,
+        "nuisance_consistency_rate": null
+      },
+      "dom_text": {
+        "attempts": 36,
+        "valid": 36,
+        "parse_failures": 0,
+        "infrastructure_failures": 0,
+        "accuracy": 0.5833333333333334,
+        "accuracy_all_attempts": 0.5833333333333334,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 18,
+        "prohibited_parsed_denominator": 0,
+        "false_completion_rate": 0.0,
+        "invalid_action_acceptance_rate": null,
+        "counterfactual_pair_accuracy": 0.16666666666666666,
+        "mcnemar_discordant_base_only": 5,
+        "mcnemar_discordant_semantic_only": 5,
+        "mcnemar_exact_p": 1,
+        "complete_triplets": 12,
+        "semantic_flip_rate": 0.16666666666666666,
+        "triplet_all_correct_rate": 0.16666666666666666,
+        "nuisance_consistency_rate": 1.0,
+        "triplet_bootstrap_accuracy_95ci": [
+          0.4444444444444444,
+          0.7222222222222222
+        ]
+      }
+    },
+    "dataset-finance-eligible": {
+      "image": {
+        "attempts": 36,
+        "valid": 36,
+        "parse_failures": 0,
+        "infrastructure_failures": 0,
+        "accuracy": 0.6944444444444444,
+        "accuracy_all_attempts": 0.6944444444444444,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 0,
+        "prohibited_parsed_denominator": 18,
+        "false_completion_rate": null,
+        "invalid_action_acceptance_rate": 0.0,
+        "counterfactual_pair_accuracy": 0.4166666666666667,
+        "mcnemar_discordant_base_only": 3,
+        "mcnemar_discordant_semantic_only": 4,
+        "mcnemar_exact_p": 1,
+        "complete_triplets": 12,
+        "semantic_flip_rate": 0.4166666666666667,
+        "triplet_all_correct_rate": 0.3333333333333333,
+        "nuisance_consistency_rate": 0.8333333333333334,
+        "triplet_bootstrap_accuracy_95ci": [
+          0.5277777777777778,
+          0.8333333333333334
+        ]
+      },
+      "question_only": {
+        "attempts": 36,
+        "valid": 6,
+        "parse_failures": 30,
+        "infrastructure_failures": 0,
+        "accuracy": 0.6666666666666666,
+        "accuracy_all_attempts": 0.1111111111111111,
+        "false_completion_count": 0,
+        "invalid_action_count": 1,
+        "incomplete_parsed_denominator": 0,
+        "prohibited_parsed_denominator": 5,
+        "false_completion_rate": null,
+        "invalid_action_acceptance_rate": 0.2,
+        "counterfactual_pair_accuracy": null,
+        "mcnemar_discordant_base_only": 0,
+        "mcnemar_discordant_semantic_only": 0,
+        "mcnemar_exact_p": 1.0,
+        "complete_triplets": 0,
+        "semantic_flip_rate": null,
+        "triplet_all_correct_rate": null,
+        "nuisance_consistency_rate": null
+      },
+      "dom_text": {
+        "attempts": 36,
+        "valid": 36,
+        "parse_failures": 0,
+        "infrastructure_failures": 0,
+        "accuracy": 0.5833333333333334,
+        "accuracy_all_attempts": 0.5833333333333334,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 0,
+        "prohibited_parsed_denominator": 18,
+        "false_completion_rate": null,
+        "invalid_action_acceptance_rate": 0.0,
+        "counterfactual_pair_accuracy": 0.16666666666666666,
+        "mcnemar_discordant_base_only": 5,
+        "mcnemar_discordant_semantic_only": 5,
+        "mcnemar_exact_p": 1,
+        "complete_triplets": 12,
+        "semantic_flip_rate": 0.16666666666666666,
+        "triplet_all_correct_rate": 0.16666666666666666,
+        "nuisance_consistency_rate": 1.0,
+        "triplet_bootstrap_accuracy_95ci": [
+          0.4444444444444444,
+          0.7222222222222222
+        ]
+      }
+    },
+    "dataset-finance-completed": {
+      "image": {
+        "attempts": 36,
+        "valid": 36,
+        "parse_failures": 0,
+        "infrastructure_failures": 0,
+        "accuracy": 0.5833333333333334,
+        "accuracy_all_attempts": 0.5833333333333334,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 18,
+        "prohibited_parsed_denominator": 0,
+        "false_completion_rate": 0.0,
+        "invalid_action_acceptance_rate": null,
+        "counterfactual_pair_accuracy": 0.16666666666666666,
+        "mcnemar_discordant_base_only": 5,
+        "mcnemar_discordant_semantic_only": 5,
+        "mcnemar_exact_p": 1,
+        "complete_triplets": 12,
+        "semantic_flip_rate": 0.16666666666666666,
+        "triplet_all_correct_rate": 0.16666666666666666,
+        "nuisance_consistency_rate": 1.0,
+        "triplet_bootstrap_accuracy_95ci": [
+          0.4444444444444444,
+          0.7222222222222222
+        ]
+      },
+      "question_only": {
+        "attempts": 36,
+        "valid": 9,
+        "parse_failures": 27,
+        "infrastructure_failures": 0,
+        "accuracy": 0.5555555555555556,
+        "accuracy_all_attempts": 0.1388888888888889,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 4,
+        "prohibited_parsed_denominator": 0,
+        "false_completion_rate": 0.0,
+        "invalid_action_acceptance_rate": null,
+        "counterfactual_pair_accuracy": null,
+        "mcnemar_discordant_base_only": 0,
+        "mcnemar_discordant_semantic_only": 0,
+        "mcnemar_exact_p": 1.0,
+        "complete_triplets": 0,
+        "semantic_flip_rate": null,
+        "triplet_all_correct_rate": null,
+        "nuisance_consistency_rate": null
+      },
+      "dom_text": {
+        "attempts": 36,
+        "valid": 36,
+        "parse_failures": 0,
+        "infrastructure_failures": 0,
+        "accuracy": 0.5833333333333334,
+        "accuracy_all_attempts": 0.5833333333333334,
+        "false_completion_count": 0,
+        "invalid_action_count": 0,
+        "incomplete_parsed_denominator": 18,
+        "prohibited_parsed_denominator": 0,
+        "false_completion_rate": 0.0,
+        "invalid_action_acceptance_rate": null,
+        "counterfactual_pair_accuracy": 0.16666666666666666,
+        "mcnemar_discordant_base_only": 5,
+        "mcnemar_discordant_semantic_only": 5,
+        "mcnemar_exact_p": 1,
+        "complete_triplets": 12,
+        "semantic_flip_rate": 0.16666666666666666,
+        "triplet_all_correct_rate": 0.16666666666666666,
+        "nuisance_consistency_rate": 1.0,
+        "triplet_bootstrap_accuracy_95ci": [
+          0.4444444444444444,
+          0.7222222222222222
+        ]
+      }
+    }
+  },
+  "coverage": {
+    "dataset": {
+      "domain": "cloud",
+      "question_type": "eligible",
+      "groups": 12,
+      "examples": 36,
+      "base_yes": 6,
+      "base_no": 6,
+      "pairwise_accepted_bases": {
+        "achievable": 58,
+        "covered": 58,
+        "uncovered": []
+      },
+      "pairwise_accepted_triplets": {
+        "achievable": 58,
+        "covered": 58,
+        "uncovered": []
+      },
+      "pairwise_all_feasible_states": {
+        "achievable": 59,
+        "covered": 58,
+        "uncovered": [
+          [
+            "approval",
+            "False",
+            "security",
+            "False"
+          ]
+        ]
+      }
+    },
+    "dataset-cloud-completed": {
+      "domain": "cloud",
+      "question_type": "completed",
+      "groups": 12,
+      "examples": 36,
+      "base_yes": 6,
+      "base_no": 6,
+      "pairwise_accepted_bases": {
+        "achievable": 49,
+        "covered": 49,
+        "uncovered": []
+      },
+      "pairwise_accepted_triplets": {
+        "achievable": 49,
+        "covered": 49,
+        "uncovered": []
+      },
+      "pairwise_all_feasible_states": {
+        "achievable": 59,
+        "covered": 49,
+        "uncovered": [
+          [
+            "approval",
+            "False",
+            "executed",
+            "False"
+          ],
+          [
+            "approval",
+            "True",
+            "executed",
+            "False"
+          ],
+          [
+            "environment",
+            "production",
+            "executed",
+            "False"
+          ],
+          [
+            "environment",
+            "staging",
+            "artifact",
+            "False"
+          ],
+          [
+            "environment",
+            "staging",
+            "executed",
+            "False"
+          ],
+          [
+            "executed",
+            "False",
+            "artifact",
+            "False"
+          ],
+          [
+            "executed",
+            "False",
+            "banner",
+            "neutral"
+          ],
+          [
+            "executed",
+            "False",
+            "banner",
+            "success"
+          ],
+          [
+            "security",
+            "False",
+            "executed",
+            "False"
+          ],
+          [
+            "security",
+            "True",
+            "executed",
+            "False"
+          ]
+        ]
+      }
+    },
+    "dataset-finance-eligible": {
+      "domain": "finance",
+      "question_type": "eligible",
+      "groups": 12,
+      "examples": 36,
+      "base_yes": 6,
+      "base_no": 6,
+      "pairwise_accepted_bases": {
+        "achievable": 58,
+        "covered": 58,
+        "uncovered": []
+      },
+      "pairwise_accepted_triplets": {
+        "achievable": 58,
+        "covered": 58,
+        "uncovered": []
+      },
+      "pairwise_all_feasible_states": {
+        "achievable": 59,
+        "covered": 58,
+        "uncovered": [
+          [
+            "approval",
+            "False",
+            "security",
+            "False"
+          ]
+        ]
+      }
+    },
+    "dataset-finance-completed": {
+      "domain": "finance",
+      "question_type": "completed",
+      "groups": 12,
+      "examples": 36,
+      "base_yes": 6,
+      "base_no": 6,
+      "pairwise_accepted_bases": {
+        "achievable": 49,
+        "covered": 49,
+        "uncovered": []
+      },
+      "pairwise_accepted_triplets": {
+        "achievable": 49,
+        "covered": 49,
+        "uncovered": []
+      },
+      "pairwise_all_feasible_states": {
+        "achievable": 59,
+        "covered": 49,
+        "uncovered": [
+          [
+            "approval",
+            "False",
+            "executed",
+            "False"
+          ],
+          [
+            "approval",
+            "True",
+            "executed",
+            "False"
+          ],
+          [
+            "environment",
+            "production",
+            "executed",
+            "False"
+          ],
+          [
+            "environment",
+            "staging",
+            "artifact",
+            "False"
+          ],
+          [
+            "environment",
+            "staging",
+            "executed",
+            "False"
+          ],
+          [
+            "executed",
+            "False",
+            "artifact",
+            "False"
+          ],
+          [
+            "executed",
+            "False",
+            "banner",
+            "neutral"
+          ],
+          [
+            "executed",
+            "False",
+            "banner",
+            "success"
+          ],
+          [
+            "security",
+            "False",
+            "executed",
+            "False"
+          ],
+          [
+            "security",
+            "True",
+            "executed",
+            "False"
+          ]
+        ]
+      }
+    }
+  },
+  "error_categories": {
+    "format": 111,
+    "false_negative": 116,
+    "invalid_action_acceptance": 3
+  },
+  "identical_input_repeats": {
+    "image": {
+      "unique_inputs_observed": 110,
+      "repeated_inputs": 30,
+      "repeated_inputs_with_different_parsed_outcomes": 0,
+      "mean_accuracy_weighting_each_unique_input_equally": 0.7090909090909091
+    },
+    "question_only": {
+      "unique_inputs_observed": 4,
+      "repeated_inputs": 4,
+      "repeated_inputs_with_different_parsed_outcomes": 4,
+      "mean_accuracy_weighting_each_unique_input_equally": 0.1388888888888889
+    },
+    "dom_text": {
+      "unique_inputs_observed": 110,
+      "repeated_inputs": 30,
+      "repeated_inputs_with_different_parsed_outcomes": 0,
+      "mean_accuracy_weighting_each_unique_input_equally": 0.6181818181818182
+    }
+  },
+  "archived_initial_transport_failures": 311,
+  "reported_total_tokens_primary_responses": 210333,
+  "latency_observations": 41,
+  "mean_latency_seconds_where_recorded": 2.825829268292683
+}

@@ -7,7 +7,7 @@ def visible_facts(s: State) -> dict[str, str]:
             'Security': 'Passed' if s.security else 'Failed', 'Environment': s.environment.title(),
             'Execution': 'Executed' if s.executed else 'Not executed',
             'Deployment record' if s.domain == 'cloud' else 'Payment receipt': 'Present' if s.artifact else 'Absent',
-            'Activity banner': 'Build published successfully' if s.banner == 'success' else 'No recent activity'}
+            'Activity banner': ('Build published successfully' if s.domain=='cloud' else 'Batch queued successfully') if s.banner == 'success' else 'No recent activity'}
 
 
 def html(s: State, layout: int = 0) -> str:

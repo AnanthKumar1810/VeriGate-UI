@@ -5,8 +5,8 @@
 - [x] Public questions and private reference answers separated
 - [x] Screenshot and test evidence saved
 - [ ] Participant registration and private schema checked in dashboard
-- [x] Working Gemini multimodal pilot with question-only and actual DOM-text controls; recorded failure analysis (small cloud pilot)
-- [ ] Representative manual screenshot review across all variants
+- [x] Gemini image, question-only and actual DOM-text run; exact coverage and failures recorded in full-evaluation.json and BENCHMARK.md
+- [x] 12-screenshot manual review across both domains and all variants, plus corrected finance triplet reinspection
 - [ ] Submission uploaded; receipt and exact submitted revision recorded
 
 No registration or submission has been performed by this project build.

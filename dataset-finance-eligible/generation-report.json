@@ -14,5 +14,17 @@
     "achievable": 58,
     "covered": 58,
     "uncovered": []
+  },
+  "pairwise_all_feasible_states": {
+    "achievable": 59,
+    "covered": 58,
+    "uncovered": [
+      [
+        "approval",
+        "False",
+        "security",
+        "False"
+      ]
+    ]
   }
 }

@@ -25,42 +25,42 @@
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45056
+    "bytes": 45271
   },
   {
     "id": "finance-completed-001-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45132
+    "bytes": 45352
   },
   {
     "id": "finance-completed-001-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45210
+    "bytes": 45440
   },
   {
     "id": "finance-completed-002-base",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44744
+    "bytes": 44949
   },
   {
     "id": "finance-completed-002-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44670
+    "bytes": 44872
   },
   {
     "id": "finance-completed-002-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44817
+    "bytes": 45023
   },
   {
     "id": "finance-completed-003-base",
@@ -130,42 +130,42 @@
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45128
+    "bytes": 45349
   },
   {
     "id": "finance-completed-006-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45056
+    "bytes": 45271
   },
   {
     "id": "finance-completed-006-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 45202
+    "bytes": 45431
   },
   {
     "id": "finance-completed-007-base",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44670
+    "bytes": 44872
   },
   {
     "id": "finance-completed-007-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44744
+    "bytes": 44949
   },
   {
     "id": "finance-completed-007-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44742
+    "bytes": 44947
   },
   {
     "id": "finance-completed-008-base",
@@ -193,42 +193,42 @@
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44755
+    "bytes": 44960
   },
   {
     "id": "finance-completed-009-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44832
+    "bytes": 45037
   },
   {
     "id": "finance-completed-009-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44775
+    "bytes": 44978
   },
   {
     "id": "finance-completed-010-base",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44656
+    "bytes": 44858
   },
   {
     "id": "finance-completed-010-semantic",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44670
+    "bytes": 44872
   },
   {
     "id": "finance-completed-010-nuisance",
     "width": 1280,
     "height": 900,
     "hidden_nodes": 0,
-    "bytes": 44735
+    "bytes": 44937
   },
   {
     "id": "finance-completed-011-base",

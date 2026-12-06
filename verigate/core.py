@@ -19,6 +19,15 @@ class State:
     artifact: bool
     banner: Literal['success', 'neutral'] = 'neutral'
 
+    def __post_init__(self):
+        if self.domain not in ('cloud','finance') or not isinstance(self.target,str) or not self.target:
+            raise ValueError('invalid domain or target')
+        if self.environment not in ('staging','production') or self.banner not in ('success','neutral'):
+            raise ValueError('invalid enum')
+        if any(type(getattr(self,k)) is not bool for k in ('approval','security','executed','artifact')):
+            raise TypeError('state flags must be booleans')
+        if self.artifact and not self.executed: raise ValueError('record requires execution')
+
 
 def feasible(s: State) -> bool:
     if s.domain not in ('cloud', 'finance') or not s.target or s.environment not in ('staging', 'production'):
@@ -51,7 +60,8 @@ VALUES = ((False, True), (False, True), ('staging', 'production'), (False, True)
 def configurations(domain: Domain = 'cloud') -> list[State]:
     out = []
     for row in product(*VALUES):
-        s = State(domain, 'REL-402' if domain == 'cloud' else 'PAY-402', *row)
+        try: s = State(domain, 'REL-402' if domain == 'cloud' else 'PAY-402', *row)
+        except ValueError: continue
         if feasible(s):
             out.append(s)
     return out
@@ -73,7 +83,8 @@ def decisive_twin(s: State, q: Question) -> tuple[State, str] | None:
     for field in ('approval', 'security', 'executed', 'artifact', 'environment'):
         old = getattr(s, field)
         new = ('production' if old == 'staging' else 'staging') if field == 'environment' else not old
-        t = replace(s, **{field: new})
+        try: t = replace(s, **{field: new})
+        except ValueError: continue
         if feasible(t) and answer(s, q) != answer(t, q):
             return t, field
     return None

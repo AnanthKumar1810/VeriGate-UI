@@ -8,11 +8,39 @@ test_pipeline_and_leak_mutation (test_core.CoreTests.test_pipeline_and_leak_muta
 test_policy_mutation_rejected_by_independent_oracle (test_core.CoreTests.test_policy_mutation_rejected_by_independent_oracle) ... ok
 test_auth_failure_stops_and_is_saved (test_evaluation.EvaluationTests.test_auth_failure_stops_and_is_saved) ... ok
 test_controls_send_browser_text_without_private_truth (test_evaluation.EvaluationTests.test_controls_send_browser_text_without_private_truth) ... ok
+test_exact_paired_test_and_failure_denominators (test_evaluation.EvaluationTests.test_exact_paired_test_and_failure_denominators) ... ok
 test_flip_is_not_correctness (test_evaluation.EvaluationTests.test_flip_is_not_correctness) ... ok
+test_public_export_is_opaque_and_deduplicated (test_export.ExportTests.test_public_export_is_opaque_and_deduplicated) ... ok
+Exported 110 unique opaque public tasks from 144 grouped examples; truth kept outside public/
+saved=1/18 cloud-eligible-000-base image ok
+saved=2/18 cloud-eligible-000-base question_only ok
+saved=3/18 cloud-eligible-000-base dom_text ok
+saved=4/18 cloud-eligible-000-semantic image ok
+saved=5/18 cloud-eligible-000-semantic question_only ok
+saved=6/18 cloud-eligible-000-semantic dom_text ok
+saved=7/18 cloud-eligible-000-nuisance image ok
+saved=8/18 cloud-eligible-000-nuisance question_only ok
+saved=9/18 cloud-eligible-000-nuisance dom_text ok
+saved=10/18 cloud-eligible-001-base image ok
+saved=11/18 cloud-eligible-001-base question_only ok
+saved=12/18 cloud-eligible-001-base dom_text ok
+saved=13/18 cloud-eligible-001-semantic image ok
+saved=14/18 cloud-eligible-001-semantic question_only ok
+saved=15/18 cloud-eligible-001-semantic dom_text ok
+saved=16/18 cloud-eligible-001-nuisance image ok
+saved=17/18 cloud-eligible-001-nuisance question_only ok
+saved=18/18 cloud-eligible-001-nuisance dom_text ok
+Finished; results in full-evaluation.json
+Finished; results in full-evaluation.json
+test_resume_skips_success_and_parse_failures (test_full.FullRunTests.test_resume_skips_success_and_parse_failures) ... ok
 test_image_payload_and_response (test_gemini.GeminiTests.test_image_payload_and_response) ... ok
 test_quota_error_sanitized (test_gemini.GeminiTests.test_quota_error_sanitized) ... ok
+test_actual_browser_facts_match_oracle (test_references.ReferenceTests.test_actual_browser_facts_match_oracle) ... ok
+test_fifteen_handwritten_cases_both_domains (test_references.ReferenceTests.test_fifteen_handwritten_cases_both_domains) ... ok
+test_oracle_import_isolation (test_references.ReferenceTests.test_oracle_import_isolation) ... ok
+test_strict_state (test_references.ReferenceTests.test_strict_state) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.126s
+Ran 20 tests in 1.083s
 
 OK

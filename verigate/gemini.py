@@ -17,7 +17,7 @@ def call_gemini(question, image, model):
     if process.returncode: raise APIError(0,'transport_process_failure')
     envelope=json.loads(process.stdout)
     if envelope['status']!=200:
-        raise APIError(envelope['status'],envelope.get('body',{}).get('error',{}).get('status','transport_failure'))
+        raise APIError(envelope['status'],envelope.get('body',{}).get('error',{}).get('status') or envelope.get('code','transport_failure'))
     result=envelope['body']; candidates=result.get('candidates',[])
     text=''.join(p.get('text','') for c in candidates for p in c.get('content',{}).get('parts',[]) if not p.get('thought'))
     return {'raw':text,'parsed':parse_yes_no(text),'response_id':result.get('responseId'),

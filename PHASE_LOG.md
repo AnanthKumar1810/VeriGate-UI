@@ -1,5 +1,36 @@
 # Phase log — 6 December 2026
 
+## Final completion pass (supersedes historical checkpoint notes below)
+
+Final recorded result: 432/432 provider responses, zero unresolved infrastructure failures. Image: 98/144 correct; DOM-text: 84/144; question-only: 20/144 across all attempts, with 33 parsed and 111 strict-format failures. All wrong parsed image/DOM answers were false negatives; no false completion or invalid action acceptance was observed in those two controls (denominators in summary). The three invalid-action YES answers occurred in question-only. BENCHMARK.md, benchmark-summary.json and error-review.json are derived from the final records. All 20 tests and the 25-mutant audit passed. Source and ZIP packaging are the final remaining local steps; submission remains explicitly disabled.
+
+The original Gemini source report was retrieved through connected Drive and read; SOURCE_MAPPING.md records the applied recommendations and rejected scope/claim inflation. Added strict state validation, a separate declarative JSON oracle, 15 handwritten scenarios tested in both domains, import isolation, and checks against actual browser facts. The detailed browser audit passed all 144 PNGs, including exact screenshot-to-renderer hashes. The 25 production/browser mutations were caught. The public exporter now removes group/variant labels and deduplicates 144 grouped examples into 110 opaque tasks; private truth stays outside public/. Tests now include resume behavior, public export and exact paired-statistic denominators.
+
+A full 432-slot Gemini run was started by reusing the 36 saved pilot responses. The first long sweep suffered 311 transport failures before HTTP responses. These are archived in full-evaluation-first-attempt.json. A fresh connection succeeded, so remaining cases were retried in bounded, paced batches of 54 with circuit-breaker stops on connection/quota errors. The latest full-evaluation.json is authoritative; the full report is rebuilt by report_full.py, not manually invented. Successful and format-failed responses were retained. No billing settings were changed. Finance's inherited cloud banner was corrected and its screenshots regenerated before successful finance requests; cloud inputs remained frozen.
+
+Fresh local installation: a separate directory and new Python venv, npm ci from the lockfile, tests, layout audit, mutations and run_all.py passed (CLEAN_SETUP.md). This is the same Windows laptop, not a second machine. The local viewer's group switch, image loading and reference toggle were browser-tested. The 12-image manual review and reinspection of the corrected finance triplet are logged in MANUAL_REVIEW.md.
+
+Commands executed in this pass:
+
+```text
+python -u run_full.py --interval 4.5 --workers 3 --max-requests 396
+python -u run_full.py --interval 4.5 --workers 2 --max-requests 54
+python -u run_full.py --interval 4.5 --workers 4 --max-requests 54  (bounded continuation batches)
+node audit-visuals.js                 144 passed
+node audit-mutations.js               5/5 browser faults caught
+python audit_mutations.py             25/25 combined faults caught
+python -m unittest discover -s tests -v   20 passed
+python export_public.py               110 unique public tasks / 144 private grouped examples
+npm ci --ignore-scripts --no-audit --no-fund  clean local install passed
+python run_all.py                     offline verification passed in fresh environment
+python build_viewer.py
+node verify-viewer.js                 passed
+python refresh_coverage.py            all-feasible gaps explicitly recorded
+python report_full.py                 derives actual scores, errors and hard negatives
+```
+
+External blockers remain in BLOCKERS.md: participant-specific dashboard rules, an OpenAI key for that optional comparison, and a second physical machine/cross-OS test. Prompt wording and repeated-input limitations are disclosed in PROMPT_REVIEW.md. Optional dense GUI, actual OCR and agent/RL features are outside this revised static build. No submission has been made.
+
 ## Gemini live evaluation follow-up
 
 Final pilot: 36 requests / 12 cases / 4 matched triplets; image 11/12 correct, DOM-text 10/12, question-only 12 parse failures, zero infrastructure errors in the replacement-model runs. All 13 regression tests passed. Completion screenshot 000-semantic was manually inspected and its reference confirmed. BENCHMARK.md and the input manifest are derived from saved records. The finance datasets remain offline only. No claim of full-dataset evaluation or measured billing is made.

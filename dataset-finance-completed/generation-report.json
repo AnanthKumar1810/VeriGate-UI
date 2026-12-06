@@ -14,5 +14,71 @@
     "achievable": 49,
     "covered": 49,
     "uncovered": []
+  },
+  "pairwise_all_feasible_states": {
+    "achievable": 59,
+    "covered": 49,
+    "uncovered": [
+      [
+        "approval",
+        "False",
+        "executed",
+        "False"
+      ],
+      [
+        "approval",
+        "True",
+        "executed",
+        "False"
+      ],
+      [
+        "environment",
+        "production",
+        "executed",
+        "False"
+      ],
+      [
+        "environment",
+        "staging",
+        "artifact",
+        "False"
+      ],
+      [
+        "environment",
+        "staging",
+        "executed",
+        "False"
+      ],
+      [
+        "executed",
+        "False",
+        "artifact",
+        "False"
+      ],
+      [
+        "executed",
+        "False",
+        "banner",
+        "neutral"
+      ],
+      [
+        "executed",
+        "False",
+        "banner",
+        "success"
+      ],
+      [
+        "security",
+        "False",
+        "executed",
+        "False"
+      ],
+      [
+        "security",
+        "True",
+        "executed",
+        "False"
+      ]
+    ]
   }
 }

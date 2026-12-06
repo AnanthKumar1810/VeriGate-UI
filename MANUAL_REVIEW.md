@@ -1,0 +1,7 @@
+# Manual screenshot review
+
+On December 6, 2026 the assistant inspected these 12 actual PNGs at full image resolution: base, semantic and nuisance variants of cloud-eligible-001, cloud-completed-000, finance-eligible-005 and finance-completed-010. All labels and decisive values were legible; no visible overlap or clipping was found. Semantic changes were confined to the decisive displayed approval or environment; nuisance changes reordered fields without changing values. These examples cover both domains, both benchmark predicates, positive and negative bases, and active/neutral banners.
+
+The finance examples revealed an inappropriate cloud build banner inherited from the shared template. It was changed to “Batch queued successfully” before any successful finance API evaluation; finance generation and browser audit were rerun. No successful cloud screenshot or prompt was changed. The source artifact is versioned; the earlier transport-failure archive predates this correction and contains no successful finance response. This manual review supports clarity of these simple fixtures, not real-world enterprise UI realism or every possible display/device.
+
+The regenerated finance-completed-010 base/semantic/nuisance PNGs were then inspected again at full resolution. The queued banner was correct, values were legible, the semantic environment changed Staging to Production, and the nuisance arrangement preserved the values.

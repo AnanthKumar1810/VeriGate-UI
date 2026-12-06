@@ -39,3 +39,15 @@ class EvaluationTests(unittest.TestCase):
         m=metrics(records)['image']
         self.assertEqual(m['semantic_flip_rate'],1)
         self.assertEqual(m['triplet_all_correct_rate'],0)
+
+    def test_exact_paired_test_and_failure_denominators(self):
+        records=[]
+        for i in range(4):
+            base_correct=i<3
+            for variant,truth,prediction in [('base',False,not base_correct),('semantic',True,not base_correct),('nuisance',False,not base_correct)]:
+                records.append(dict(control='image',status='ok',group=str(i),variant=variant,parsed=prediction,truth=truth,question_type='completed'))
+        result=metrics(records)['image']
+        self.assertEqual(result['mcnemar_exact_p'],0.625)
+        self.assertEqual(result['counterfactual_pair_accuracy'],0)
+        self.assertEqual(result['incomplete_parsed_denominator'],8)
+        self.assertEqual(result['false_completion_count'],2)

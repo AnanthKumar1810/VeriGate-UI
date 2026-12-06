@@ -1,0 +1,27 @@
+[
+  {
+    "category": "rendering",
+    "mutation": 0,
+    "caught": true
+  },
+  {
+    "category": "rendering",
+    "mutation": 1,
+    "caught": true
+  },
+  {
+    "category": "rendering",
+    "mutation": 2,
+    "caught": true
+  },
+  {
+    "category": "rendering",
+    "mutation": 3,
+    "caught": true
+  },
+  {
+    "category": "rendering",
+    "mutation": 4,
+    "caught": true
+  }
+]

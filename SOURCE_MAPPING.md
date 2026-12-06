@@ -1,0 +1,25 @@
+# Research and implementation mapping
+
+The original “Document from Siddhu” was retrieved from the connected Google Drive on December 6, 2026: https://docs.google.com/document/d/1FVcY_N0FEec1JiQSCqrXfP_ndniHs3Iv/edit . Its 139,176-character extracted text was read alongside the preceding critical review and the December 3 rewritten “What Actually Wins Major AI Hackathons in Late 2026” report (Hackathon_Report_Expanded_Draft.docx). Research claims are not treated as verified implementation results or official rules.
+
+| Recommendation | Applied evidence / decision |
+|---|---|
+| Separate permission, execution, completion | Three independent typed-state predicates; 15 handwritten cases in both domains |
+| Feasible deterministic pairwise coverage | Six factors; 58/58 and 49/49 only within single-flip-capable candidates. Against all feasible states: 58/59 and 49/59, with gaps listed. No claim of the proposal’s 245 pairs |
+| Matched semantic/nuisance triplets | One decisive fact change, unchanged questions; nuisance is field reordering |
+| Independent declarative oracle | configs/oracle-rules.json; isolated evaluator; browser-extracted facts checked against private truth; import isolation test |
+| Browser visibility verification | Detailed layout audit of all 144 screenshots, browser mutations, 12 manual screenshot reviews; no arbitrary pixel-difference proof |
+| Five mutation classes | 25 actual production/browser injections with mutation-report.json; bounded fault coverage, not proof of soundness |
+| Opaque public export | exports/public contains 110 unique image/question tasks, no answer/group/variant fields; private mapping remains outside public |
+| Real image/question-only/DOM-text controls | Gemini responses recorded with strict parsing; DOM text is browser innerText, not OCR |
+| Group statistics | Triplet bootstrap, shared-input cluster bootstrap, explicit denominators, descriptive McNemar; no per-image independence claim |
+| Hard negatives and diagnostics | report_full.py exports observed wrong image/DOM answers separately from format/infrastructure errors |
+| Winners report: evidence before claims | Raw responses, phase log, offline verification, public/private export and demo; no prize probability or invented performance |
+| Winners report: verifier negative tests | Mutation audit and adversarial fixtures |
+| Winners report: zero-key replay | Saved dataset, reports and run_all.py work without a model key |
+
+## Deliberately outside this revised build
+
+Dense multi-row visual selection, modal affordances, dark themes, monetary payout thresholds/MFA, actual OCR, a second paid model, and a live clicking agent were proposals or extensions, not completed features. Finance is a payout workflow skin over the same explicit six-factor policy. It is not a financial compliance product. The report’s RL rewards and cheat_detected flag were rejected by the critical review: static predictions cannot establish reward hacking. Its claim that triplets are automatically balanced was corrected by balancing base labels. No unverified corporate revenue, stakeholder/judge preferences, novelty assertion or competitor benchmark figure is used as evidence of this build.
+
+The public event page confirms the deadline, 1–4 team size, broad PS2 deliverables and rubric. Portal-specific schema, eligibility confirmation for this user, allowed API restrictions and upload constraints require participant access. Nothing was submitted.

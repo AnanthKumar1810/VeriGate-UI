@@ -9,5 +9,5 @@ process.stdin.on('end',async()=>{
       method:'POST',signal:AbortSignal.timeout(45000),
       headers:{'x-goog-api-key':process.env.GEMINI_API_KEY,'Content-Type':'application/json'},body:JSON.stringify(payload)});
     console.log(JSON.stringify({status:response.status,body:await response.json()}));
-  } catch(error) { console.log(JSON.stringify({status:0,error:error.name})); }
+  } catch(error) { console.log(JSON.stringify({status:0,error:error.name,code:error.cause?.code||error.name})); }
 });

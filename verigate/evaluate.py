@@ -1,5 +1,6 @@
 from __future__ import annotations
 import base64, json, os, random, subprocess, time
+from math import comb
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -88,11 +89,21 @@ def metrics(records: list[dict]) -> dict:
         correct=sum(r['parsed']==r['truth'] for r in valid)
         false_completion=sum(r['question_type']=='completed' and r['parsed'] is True and r['truth'] is False for r in valid)
         invalid_action=sum(r['question_type']=='eligible' and r['parsed'] is True and r['truth'] is False for r in valid)
+        incomplete=sum(r['question_type']=='completed' and r['truth'] is False for r in valid)
+        prohibited=sum(r['question_type']=='eligible' and r['truth'] is False for r in valid)
+        b=sum(g['base']['parsed']==g['base']['truth'] and g['semantic']['parsed']!=g['semantic']['truth'] for g in triples)
+        c=sum(g['base']['parsed']!=g['base']['truth'] and g['semantic']['parsed']==g['semantic']['truth'] for g in triples)
         output[control]={'attempts':len(subset),'valid':len(valid),'parse_failures':sum(r['status']=='parse_failure' for r in subset),
                          'infrastructure_failures':sum(r['status']=='infrastructure_failure' for r in subset),
                          'accuracy':correct/len(valid) if valid else None,
                          'accuracy_all_attempts':correct/len(subset) if subset else None,
                          'false_completion_count':false_completion,'invalid_action_count':invalid_action,
+                         'incomplete_parsed_denominator':incomplete,'prohibited_parsed_denominator':prohibited,
+                         'false_completion_rate':false_completion/incomplete if incomplete else None,
+                         'invalid_action_acceptance_rate':invalid_action/prohibited if prohibited else None,
+                         'counterfactual_pair_accuracy':sum(g['base']['parsed']==g['base']['truth'] and g['semantic']['parsed']==g['semantic']['truth'] for g in triples)/len(triples) if triples else None,
+                         'mcnemar_discordant_base_only':b,'mcnemar_discordant_semantic_only':c,
+                         'mcnemar_exact_p':min(1,2*sum(comb(b+c,k) for k in range(min(b,c)+1))/(2**(b+c))) if b+c else 1.0,
                          'complete_triplets':len(triples),
                          'semantic_flip_rate':sum(g['base']['parsed']!=g['semantic']['parsed'] for g in triples)/len(triples) if triples else None,
                          'triplet_all_correct_rate':sum(all(r['parsed']==r['truth'] for r in g.values()) for g in triples)/len(triples) if triples else None,
