@@ -28,3 +28,8 @@ Raw verification output is included in `evidence/docker-verification.txt`. The f
 ## Practical limits
 
 This verifies a Linux container on the same physical Windows machine used for development. It does not prove another physical machine's configuration or the organizer's unpublished image. The image tag fixes the Playwright release but is not a digest lock for every operating-system package. Browser pixels can differ across operating systems; the released evaluation hashes always refer to the frozen supplied inputs. Initial dependency downloads require working registry access and disk space.
+
+
+## Independent hosted check
+
+The GitHub-hosted Ubuntu workflow also completed successfully for implementation commit `fc97e7f169d680f54c8a73dbc1da4ac661a18e2e`: https://github.com/AnanthKumar1810/VeriGate-UI/actions/runs/47666567297 . Its job log is included in evidence/github-ci.txt. This adds a separate hosted environment to the local test; it does not certify the organizer's unpublished environment. Later changes in this release concern documentation and the video artifacts; the verification workflow also runs on subsequent pushes.

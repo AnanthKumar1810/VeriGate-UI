@@ -42,7 +42,7 @@ The frozen benchmark has 144 grouped examples / 48 triplets across four datasets
 
 ## Offline setup and verification
 
-Requires Python 3.11+, Node 20+ and Playwright 1.62.1. Python uses only the standard library. Actual checks used Python 3.12.16, Node 24.19.0 and Windows Edge. A fresh local environment was checked; another physical machine was unavailable.
+Requires Python 3.11+, Node 20+ and Playwright 1.62.1. Python uses only the standard library. Actual checks used Python 3.12.16, Node 24.19.0 and Windows Edge. A fresh local environment, a Linux Docker run and an independent GitHub-hosted Ubuntu Docker run were checked.
 
 ```powershell
 python -m venv .venv

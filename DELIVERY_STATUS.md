@@ -23,10 +23,15 @@ The participant dashboard and official guide have now been inspected. Required f
 
 1. The reviewed guide supplies no additional Track 2 data schema or model allowlist. User-specific eligibility still requires the participant's confirmation.
 2. OpenAI comparison requires replacing its expired key. This does not block the completed Gemini run.
-3. Another physical machine / cross-OS test is unavailable; only a clean local Windows setup was verified.
+3. Local Windows setup and Linux Docker verification now have a passing independent GitHub-hosted Ubuntu Docker check. No separately inspected physical workstation is claimed.
 
 ## Scope and evidence limits
 
 The project includes the original six-factor suite and the separately evaluated GUI extension, not every proposed feature in the research report. Finance uses abstract policies without monetary thresholds, MFA or real AML compliance. Actual OCR, RL training and a model-driven interactive agent are not included; the GUI's local sandbox controls are interactive and browser-tested. PROMPT_REVIEW.md explains the legacy wording caveat; the GUI set uses explicit if-and-only-if rules. Legacy coverage is 58/59 or 49/59 across all feasible states. Shared-input correlation and sample sizes are disclosed. No general model correctness, production readiness or winning claim is made.
 
 No registration or submission has been performed. The package is ready for review and further use under these stated limits.
+
+
+## Final materials
+
+The public repository, 11-slide solution PDF, actual 2 min 28 sec captioned video, detailed technical brief and character-checked form drafts are now prepared. Submission readiness and evidence are listed in submission/SUBMISSION_READINESS.md. The adjacent release manifest records the final ZIP and public checks. Participant eligibility confirmation and explicit user approval remain pending; nothing has been submitted.

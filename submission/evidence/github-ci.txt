@@ -1,0 +1,506 @@
+﻿2026-12-06T15:22:58.1913395Z Current runner version: '2.338.2'
+2026-12-06T15:22:58.1935702Z ##[group]Runner Image Provisioner
+2026-12-06T15:22:58.1936624Z Hosted Compute Agent
+2026-12-06T15:22:58.1937419Z Version: 20261111.635
+2026-12-06T15:22:58.1938140Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T15:22:58.1939021Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T15:22:58.1940054Z Worker ID: {f1f0178d-bdb8-421b-830e-7fed618ea5cc}
+2026-12-06T15:22:58.1940824Z Region: eastus2
+2026-12-06T15:22:58.1942052Z Cloud: Azure
+2026-12-06T15:22:58.1942707Z ##[endgroup]
+2026-12-06T15:22:58.1944475Z ##[group]Operating System
+2026-12-06T15:22:58.1945225Z Ubuntu
+2026-12-06T15:22:58.1945861Z 26.04.1
+2026-12-06T15:22:58.1946572Z LTS
+2026-12-06T15:22:58.1947155Z ##[endgroup]
+2026-12-06T15:22:58.1947789Z ##[group]Runner Image
+2026-12-06T15:22:58.1948624Z Image: ubuntu-26.04
+2026-12-06T15:22:58.1949326Z Version: 20261129.15.1
+2026-12-06T15:22:58.1951198Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-06T15:22:58.1953004Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-06T15:22:58.1954280Z ##[endgroup]
+2026-12-06T15:22:58.1955559Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T15:22:58.1958018Z Contents: read
+2026-12-06T15:22:58.1958736Z Metadata: read
+2026-12-06T15:22:58.1959492Z ##[endgroup]
+2026-12-06T15:22:58.1962432Z Secret source: Actions
+2026-12-06T15:22:58.1963628Z Cache mode: write
+2026-12-06T15:22:58.1964427Z Prepare workflow directory
+2026-12-06T15:22:58.2339500Z Prepare all required actions
+2026-12-06T15:22:58.2422032Z Getting action download info
+2026-12-06T15:22:58.4185219Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-06T15:22:58.6909559Z Complete job name: verify
+2026-12-06T15:22:58.7629296Z ##[group]Run actions/checkout@v4
+2026-12-06T15:22:58.7630186Z with:
+2026-12-06T15:22:58.7630579Z   repository: AnanthKumar1810/VeriGate-UI
+2026-12-06T15:22:58.7633614Z   token: ***
+2026-12-06T15:22:58.7633978Z   ssh-strict: true
+2026-12-06T15:22:58.7634348Z   ssh-user: git
+2026-12-06T15:22:58.7634720Z   persist-credentials: true
+2026-12-06T15:22:58.7635129Z   clean: true
+2026-12-06T15:22:58.7635505Z   sparse-checkout-cone-mode: true
+2026-12-06T15:22:58.7635932Z   fetch-depth: 1
+2026-12-06T15:22:58.7636290Z   fetch-tags: false
+2026-12-06T15:22:58.7636663Z   show-progress: true
+2026-12-06T15:22:58.7637033Z   lfs: false
+2026-12-06T15:22:58.7637380Z   submodules: false
+2026-12-06T15:22:58.7637747Z   set-safe-directory: true
+2026-12-06T15:22:58.7638163Z   allow-unsafe-pr-checkout: false
+2026-12-06T15:22:58.7638763Z ##[endgroup]
+2026-12-06T15:22:59.1221446Z Syncing repository: AnanthKumar1810/VeriGate-UI
+2026-12-06T15:22:59.1223850Z ##[group]Getting Git version info
+2026-12-06T15:22:59.1224981Z Working directory is '/home/runner/work/VeriGate-UI/VeriGate-UI'
+2026-12-06T15:22:59.1226102Z [command]/usr/bin/git version
+2026-12-06T15:22:59.1226571Z git version 2.56.1
+2026-12-06T15:22:59.1231990Z ##[endgroup]
+2026-12-06T15:22:59.1245407Z Temporarily overriding HOME='/home/runner/work/_temp/b8117aa8-80c7-4eac-b269-fc8f6e0b0fdf' before making global git config changes
+2026-12-06T15:22:59.1247049Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T15:22:59.1250933Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/VeriGate-UI/VeriGate-UI
+2026-12-06T15:22:59.1325477Z Deleting the contents of '/home/runner/work/VeriGate-UI/VeriGate-UI'
+2026-12-06T15:22:59.1328591Z ##[group]Initializing the repository
+2026-12-06T15:22:59.1332948Z [command]/usr/bin/git init /home/runner/work/VeriGate-UI/VeriGate-UI
+2026-12-06T15:22:59.1407093Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T15:22:59.1408506Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T15:22:59.1409378Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T15:22:59.1410526Z hint: call:
+2026-12-06T15:22:59.1410896Z hint:
+2026-12-06T15:22:59.1411368Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T15:22:59.1411927Z hint:
+2026-12-06T15:22:59.1412448Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T15:22:59.1413274Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T15:22:59.1413926Z hint:
+2026-12-06T15:22:59.1414295Z hint: 	git branch -m <name>
+2026-12-06T15:22:59.1414723Z hint:
+2026-12-06T15:22:59.1415293Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T15:22:59.1426641Z Initialized empty Git repository in /home/runner/work/VeriGate-UI/VeriGate-UI/.git/
+2026-12-06T15:22:59.1436316Z [command]/usr/bin/git remote add origin https://github.com/AnanthKumar1810/VeriGate-UI
+2026-12-06T15:22:59.1492057Z ##[endgroup]
+2026-12-06T15:22:59.1493256Z ##[group]Disabling automatic garbage collection
+2026-12-06T15:22:59.1494418Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T15:22:59.1542651Z ##[endgroup]
+2026-12-06T15:22:59.1544332Z ##[group]Setting up auth
+2026-12-06T15:22:59.1545571Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T15:22:59.1568924Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T15:22:59.2374640Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T15:22:59.2415874Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T15:22:59.2671026Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T15:22:59.2706644Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T15:22:59.2955952Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T15:22:59.3138920Z ##[endgroup]
+2026-12-06T15:22:59.3139711Z ##[group]Fetching the repository
+2026-12-06T15:22:59.3147156Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +fc97e7f169d680f54c8a73dbc1da4ac661a18e2e:refs/remotes/origin/main
+2026-12-06T15:22:59.6652949Z From https://github.com/AnanthKumar1810/VeriGate-UI
+2026-12-06T15:22:59.6654915Z  * [new ref]         fc97e7f169d680f54c8a73dbc1da4ac661a18e2e -> origin/main
+2026-12-06T15:22:59.6657666Z ##[endgroup]
+2026-12-06T15:22:59.6658588Z ##[group]Determining the checkout info
+2026-12-06T15:22:59.6659678Z ##[endgroup]
+2026-12-06T15:22:59.6660538Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T15:22:59.6704547Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T15:22:59.6733304Z ##[group]Checking out the ref
+2026-12-06T15:22:59.6736703Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-06T15:22:59.7534771Z Switched to a new branch 'main'
+2026-12-06T15:22:59.7536813Z branch 'main' set up to track 'origin/main'.
+2026-12-06T15:22:59.7546939Z ##[endgroup]
+2026-12-06T15:22:59.7588906Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T15:22:59.7613927Z fc97e7f169d680f54c8a73dbc1da4ac661a18e2e
+2026-12-06T15:22:59.7863001Z ##[group]Run docker build -t verigate-ui:verify .
+2026-12-06T15:22:59.7864365Z [36;1mdocker build -t verigate-ui:verify .[0m
+2026-12-06T15:22:59.7900480Z shell: /usr/bin/bash -e {0}
+2026-12-06T15:22:59.7901455Z ##[endgroup]
+2026-12-06T15:23:00.5753046Z #0 building with "default" instance using docker driver
+2026-12-06T15:23:00.5753312Z 
+2026-12-06T15:23:00.5753438Z #1 [internal] load build definition from Dockerfile
+2026-12-06T15:23:00.5753729Z #1 transferring dockerfile: 297B done
+2026-12-06T15:23:00.5754347Z #1 DONE 0.0s
+2026-12-06T15:23:00.5754456Z 
+2026-12-06T15:23:00.5754656Z #2 [internal] load metadata for mcr.microsoft.com/playwright:v1.62.1-noble
+2026-12-06T15:23:00.6699538Z #2 DONE 0.2s
+2026-12-06T15:23:00.7790408Z 
+2026-12-06T15:23:00.7821435Z #3 [internal] load .dockerignore
+2026-12-06T15:23:00.7827614Z #3 transferring context: 139B done
+2026-12-06T15:23:00.7828511Z #3 DONE 0.0s
+2026-12-06T15:23:00.7829075Z 
+2026-12-06T15:23:00.7832208Z #4 [1/5] FROM mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e
+2026-12-06T15:23:00.7833868Z #4 resolve mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e 0.0s done
+2026-12-06T15:23:00.7834683Z #4 DONE 0.1s
+2026-12-06T15:23:00.7834859Z 
+2026-12-06T15:23:00.7834969Z #5 [internal] load build context
+2026-12-06T15:23:00.9401679Z #5 transferring context: 17.83MB 0.1s done
+2026-12-06T15:23:00.9402029Z #5 DONE 0.2s
+2026-12-06T15:23:00.9402306Z 
+2026-12-06T15:23:00.9402713Z #4 [1/5] FROM mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e
+2026-12-06T15:23:00.9403699Z #4 sha256:782c0a3f363f1fe1bfe2815ccea30eabeb14192d8736420971909a2b587fc0e5 15.73MB / 110.24MB 0.2s
+2026-12-06T15:23:01.0896408Z #4 sha256:782c0a3f363f1fe1bfe2815ccea30eabeb14192d8736420971909a2b587fc0e5 47.19MB / 110.24MB 0.3s
+2026-12-06T15:23:01.0897347Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 22.02MB / 296.23MB 0.2s
+2026-12-06T15:23:01.0898142Z #4 sha256:64112f4c67a22e08d1cb58235f61f32090e71513735bc1d9d8eb943ef08fd22c 15.73MB / 116.16MB 0.2s
+2026-12-06T15:23:01.0898934Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 16.78MB / 287.09MB 0.2s
+2026-12-06T15:23:01.2398527Z #4 sha256:782c0a3f363f1fe1bfe2815ccea30eabeb14192d8736420971909a2b587fc0e5 77.59MB / 110.24MB 0.5s
+2026-12-06T15:23:01.2402585Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 53.48MB / 296.23MB 0.3s
+2026-12-06T15:23:01.2418047Z #4 sha256:64112f4c67a22e08d1cb58235f61f32090e71513735bc1d9d8eb943ef08fd22c 47.19MB / 116.16MB 0.3s
+2026-12-06T15:23:01.2419044Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 48.23MB / 287.09MB 0.3s
+2026-12-06T15:23:01.3911623Z #4 sha256:782c0a3f363f1fe1bfe2815ccea30eabeb14192d8736420971909a2b587fc0e5 104.86MB / 110.24MB 0.6s
+2026-12-06T15:23:01.3913040Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 84.93MB / 296.23MB 0.5s
+2026-12-06T15:23:01.3920442Z #4 sha256:64112f4c67a22e08d1cb58235f61f32090e71513735bc1d9d8eb943ef08fd22c 75.50MB / 116.16MB 0.5s
+2026-12-06T15:23:01.3930560Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 76.55MB / 287.09MB 0.5s
+2026-12-06T15:23:01.5394109Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 114.29MB / 296.23MB 0.6s
+2026-12-06T15:23:01.5394932Z #4 sha256:64112f4c67a22e08d1cb58235f61f32090e71513735bc1d9d8eb943ef08fd22c 104.86MB / 116.16MB 0.6s
+2026-12-06T15:23:01.5395937Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 109.05MB / 287.09MB 0.6s
+2026-12-06T15:23:01.6897060Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 153.09MB / 296.23MB 0.8s
+2026-12-06T15:23:01.6897866Z #4 sha256:64112f4c67a22e08d1cb58235f61f32090e71513735bc1d9d8eb943ef08fd22c 116.16MB / 116.16MB 0.8s
+2026-12-06T15:23:01.6899047Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 150.99MB / 287.09MB 0.8s
+2026-12-06T15:23:01.8398926Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 186.65MB / 287.09MB 0.9s
+2026-12-06T15:23:01.9908850Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 168.82MB / 296.23MB 1.1s
+2026-12-06T15:23:01.9910229Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 223.35MB / 287.09MB 1.1s
+2026-12-06T15:23:02.1402459Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 205.52MB / 296.23MB 1.2s
+2026-12-06T15:23:02.1403652Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 260.05MB / 287.09MB 1.2s
+2026-12-06T15:23:02.2899474Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 242.22MB / 296.23MB 1.4s
+2026-12-06T15:23:02.2900590Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 287.09MB / 287.09MB 1.4s
+2026-12-06T15:23:02.4405994Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 278.92MB / 296.23MB 1.5s
+2026-12-06T15:23:02.5900703Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 296.23MB / 296.23MB 1.7s
+2026-12-06T15:23:03.3419918Z #4 sha256:782c0a3f363f1fe1bfe2815ccea30eabeb14192d8736420971909a2b587fc0e5 110.24MB / 110.24MB 2.3s done
+2026-12-06T15:23:03.4808299Z #4 sha256:64112f4c67a22e08d1cb58235f61f32090e71513735bc1d9d8eb943ef08fd22c 116.16MB / 116.16MB 2.5s done
+2026-12-06T15:23:03.4809274Z #4 sha256:dad65d3622fa1ce56a7f39dc0f4409caa5ec3f586892e61acea68b77306bd3c0 3.06MB / 3.06MB 0.2s
+2026-12-06T15:23:03.6323129Z #4 sha256:43f9c849a2a2ed077cd3cb38f656ad9f09487ee778fab00f6e14f28be3ff5276 23.07MB / 106.89MB 0.2s
+2026-12-06T15:23:03.7821077Z #4 sha256:43f9c849a2a2ed077cd3cb38f656ad9f09487ee778fab00f6e14f28be3ff5276 51.38MB / 106.89MB 0.3s
+2026-12-06T15:23:03.9324840Z #4 sha256:43f9c849a2a2ed077cd3cb38f656ad9f09487ee778fab00f6e14f28be3ff5276 70.25MB / 106.89MB 0.5s
+2026-12-06T15:23:04.0821661Z #4 sha256:dad65d3622fa1ce56a7f39dc0f4409caa5ec3f586892e61acea68b77306bd3c0 3.06MB / 3.06MB 0.6s done
+2026-12-06T15:23:04.0823388Z #4 sha256:43f9c849a2a2ed077cd3cb38f656ad9f09487ee778fab00f6e14f28be3ff5276 93.32MB / 106.89MB 0.6s
+2026-12-06T15:23:04.1954576Z #4 sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888 8.39MB / 29.74MB 0.2s
+2026-12-06T15:23:04.3445986Z #4 sha256:43f9c849a2a2ed077cd3cb38f656ad9f09487ee778fab00f6e14f28be3ff5276 106.89MB / 106.89MB 0.8s
+2026-12-06T15:23:04.3446577Z #4 sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888 29.74MB / 29.74MB 0.3s
+2026-12-06T15:23:05.4320191Z #4 sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888 29.74MB / 29.74MB 1.1s done
+2026-12-06T15:23:06.7134515Z #4 sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 296.23MB / 296.23MB 5.8s done
+2026-12-06T15:23:06.7135519Z #4 sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 287.09MB / 287.09MB 5.8s done
+2026-12-06T15:23:06.7136172Z #4 sha256:43f9c849a2a2ed077cd3cb38f656ad9f09487ee778fab00f6e14f28be3ff5276 106.89MB / 106.89MB 3.1s done
+2026-12-06T15:23:06.7136769Z #4 extracting sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888
+2026-12-06T15:23:07.1276983Z #4 extracting sha256:ca2678b20700c15185707964d9211b1a6406196114bf675f568b6025d37b3888 0.6s done
+2026-12-06T15:23:07.1277572Z #4 DONE 6.4s
+2026-12-06T15:23:07.2779430Z 
+2026-12-06T15:23:07.2781125Z #4 [1/5] FROM mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e
+2026-12-06T15:23:07.2782001Z #4 extracting sha256:43f9c849a2a2ed077cd3cb38f656ad9f09487ee778fab00f6e14f28be3ff5276
+2026-12-06T15:23:09.2435028Z #4 extracting sha256:43f9c849a2a2ed077cd3cb38f656ad9f09487ee778fab00f6e14f28be3ff5276 2.1s done
+2026-12-06T15:23:09.2435922Z #4 DONE 8.6s
+2026-12-06T15:23:09.4063752Z 
+2026-12-06T15:23:09.4065201Z #4 [1/5] FROM mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e
+2026-12-06T15:23:09.4066259Z #4 extracting sha256:dad65d3622fa1ce56a7f39dc0f4409caa5ec3f586892e61acea68b77306bd3c0 0.0s done
+2026-12-06T15:23:09.4067244Z #4 extracting sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897
+2026-12-06T15:23:13.2977160Z #4 extracting sha256:00d16ab601f62bc6b0009d5f5cceeaa5ca6e4e9c1bb085a65f6fc41dca98a897 4.0s done
+2026-12-06T15:23:13.2977817Z #4 DONE 12.6s
+2026-12-06T15:23:13.4479064Z 
+2026-12-06T15:23:13.4480462Z #4 [1/5] FROM mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e
+2026-12-06T15:23:13.4482082Z #4 extracting sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697
+2026-12-06T15:23:15.9084134Z #4 extracting sha256:4d796d6a81781a9c3c9bbaa6e641a37b96cab44f1854681bb160a619373e1697 2.6s done
+2026-12-06T15:23:15.9084760Z #4 DONE 15.2s
+2026-12-06T15:23:16.0591271Z 
+2026-12-06T15:23:16.0592243Z #4 [1/5] FROM mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e
+2026-12-06T15:23:16.0592868Z #4 extracting sha256:64112f4c67a22e08d1cb58235f61f32090e71513735bc1d9d8eb943ef08fd22c
+2026-12-06T15:23:17.0261893Z #4 extracting sha256:64112f4c67a22e08d1cb58235f61f32090e71513735bc1d9d8eb943ef08fd22c 1.1s done
+2026-12-06T15:23:17.0262711Z #4 DONE 16.3s
+2026-12-06T15:23:17.1767815Z 
+2026-12-06T15:23:17.1768718Z #4 [1/5] FROM mcr.microsoft.com/playwright:v1.62.1-noble@sha256:dcc5531e97840b9b5e794f2814476b21571c5124a3fca2267d73041f56e7580e
+2026-12-06T15:23:17.1769561Z #4 extracting sha256:782c0a3f363f1fe1bfe2815ccea30eabeb14192d8736420971909a2b587fc0e5
+2026-12-06T15:23:18.2501575Z #4 extracting sha256:782c0a3f363f1fe1bfe2815ccea30eabeb14192d8736420971909a2b587fc0e5 1.2s done
+2026-12-06T15:23:18.2502003Z #4 DONE 17.6s
+2026-12-06T15:23:18.4027632Z 
+2026-12-06T15:23:18.4028034Z #6 [2/5] WORKDIR /app
+2026-12-06T15:23:29.4788410Z #6 DONE 11.2s
+2026-12-06T15:23:29.6479371Z 
+2026-12-06T15:23:29.6480256Z #7 [3/5] COPY package.json package-lock.json ./
+2026-12-06T15:23:29.6480696Z #7 DONE 0.0s
+2026-12-06T15:23:29.6480821Z 
+2026-12-06T15:23:29.6481012Z #8 [4/5] RUN npm ci --ignore-scripts --no-audit --no-fund
+2026-12-06T15:23:30.1311133Z #8 0.633 
+2026-12-06T15:23:30.1311472Z #8 0.633 added 2 packages in 452ms
+2026-12-06T15:23:30.2708297Z #8 0.635 npm notice
+2026-12-06T15:23:30.2708751Z #8 0.635 npm notice New major version of npm available! 11.16.0 -> 12.2.3
+2026-12-06T15:23:30.2709216Z #8 0.635 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+2026-12-06T15:23:30.2709898Z #8 0.635 npm notice To update run: npm install -g npm@12.2.3
+2026-12-06T15:23:30.2710307Z #8 0.635 npm notice
+2026-12-06T15:23:30.2710523Z #8 DONE 0.8s
+2026-12-06T15:23:30.4217922Z 
+2026-12-06T15:23:30.4218322Z #9 [5/5] COPY . .
+2026-12-06T15:23:30.4608618Z #9 DONE 0.2s
+2026-12-06T15:23:30.6145469Z 
+2026-12-06T15:23:30.6146105Z #10 exporting to image
+2026-12-06T15:23:30.6146636Z #10 exporting layers
+2026-12-06T15:23:31.1322077Z #10 exporting layers 0.7s done
+2026-12-06T15:23:31.3023067Z #10 exporting manifest sha256:782fe867986c03deb9d8d3b95342f8729c322b0d7b82d6b2a39db0f335be4206 done
+2026-12-06T15:23:31.3024291Z #10 exporting config sha256:6645b04bc5451ccec6121a01410eea5ef900b8a4b0c9b377d7a207dca9c7d0a5 done
+2026-12-06T15:23:31.3025250Z #10 exporting attestation manifest sha256:03fb92a12f66aea922247c6847868a62aa6d29a5efee8b4dad0900798621727c done
+2026-12-06T15:23:31.3025890Z #10 exporting manifest list sha256:cd9b3e4b0078bffe7397a9d62351adc453c876b91ed8da228b4283ada9c3208d done
+2026-12-06T15:23:31.3026352Z #10 naming to docker.io/library/verigate-ui:verify done
+2026-12-06T15:23:31.3026758Z #10 unpacking to docker.io/library/verigate-ui:verify
+2026-12-06T15:23:31.3370560Z #10 unpacking to docker.io/library/verigate-ui:verify 0.2s done
+2026-12-06T15:23:31.3937305Z #10 DONE 0.9s
+2026-12-06T15:23:31.4111229Z ##[group]Run docker run --rm --network none --ipc=host verigate-ui:verify
+2026-12-06T15:23:31.4111956Z [36;1mdocker run --rm --network none --ipc=host verigate-ui:verify[0m
+2026-12-06T15:23:31.4144430Z shell: /usr/bin/bash -e {0}
+2026-12-06T15:23:31.4144652Z ##[endgroup]
+2026-12-06T15:23:31.9130794Z Generated 18 GUI examples / 6 balanced triplets; 54 evaluation slots
+2026-12-06T15:23:34.2095434Z Rendered and audited 36 screenshots
+2026-12-06T15:23:36.4732875Z Rendered and audited 36 screenshots
+2026-12-06T15:23:38.7474536Z Rendered and audited 36 screenshots
+2026-12-06T15:23:41.0075120Z Rendered and audited 36 screenshots
+2026-12-06T15:23:51.0920199Z Passed detailed visual layout audit: 144
+2026-12-06T15:23:51.7223313Z [{"category":"rendering","mutation":0,"caught":true},{"category":"rendering","mutation":1,"caught":true},{"category":"rendering","mutation":2,"caught":true},{"category":"rendering","mutation":3,"caught":true},{"category":"rendering","mutation":4,"caught":true}]
+2026-12-06T15:23:55.4354774Z Rendered/audited 18 GUI screenshots; modal pointer tests passed
+2026-12-06T15:23:55.9974657Z [{"mutation":0,"id":"gui-cloud-selection-base","caught":true},{"mutation":1,"id":"gui-cloud-selection-base","caught":true},{"mutation":2,"id":"gui-cloud-dense-base","caught":true},{"mutation":3,"id":"gui-cloud-modal-base","caught":true},{"mutation":4,"id":"gui-cloud-dense-base","caught":true}]
+2026-12-06T15:23:56.1166111Z {
+2026-12-06T15:23:56.1166463Z   "mutants": 25,
+2026-12-06T15:23:56.1166738Z   "caught": 25,
+2026-12-06T15:23:56.1166934Z   "results": [
+2026-12-06T15:23:56.1167092Z     {
+2026-12-06T15:23:56.1167259Z       "category": "label",
+2026-12-06T15:23:56.1167497Z       "mutation": 0,
+2026-12-06T15:23:56.1167674Z       "caught": true
+2026-12-06T15:23:56.1167841Z     },
+2026-12-06T15:23:56.1167990Z     {
+2026-12-06T15:23:56.1168146Z       "category": "label",
+2026-12-06T15:23:56.1168324Z       "mutation": 1,
+2026-12-06T15:23:56.1168486Z       "caught": true
+2026-12-06T15:23:56.1168665Z     },
+2026-12-06T15:23:56.1168806Z     {
+2026-12-06T15:23:56.1168957Z       "category": "label",
+2026-12-06T15:23:56.1169134Z       "mutation": 2,
+2026-12-06T15:23:56.1169298Z       "caught": true
+2026-12-06T15:23:56.1169453Z     },
+2026-12-06T15:23:56.1169593Z     {
+2026-12-06T15:23:56.1169733Z       "category": "label",
+2026-12-06T15:23:56.1170159Z       "mutation": 3,
+2026-12-06T15:23:56.1170364Z       "caught": true
+2026-12-06T15:23:56.1170554Z     },
+2026-12-06T15:23:56.1170725Z     {
+2026-12-06T15:23:56.1170907Z       "category": "label",
+2026-12-06T15:23:56.1171148Z       "mutation": 4,
+2026-12-06T15:23:56.1171365Z       "caught": true
+2026-12-06T15:23:56.1171565Z     },
+2026-12-06T15:23:56.1171748Z     {
+2026-12-06T15:23:56.1171942Z       "category": "twin",
+2026-12-06T15:23:56.1172170Z       "mutation": 0,
+2026-12-06T15:23:56.1172376Z       "caught": true
+2026-12-06T15:23:56.1172580Z     },
+2026-12-06T15:23:56.1172755Z     {
+2026-12-06T15:23:56.1172940Z       "category": "twin",
+2026-12-06T15:23:56.1173162Z       "mutation": 1,
+2026-12-06T15:23:56.1173367Z       "caught": true
+2026-12-06T15:23:56.1173583Z     },
+2026-12-06T15:23:56.1173775Z     {
+2026-12-06T15:23:56.1173981Z       "category": "twin",
+2026-12-06T15:23:56.1174154Z       "mutation": 2,
+2026-12-06T15:23:56.1174313Z       "caught": true
+2026-12-06T15:23:56.1174469Z     },
+2026-12-06T15:23:56.1174616Z     {
+2026-12-06T15:23:56.1174766Z       "category": "twin",
+2026-12-06T15:23:56.1174941Z       "mutation": 3,
+2026-12-06T15:23:56.1175112Z       "caught": true
+2026-12-06T15:23:56.1175270Z     },
+2026-12-06T15:23:56.1175414Z     {
+2026-12-06T15:23:56.1175574Z       "category": "twin",
+2026-12-06T15:23:56.1175751Z       "mutation": 4,
+2026-12-06T15:23:56.1175922Z       "caught": true
+2026-12-06T15:23:56.1176074Z     },
+2026-12-06T15:23:56.1176216Z     {
+2026-12-06T15:23:56.1176370Z       "category": "leakage",
+2026-12-06T15:23:56.1176556Z       "mutation": 0,
+2026-12-06T15:23:56.1176720Z       "caught": true
+2026-12-06T15:23:56.1177164Z     },
+2026-12-06T15:23:56.1177310Z     {
+2026-12-06T15:23:56.1177465Z       "category": "leakage",
+2026-12-06T15:23:56.1177644Z       "mutation": 1,
+2026-12-06T15:23:56.1177806Z       "caught": true
+2026-12-06T15:23:56.1177971Z     },
+2026-12-06T15:23:56.1178131Z     {
+2026-12-06T15:23:56.1178373Z       "category": "leakage",
+2026-12-06T15:23:56.1178546Z       "mutation": 2,
+2026-12-06T15:23:56.1178700Z       "caught": true
+2026-12-06T15:23:56.1178855Z     },
+2026-12-06T15:23:56.1178994Z     {
+2026-12-06T15:23:56.1179137Z       "category": "leakage",
+2026-12-06T15:23:56.1179313Z       "mutation": 3,
+2026-12-06T15:23:56.1179480Z       "caught": true
+2026-12-06T15:23:56.1179635Z     },
+2026-12-06T15:23:56.1180160Z     {
+2026-12-06T15:23:56.1180313Z       "category": "leakage",
+2026-12-06T15:23:56.1180493Z       "mutation": 4,
+2026-12-06T15:23:56.1180651Z       "caught": true
+2026-12-06T15:23:56.1180801Z     },
+2026-12-06T15:23:56.1181102Z     {
+2026-12-06T15:23:56.1181308Z       "category": "rule",
+2026-12-06T15:23:56.1181554Z       "mutation": 0,
+2026-12-06T15:23:56.1181788Z       "caught": true
+2026-12-06T15:23:56.1182020Z     },
+2026-12-06T15:23:56.1182233Z     {
+2026-12-06T15:23:56.1182449Z       "category": "rule",
+2026-12-06T15:23:56.1182696Z       "mutation": 1,
+2026-12-06T15:23:56.1182929Z       "caught": true
+2026-12-06T15:23:56.1183169Z     },
+2026-12-06T15:23:56.1183349Z     {
+2026-12-06T15:23:56.1183520Z       "category": "rule",
+2026-12-06T15:23:56.1183694Z       "mutation": 2,
+2026-12-06T15:23:56.1183850Z       "caught": true
+2026-12-06T15:23:56.1184001Z     },
+2026-12-06T15:23:56.1184143Z     {
+2026-12-06T15:23:56.1184292Z       "category": "rule",
+2026-12-06T15:23:56.1184468Z       "mutation": 3,
+2026-12-06T15:23:56.1184644Z       "caught": true
+2026-12-06T15:23:56.1184802Z     },
+2026-12-06T15:23:56.1184941Z     {
+2026-12-06T15:23:56.1185088Z       "category": "rule",
+2026-12-06T15:23:56.1185260Z       "mutation": 4,
+2026-12-06T15:23:56.1185444Z       "caught": true
+2026-12-06T15:23:56.1185603Z     },
+2026-12-06T15:23:56.1185742Z     {
+2026-12-06T15:23:56.1185898Z       "category": "rendering",
+2026-12-06T15:23:56.1186085Z       "mutation": 0,
+2026-12-06T15:23:56.1186247Z       "caught": true
+2026-12-06T15:23:56.1186401Z     },
+2026-12-06T15:23:56.1186542Z     {
+2026-12-06T15:23:56.1186691Z       "category": "rendering",
+2026-12-06T15:23:56.1186873Z       "mutation": 1,
+2026-12-06T15:23:56.1187032Z       "caught": true
+2026-12-06T15:23:56.1187187Z     },
+2026-12-06T15:23:56.1187327Z     {
+2026-12-06T15:23:56.1187488Z       "category": "rendering",
+2026-12-06T15:23:56.1187672Z       "mutation": 2,
+2026-12-06T15:23:56.1187836Z       "caught": true
+2026-12-06T15:23:56.1187988Z     },
+2026-12-06T15:23:56.1188137Z     {
+2026-12-06T15:23:56.1188291Z       "category": "rendering",
+2026-12-06T15:23:56.1188471Z       "mutation": 3,
+2026-12-06T15:23:56.1188628Z       "caught": true
+2026-12-06T15:23:56.1188781Z     },
+2026-12-06T15:23:56.1188921Z     {
+2026-12-06T15:23:56.1189069Z       "category": "rendering",
+2026-12-06T15:23:56.1189253Z       "mutation": 4,
+2026-12-06T15:23:56.1189420Z       "caught": true
+2026-12-06T15:23:56.1189576Z     }
+2026-12-06T15:23:56.1189714Z   ]
+2026-12-06T15:23:56.1190082Z }
+2026-12-06T15:23:56.2061417Z test_constrained_coverage_and_twins (test_core.CoreTests.test_constrained_coverage_and_twins) ... ok
+2026-12-06T15:23:56.2061961Z test_distinct_predicates (test_core.CoreTests.test_distinct_predicates) ... ok
+2026-12-06T15:23:56.2066221Z test_handwritten_adversarial_fixtures (test_core.CoreTests.test_handwritten_adversarial_fixtures) ... ok
+2026-12-06T15:23:56.2067117Z test_metrics_separate_failures (test_core.CoreTests.test_metrics_separate_failures) ... ok
+2026-12-06T15:23:56.2119653Z test_mutation_detectors_on_production_triplet (test_core.CoreTests.test_mutation_detectors_on_production_triplet) ... ok
+2026-12-06T15:23:56.2120825Z test_oracle_rejects_incomplete (test_core.CoreTests.test_oracle_rejects_incomplete) ... ok
+2026-12-06T15:23:56.2174770Z test_pipeline_and_leak_mutation (test_core.CoreTests.test_pipeline_and_leak_mutation) ... ok
+2026-12-06T15:23:56.2196001Z test_policy_mutation_rejected_by_independent_oracle (test_core.CoreTests.test_policy_mutation_rejected_by_independent_oracle) ... ok
+2026-12-06T15:23:56.2244725Z test_auth_failure_stops_and_is_saved (test_evaluation.EvaluationTests.test_auth_failure_stops_and_is_saved) ... ok
+2026-12-06T15:23:56.2388820Z test_controls_send_browser_text_without_private_truth (test_evaluation.EvaluationTests.test_controls_send_browser_text_without_private_truth) ... ok
+2026-12-06T15:23:56.2410403Z test_exact_paired_test_and_failure_denominators (test_evaluation.EvaluationTests.test_exact_paired_test_and_failure_denominators) ... ok
+2026-12-06T15:23:56.2418926Z test_flip_is_not_correctness (test_evaluation.EvaluationTests.test_flip_is_not_correctness) ... ok
+2026-12-06T15:23:56.2758544Z Exported 110 unique opaque public tasks from 144 grouped examples; truth kept outside public/
+2026-12-06T15:23:56.2843537Z test_public_export_is_opaque_and_deduplicated (test_export.ExportTests.test_public_export_is_opaque_and_deduplicated) ... ok
+2026-12-06T15:23:56.2915382Z saved=1/18 cloud-eligible-000-base image ok
+2026-12-06T15:23:56.2921355Z saved=2/18 cloud-eligible-000-base question_only ok
+2026-12-06T15:23:56.2927292Z saved=3/18 cloud-eligible-000-base dom_text ok
+2026-12-06T15:23:56.2933854Z saved=4/18 cloud-eligible-000-semantic image ok
+2026-12-06T15:23:56.2939893Z saved=5/18 cloud-eligible-000-semantic question_only ok
+2026-12-06T15:23:56.2951523Z saved=6/18 cloud-eligible-000-semantic dom_text ok
+2026-12-06T15:23:56.2965558Z saved=7/18 cloud-eligible-000-nuisance image ok
+2026-12-06T15:23:56.2987627Z saved=8/18 cloud-eligible-000-nuisance question_only ok
+2026-12-06T15:23:56.3017280Z saved=9/18 cloud-eligible-000-nuisance dom_text ok
+2026-12-06T15:23:56.3046581Z saved=10/18 cloud-eligible-001-base image ok
+2026-12-06T15:23:56.3075393Z saved=11/18 cloud-eligible-001-base question_only ok
+2026-12-06T15:23:56.3104310Z saved=12/18 cloud-eligible-001-base dom_text ok
+2026-12-06T15:23:56.3134732Z saved=13/18 cloud-eligible-001-semantic image ok
+2026-12-06T15:23:56.3163410Z saved=14/18 cloud-eligible-001-semantic question_only ok
+2026-12-06T15:23:56.3257613Z saved=15/18 cloud-eligible-001-semantic dom_text ok
+2026-12-06T15:23:56.3292406Z saved=16/18 cloud-eligible-001-nuisance image ok
+2026-12-06T15:23:56.3331526Z saved=17/18 cloud-eligible-001-nuisance question_only ok
+2026-12-06T15:23:56.3374210Z saved=18/18 cloud-eligible-001-nuisance dom_text ok
+2026-12-06T15:23:56.3416799Z Finished; results in full-evaluation.json
+2026-12-06T15:23:56.3506826Z Finished; results in full-evaluation.json
+2026-12-06T15:23:56.3516700Z test_resume_skips_success_and_parse_failures (test_full.FullRunTests.test_resume_skips_success_and_parse_failures) ... ok
+2026-12-06T15:23:56.3525085Z test_image_payload_and_response (test_gemini.GeminiTests.test_image_payload_and_response) ... ok
+2026-12-06T15:23:56.3528998Z test_quota_error_sanitized (test_gemini.GeminiTests.test_quota_error_sanitized) ... ok
+2026-12-06T15:23:56.3538236Z test_browser_oracle_and_dom_selection_control (test_gui.GUITests.test_browser_oracle_and_dom_selection_control) ... ok
+2026-12-06T15:23:56.3539368Z test_handwritten_oracle_boundaries (test_gui.GUITests.test_handwritten_oracle_boundaries) ... ok
+2026-12-06T15:23:56.3543111Z test_model_control_prompts_are_unchanged_within_triplets (test_gui.GUITests.test_model_control_prompts_are_unchanged_within_triplets) ... ok
+2026-12-06T15:23:56.3548391Z test_oracle_import_isolation (test_gui.GUITests.test_oracle_import_isolation) ... ok
+2026-12-06T15:23:56.3553753Z test_twins_balanced_and_minimal (test_gui.GUITests.test_twins_balanced_and_minimal) ... ok
+2026-12-06T15:23:56.3556229Z test_wrong_row_and_multiple_blockers (test_gui.GUITests.test_wrong_row_and_multiple_blockers) ... ok
+2026-12-06T15:23:56.3584670Z Generated 18 GUI examples / 6 balanced triplets; 54 evaluation slots
+2026-12-06T15:23:56.3607911Z saved 1/54 gui-cloud-dense-base image ok
+2026-12-06T15:23:56.3612353Z saved 2/54 gui-cloud-dense-base question_only ok
+2026-12-06T15:23:56.3618233Z saved 3/54 gui-cloud-dense-base dom_text ok
+2026-12-06T15:23:56.3625319Z saved 4/54 gui-cloud-dense-semantic image ok
+2026-12-06T15:23:56.3632214Z saved 5/54 gui-cloud-dense-semantic question_only ok
+2026-12-06T15:23:56.3638651Z saved 6/54 gui-cloud-dense-semantic dom_text ok
+2026-12-06T15:23:56.3653442Z saved 7/54 gui-cloud-dense-nuisance image ok
+2026-12-06T15:23:56.3674379Z saved 8/54 gui-cloud-dense-nuisance question_only ok
+2026-12-06T15:23:56.3704365Z saved 9/54 gui-cloud-dense-nuisance dom_text ok
+2026-12-06T15:23:56.3733479Z saved 10/54 gui-cloud-selection-base image ok
+2026-12-06T15:23:56.3762507Z saved 11/54 gui-cloud-selection-base question_only ok
+2026-12-06T15:23:56.3790426Z saved 12/54 gui-cloud-selection-base dom_text ok
+2026-12-06T15:23:56.3819978Z saved 13/54 gui-cloud-selection-semantic image ok
+2026-12-06T15:23:56.3848664Z saved 14/54 gui-cloud-selection-semantic question_only ok
+2026-12-06T15:23:56.3877408Z saved 15/54 gui-cloud-selection-semantic dom_text ok
+2026-12-06T15:23:56.3911405Z saved 16/54 gui-cloud-selection-nuisance image ok
+2026-12-06T15:23:56.3950752Z saved 17/54 gui-cloud-selection-nuisance question_only ok
+2026-12-06T15:23:56.3995305Z saved 18/54 gui-cloud-selection-nuisance dom_text ok
+2026-12-06T15:23:56.4080721Z saved 19/54 gui-cloud-modal-base image ok
+2026-12-06T15:23:56.4125702Z saved 20/54 gui-cloud-modal-base question_only ok
+2026-12-06T15:23:56.4168326Z saved 21/54 gui-cloud-modal-base dom_text ok
+2026-12-06T15:23:56.4211485Z saved 22/54 gui-cloud-modal-semantic image ok
+2026-12-06T15:23:56.4254157Z saved 23/54 gui-cloud-modal-semantic question_only ok
+2026-12-06T15:23:56.4296247Z saved 24/54 gui-cloud-modal-semantic dom_text ok
+2026-12-06T15:23:56.4344091Z saved 25/54 gui-cloud-modal-nuisance image ok
+2026-12-06T15:23:56.4395403Z saved 26/54 gui-cloud-modal-nuisance question_only ok
+2026-12-06T15:23:56.4448890Z saved 27/54 gui-cloud-modal-nuisance dom_text ok
+2026-12-06T15:23:56.4509956Z saved 28/54 gui-finance-dense-base image ok
+2026-12-06T15:23:56.4565661Z saved 29/54 gui-finance-dense-base question_only ok
+2026-12-06T15:23:56.4620123Z saved 30/54 gui-finance-dense-base dom_text ok
+2026-12-06T15:23:56.4677254Z saved 31/54 gui-finance-dense-semantic image ok
+2026-12-06T15:23:56.4740744Z saved 32/54 gui-finance-dense-semantic question_only ok
+2026-12-06T15:23:56.4795647Z saved 33/54 gui-finance-dense-semantic dom_text ok
+2026-12-06T15:23:56.4858829Z saved 34/54 gui-finance-dense-nuisance image ok
+2026-12-06T15:23:56.4924337Z saved 35/54 gui-finance-dense-nuisance question_only ok
+2026-12-06T15:23:56.4993839Z saved 36/54 gui-finance-dense-nuisance dom_text ok
+2026-12-06T15:23:56.5064879Z saved 37/54 gui-finance-selection-base image ok
+2026-12-06T15:23:56.5134880Z saved 38/54 gui-finance-selection-base question_only ok
+2026-12-06T15:23:56.5205726Z saved 39/54 gui-finance-selection-base dom_text ok
+2026-12-06T15:23:56.5277318Z saved 40/54 gui-finance-selection-semantic image ok
+2026-12-06T15:23:56.5350709Z saved 41/54 gui-finance-selection-semantic question_only ok
+2026-12-06T15:23:56.5434011Z saved 42/54 gui-finance-selection-semantic dom_text ok
+2026-12-06T15:23:56.5510470Z saved 43/54 gui-finance-selection-nuisance image ok
+2026-12-06T15:23:56.5588307Z saved 44/54 gui-finance-selection-nuisance question_only ok
+2026-12-06T15:23:56.5670681Z saved 45/54 gui-finance-selection-nuisance dom_text ok
+2026-12-06T15:23:56.5753693Z saved 46/54 gui-finance-modal-base image ok
+2026-12-06T15:23:56.5839375Z saved 47/54 gui-finance-modal-base question_only ok
+2026-12-06T15:23:56.5921954Z saved 48/54 gui-finance-modal-base dom_text ok
+2026-12-06T15:23:56.6005121Z saved 49/54 gui-finance-modal-semantic image ok
+2026-12-06T15:23:56.6087849Z saved 50/54 gui-finance-modal-semantic question_only ok
+2026-12-06T15:23:56.6170687Z saved 51/54 gui-finance-modal-semantic dom_text ok
+2026-12-06T15:23:56.6258324Z saved 52/54 gui-finance-modal-nuisance image ok
+2026-12-06T15:23:56.6348686Z saved 53/54 gui-finance-modal-nuisance question_only ok
+2026-12-06T15:23:56.6441982Z saved 54/54 gui-finance-modal-nuisance dom_text ok
+2026-12-06T15:23:56.6663876Z test_resume_and_changed_input_guard (test_gui_runner.GUIRunnerTests.test_resume_and_changed_input_guard) ... ok
+2026-12-06T15:23:56.6773705Z test_actual_browser_facts_match_oracle (test_references.ReferenceTests.test_actual_browser_facts_match_oracle) ... ok
+2026-12-06T15:23:56.6794517Z test_fifteen_handwritten_cases_both_domains (test_references.ReferenceTests.test_fifteen_handwritten_cases_both_domains) ... ok
+2026-12-06T15:23:56.6800773Z test_oracle_import_isolation (test_references.ReferenceTests.test_oracle_import_isolation) ... ok
+2026-12-06T15:23:56.6801543Z test_strict_state (test_references.ReferenceTests.test_strict_state) ... ok
+2026-12-06T15:23:56.6802348Z 
+2026-12-06T15:23:56.6802745Z ----------------------------------------------------------------------
+2026-12-06T15:23:56.6803313Z Ran 27 tests in 0.478s
+2026-12-06T15:23:56.6803496Z 
+2026-12-06T15:23:56.6806787Z OK
+2026-12-06T15:23:56.7442183Z Exported 110 unique opaque public tasks from 144 grouped examples; truth kept outside public/
+2026-12-06T15:23:56.7517284Z Exported 18 opaque GUI public tasks, answers kept separately
+2026-12-06T15:23:56.7517958Z Offline verification passed: deterministic manifests, tests, mutation audit and public export
+2026-12-06T15:23:56.8694452Z Post job cleanup.
+2026-12-06T15:23:56.9420200Z [command]/usr/bin/git version
+2026-12-06T15:23:56.9459704Z git version 2.56.1
+2026-12-06T15:23:56.9491014Z Temporarily overriding HOME='/home/runner/work/_temp/a4762642-35be-4ab2-a95f-809a78a62005' before making global git config changes
+2026-12-06T15:23:56.9492030Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T15:23:56.9496073Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/VeriGate-UI/VeriGate-UI
+2026-12-06T15:23:56.9535658Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T15:23:56.9574709Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T15:23:56.9854202Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T15:23:56.9878701Z http.https://github.com/.extraheader
+2026-12-06T15:23:56.9891175Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-06T15:23:56.9928136Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T15:23:57.0208940Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T15:23:57.0239001Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T15:23:57.0630904Z Cleaning up orphan processes
+2026-12-06T15:23:57.0962630Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+

@@ -1,7 +1,7 @@
 # Final participant-dashboard drafts
 
-**Entry:** VeriGate-UI | Visual Task Factory (Track 2)  
-**Team leader:** S. Ananth Kumar  
+**Entry:** VeriGate-UI | Visual Task Factory (Track 2)
+**Team leader:** S. Ananth Kumar
 **Status:** Copy-ready text for user review. No form entry, upload or submission has been made.
 
 ## Prototype brief
@@ -22,7 +22,7 @@ Python 3.11+ standard library for strict dataclasses, deterministic generation, 
 |---|---|---|
 | Challenges | Visual Task Factory | Confirm this selection before submission |
 | GitHub public repository | https://github.com/AnanthKumar1810/VeriGate-UI | Public publication status is recorded in SUBMISSION_READINESS.md |
-| Demo video link | Pending final recording/public-link verification | Do not substitute a script or viewer for a video |
+| Demo video link | https://raw.githubusercontent.com/AnanthKumar1810/VeriGate-UI/main/submission/VeriGate-UI-Demo.webm | Actual 2 min 28 sec captioned recording; browser-playable WebM |
 | Solution deck | VeriGate-UI-Solution-Deck.pdf | 11 slides; verify the final file remains below 5 MB |
 
 The editable deck is https://docs.google.com/presentation/d/1nsqjfEvp0-mULFejOGGCIS7ICNyhm7kHpJswbyRUjV0/edit. The PDF is the dashboard upload artifact; the Google Slides URL does not replace the required PDF.

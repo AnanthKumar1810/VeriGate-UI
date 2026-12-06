@@ -10,7 +10,7 @@ Submission remains deliberately pending user approval. No participant form has b
 
 - The optional OpenAI comparison remains unavailable because its key expired. The reviewed Track 2 guide does not mandate a second model; this does not leave missing Gemini cases.
 - A fresh independent model run requires working provider access and authorized quota. API responses do not prove free-tier billing status or actual charges. No billing settings were changed.
-- No separate physical-machine test has been performed. Local clean setup and a Linux Docker run verify different environments on the same computer.
+- Local clean setup and Linux Docker verification are now supplemented by a passing GitHub-hosted Ubuntu Docker run. No separate manually inspected physical workstation is claimed.
 - The reviewed guide does not state a Track 2-specific JSON schema, minimum dataset count or model allowlist. These are unspecified details, not invented requirements. Any later participant announcement must be checked before submission.
 
 ## Research limits

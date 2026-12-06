@@ -1,8 +1,8 @@
 # VeriGate-UI: Technical Submission Brief
 
-**Track:** Visual Task Factory (Track 2)  
-**Team:** VeriGate-UI  
-**Team leader:** S. Ananth Kumar  
+**Track:** Visual Task Factory (Track 2)
+**Team:** VeriGate-UI
+**Team leader:** S. Ananth Kumar
 **Status:** Prepared for review; no hackathon submission has been made.
 
 ## 1. Problem and intended use
@@ -66,7 +66,7 @@ The reports include grouped metrics, triplet bootstrap intervals and additional 
 
 The Python evaluation core uses only the standard library. Node dependencies are locked, including Playwright 1.62.1. A versioned Playwright Docker base supplies the browser and Linux libraries. `python3 run_all.py --render` regenerates temporary manifests, renders and audits screenshots, runs mutation checks and 27 regression tests, and rebuilds opaque public exports. It makes no model calls and preserves frozen evaluated screenshots.
 
-The Docker test ran on the local Docker Desktop Linux engine with network access disabled and no API keys supplied; it passed. `DOCKER_VERIFICATION.md` records the commands, environment and evidence. This is a Linux-container check on the same physical machine, not an independent-machine experiment. Dependency installation during image build requires registry access; the verification run itself operates offline.
+The Docker test ran on the local Docker Desktop Linux engine with network access disabled and no API keys supplied; it passed. `DOCKER_VERIFICATION.md` records the commands, environment and evidence. The initial check used a Linux container on the same physical machine. A subsequent GitHub-hosted Ubuntu Docker run also passed; its linked job and logs add independent hosted-environment evidence. Dependency installation during image build requires registry access; the verification run itself operates offline.
 
 API keys belong only in the environment. They are excluded from Docker context, Git and the release ZIP. Recorded provider identifiers are evidence metadata, not authentication credentials. No organizer integration, registration or submission action is automated by the project.
 

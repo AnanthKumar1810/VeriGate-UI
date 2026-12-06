@@ -1,4 +1,4 @@
-# Phase log — 6 December 2026
+# Phase log â€” 6 December 2026
 
 ## Dense GUI extension follow-up
 
@@ -51,35 +51,35 @@ Added a separate Gemini adapter using inline PNG data, a key header read from th
 
 The replacement Node fetch transport reached the API and exposed HTTP 401 `expired_secret_key`; direct API diagnosis confirmed the same cause. The repaired evaluator records one rejected request and stops rather than repeating an invalid credential. The earlier nine-request failure log is archived. Actual browser DOM text was exported for all 144 screenshots and wired into the text control. All controls now receive the same explicit policy. Semantic answer flips and triplet correctness have separate names. New regression tests cover authentication stop/checkpoint behavior, control payloads, and consistently wrong answer flips. See `test-results.txt` for the executed results and `API_FIX.md` for diagnosis. The user chose to finish packaging with this blocker recorded; successful model evaluations remain pending replacement credentials.
 
-## Phase 0 — requirements and environment
+## Phase 0 â€” requirements and environment
 
 Official public page: https://hack2skill.com/event/innodata . It states Visual Task Factory requires synthetic images/questions, verified answers and multimodal evaluation; judging weights 25/25/20/15/15; eligibility age 18+ in India, solo or up to four; registration and submission deadline 6 Dec 2026, 11:59 PM IST. The earlier review's claim that solo participation is prohibited was wrong. Participant-only schemas, exact file limits, permitted APIs, and registration status were unavailable. The 54-page Gemini DOCX was referenced in the older ChatGPT conversation but its file bytes were not exposed here; the preceding critical review was read. The December 3 winners strategy report was read locally from `Hackathon_Report_Expanded_Draft.docx`.
 
-## Phase 1 — state model and coverage
+## Phase 1 â€” state model and coverage
 
 `State` has explicit approval, security, environment, execution, record, and banner fields. Eligible, executed and completed are independent predicates. Only feasible states enter candidate selection. Balanced bases are greedily selected for pairwise coverage, recalculated after acceptance. Handwritten adversarial fixtures and tests passed.
 
-## Phase 2 — screenshots
+## Phase 2 â€” screenshots
 
-Playwright rendered 144 PNGs from offline HTML. Browser audit checked 1280×900 viewport, no clipping, no hidden nodes, and all expected visible text. One cloud screenshot was manually viewed. Visual sufficiency for every screenshot remains a manual review item.
+Playwright rendered 144 PNGs from offline HTML. Browser audit checked 1280Ã—900 viewport, no clipping, no hidden nodes, and all expected visible text. One cloud screenshot was manually viewed. Visual sufficiency for every screenshot remains a manual review item.
 
-## Phase 3 — independent oracle
+## Phase 3 â€” independent oracle
 
 The visible-fact oracle has no generator policy import. Public tasks omit answers and state; private answers include reference facts. Tests compare handwritten cases with both implementations.
 
-## Phase 4 — counterfactuals and mutations
+## Phase 4 â€” counterfactuals and mutations
 
 Every accepted semantic twin has exactly one decisive state change and the opposite answer; nuisance twin retains all facts and the answer. Base labels are 6 yes / 6 no in each dataset. Tests inject label, twin, visible-fact, HTML leakage, and policy faults. Pairwise coverage: 58/58 for eligibility and 49/49 for completion in each domain's accepted-base candidate universe.
 
-## Phase 5 — model evaluation
+## Phase 5 â€” model evaluation
 
 Nine calls were attempted on one cloud triplet: three image, three question-only, three DOM-text. Initial attempt failed due local socket restrictions. A network-enabled retry failed because the remote connection closed before a response. `dataset/evaluation.json` preserves the failure records. No valid model response, accuracy or confidence interval is claimed. The adapter supports group-level metrics and triplet bootstrap once responses exist. No OCR control is claimed.
 
-## Phase 6 — finance
+## Phase 6 â€” finance
 
 Finance eligibility and completion were generated and browser-audited only after the cloud offline path passed. No interactive agent was added.
 
-## Phases 7–8 — packaging and submission
+## Phases 7â€“8 â€” packaging and submission
 
 The repo, dataset PNGs, tests, architecture, benchmark report, demo script, and checklist are in this artifact. The project has not been submitted. A clean external setup remains to be tried on another machine, including browser installation and a valid model API call.
 
@@ -111,3 +111,8 @@ The December 3 rewritten research report describes a pattern, not a guarantee of
 The authenticated dashboard and linked official guide were inspected. The guide places Harbor, starter repositories and coding-task validation under Track 1, while this project follows Track 2. The dashboard requires two 1,024-character text fields, a public repository URL, a demo video URL and a PDF deck up to 5 MB. No fields were entered or submitted. The user approved the VeriGate-UI team name.
 
 A versioned Playwright Docker image built successfully. The full offline pipeline ran through the Docker Engine API with network disabled, no API keys, and 1 GiB shared memory: 162 rendered/audited screenshots, core and GUI mutation checks, 27 passing tests, 110 unique core exports and 18 GUI exports; exit status 0. Actual logs and equivalent reviewer commands are in submission/. The organizer's deck template was copied and populated, then exported and visually reviewed; clipping found in the first draft was corrected. A detailed technical brief and character-checked form drafts were added. Outdated dashboard-access and pending-evaluation statements were corrected in current status documents; earlier phase entries remain historical records. Public publication and final artifact evidence are recorded separately in submission/SUBMISSION_READINESS.md. No new model calls or hackathon submission were made.
+
+
+### Public release and recorded demo
+
+Published the reviewed source and submission materials to AnanthKumar1810/VeriGate-UI. GitHub-hosted Ubuntu Docker job 47666567297 passed for implementation commit fc97e7f169d680f54c8a73dbc1da4ac661a18e2e. Recorded a real 147.64-second, 1600x1000 captioned walkthrough with actual offline process output and local browser interactions; no model calls. Playback and sampled frames were checked. The form drafts now include the public video URL. Publication scan found zero common credential signatures across current files and 460 historical Git blobs. Final publication, ZIP and extracted-archive checks are recorded in the release manifest. Participant confirmation, user approval and the actual hackathon submission remain pending.
