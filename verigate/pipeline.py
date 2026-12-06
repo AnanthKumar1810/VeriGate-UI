@@ -37,11 +37,12 @@ def validate_triplet(rows: list[dict]) -> None:
 def generate(out: Path, domain: str = 'cloud', q: str = 'eligible', count: int = 12) -> dict:
     out.mkdir(parents=True, exist_ok=True)
     bases, cov = select_bases(domain, q, count)
-    public, private = [], []
+    public, private, accepted_states = [], [], []
     for i, base in enumerate(bases):
         twin = decisive_twin(base, q)
         assert twin
         semantic, field = twin
+        accepted_states.extend((base, semantic, base))
         rows = []
         for variant, state, layout in [('base',base,0), ('semantic',semantic,0), ('nuisance',base,1)]:
             ident = f'{domain}-{q}-{i:03d}-{variant}'
@@ -61,6 +62,7 @@ def generate(out: Path, domain: str = 'cloud', q: str = 'eligible', count: int =
     (out/'private.jsonl').write_text(''.join(json.dumps(x)+'\n' for x in private),encoding='utf-8')
     report={'domain':domain,'question_type':q,'groups':len(bases),'examples':len(public),
             'base_yes':sum(answer(s,q) for s in bases), 'base_no':sum(not answer(s,q) for s in bases),
-            'pairwise':cov}
+            'pairwise_accepted_bases':cov,
+            'pairwise_accepted_triplets':coverage(accepted_states,[s for s in configurations(domain) if decisive_twin(s,q)])}
     (out/'generation-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
     return report

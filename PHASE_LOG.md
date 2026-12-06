@@ -35,7 +35,7 @@ The repo, dataset PNGs, tests, architecture, benchmark report, demo script, and 
 ## Actual commands and results
 
 ```text
-python -m unittest discover -s tests -v         8 tests passed
+python -m unittest discover -s tests -v         8 tests passed, including from extracted ZIP
 python -m verigate generate --out dataset --domain cloud --question eligible --count 12    36 examples; 58/58 pairwise
 python -m verigate generate --out dataset-cloud-completed --domain cloud --question completed --count 12    36; 49/49
 python -m verigate generate --out dataset-finance-eligible --domain finance --question eligible --count 12    36; 58/58

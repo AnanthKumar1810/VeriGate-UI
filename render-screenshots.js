@@ -4,7 +4,9 @@ const { chromium } = require(process.env.PLAYWRIGHT_PATH || 'playwright');
 
 async function main() {
   const dir = path.resolve(process.argv[2] || 'dataset');
-  const browser = await chromium.launch({channel:'msedge', headless:true});
+  let browser;
+  try { browser = await chromium.launch({channel:'msedge', headless:true}); }
+  catch { browser = await chromium.launch({headless:true}); }
   const page = await browser.newPage({viewport:{width:1280,height:900},deviceScaleFactor:1});
   const rows = fs.readFileSync(path.join(dir,'public.jsonl'),'utf8').trim().split('\n').map(JSON.parse);
   const privateRows = fs.readFileSync(path.join(dir,'private.jsonl'),'utf8').trim().split('\n').map(JSON.parse);

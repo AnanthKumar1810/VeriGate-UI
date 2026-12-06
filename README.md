@@ -19,6 +19,7 @@ Requires Python 3.11+, Node.js 20+, Playwright and a locally installed Chromium 
 python -m unittest discover -s tests -v
 python -m verigate generate --out dataset --domain cloud --question eligible --count 12
 npm install
+npx playwright install chromium
 node render-screenshots.js dataset
 ```
 

@@ -5,7 +5,12 @@
   "examples": 36,
   "base_yes": 6,
   "base_no": 6,
-  "pairwise": {
+  "pairwise_accepted_bases": {
+    "achievable": 49,
+    "covered": 49,
+    "uncovered": []
+  },
+  "pairwise_accepted_triplets": {
     "achievable": 49,
     "covered": 49,
     "uncovered": []
