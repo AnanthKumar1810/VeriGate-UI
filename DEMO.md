@@ -1,5 +1,7 @@
 # 90-second judge demo
 
+GUI extension walkthrough: open gui-cloud-selection and gui-finance-modal in viewer.html. Show the radio/highlight semantic change, reversed-row nuisance, and modal blocking the actual local primary action until dismissal. Open GUI_BENCHMARK.md for the separate 54-response evidence: image 18/18, DOM-text 11/18 (1 format failure), question-only 6/18 (9 format failures). The small GUI set and legacy benchmark have different policies/samples; do not pool them or claim generalized reliability. Nothing has been submitted.
+
 Use viewer.html and the latest BENCHMARK.md; older pilot figures below are historical and must not be presented as the final full run.
 
 1. Open a cloud and finance triplet in the viewer. Show the same question, one decisive semantic fact change, and the nuisance reordering.

@@ -1,5 +1,7 @@
 # Prompt and failure review
 
+GUI extension update: the separate 18-image GUI set now renders explicit if-and-only-if rules on screen and supplies the same rules in all controls. These new task families are evaluated separately in GUI_BENCHMARK.md; the primary 432-slot legacy prompt and its results remain frozen. Question-only hashes are checked to be identical within each triplet, even if returned answers differ.
+
 The primary run deliberately retains the original prompt, decoding parameters and strict parser from the pilot. All controls receive the same task policy. Question-only receives no per-case facts, so it cannot distinguish opposite labels for the same question. Explanations of insufficient evidence are reported as format failures; they are not evidence that the model failed to see a screenshot. Recorded format failures with finishReason STOP are not output truncation.
 
 The stated eligibility rule uses “only when”, and completion uses “requires”. The reference implements a closed-world Boolean definition where the listed conditions are necessary and sufficient. These natural-language phrases may allow a model to import extra operational constraints, particularly because approval and completion facts are displayed together. Consequently, a NO on a positive reference is an observed disagreement, not a proven visual-perception failure. No hidden thought process or motive is inferred.

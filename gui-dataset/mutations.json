@@ -1,0 +1,27 @@
+[
+  {
+    "mutation": 0,
+    "id": "gui-cloud-selection-base",
+    "caught": true
+  },
+  {
+    "mutation": 1,
+    "id": "gui-cloud-selection-base",
+    "caught": true
+  },
+  {
+    "mutation": 2,
+    "id": "gui-cloud-dense-base",
+    "caught": true
+  },
+  {
+    "mutation": 3,
+    "id": "gui-cloud-modal-base",
+    "caught": true
+  },
+  {
+    "mutation": 4,
+    "id": "gui-cloud-dense-base",
+    "caught": true
+  }
+]

@@ -1,5 +1,8 @@
 # VeriGate-UI full benchmark
 
+GUI extension update: dense 12-row tables, visible row selection and blocking modals are implemented and independently tested in both domains. 54/54 GUI response slots are recorded separately in GUI_BENCHMARK.md. The original 432-response results below remain unchanged; the two protocols are not pooled.
+
+
 Model: `gemini-3.5-flash-lite`. Recorded 432/432 case-control slots across 144 grouped examples (48 triplets); 432 have provider responses. 110 unique image/question inputs: 34 examples repeat inputs in other triplets. Public export deduplicates them. See raw full-evaluation.json for response IDs, usage and failures.
 
 | Dataset | Control | Correct / attempts | Parsed | Format failures | Infrastructure failures |
@@ -25,7 +28,7 @@ The first sweep recorded 311 transport failures before HTTP responses. Those att
 
 Per-dataset parsed and all-attempt accuracy, counterfactual pair accuracy, sensitivity, nuisance consistency, false completion/invalid action denominators, and triplet bootstrap intervals are in benchmark-summary.json. Shared-input cluster bootstrap additionally joins triplets that reuse an image/question, addressing dependence from repeated cases. Exact McNemar p-values are descriptive because shared inputs and the synthetic sample limit inferential claims. Differences between image and DOM text do not isolate visual reasoning causally: layout and tokenization differ.
 
-Rules are separate declarative JSON trees and are checked against actual browser-extracted visible values. Fifteen handwritten scenarios are exercised in both domains. Layout audit covers 144 screenshots; manual review covers 12. Mutation audit injects 25 faults through production validators and browser checks. This is a six-factor synthetic benchmark; it does not implement the original report’s seven-factor dense table/modal/selection environment. No RL training, autonomous action, actual OCR, or cheating claim is made. Coverage is 58/58 or 49/49 only within single-flip-capable candidate states; against all 59 feasible interactions, it is 58/59 for eligibility and 49/59 for completion. Excluded cases cannot satisfy the one-change answer-flip triplet rule; uncovered pairs are listed explicitly in generation reports.
+Rules are separate declarative JSON trees and are checked against actual browser-extracted visible values. Fifteen handwritten scenarios are exercised in both domains. Layout audit covers 144 screenshots; manual review covers 12. Mutation audit injects 25 faults through production validators and browser checks. This is a six-factor synthetic benchmark; it remains separate from the new dense GUI extension and does not cover the proposal’s complete seven-factor space. No RL training, autonomous action, actual OCR, or cheating claim is made. Coverage is 58/58 or 49/49 only within single-flip-capable candidate states; against all 59 feasible interactions, it is 58/59 for eligibility and 49/59 for completion. Excluded cases cannot satisfy the one-change answer-flip triplet rule; uncovered pairs are listed explicitly in generation reports.
 
 The finance banner was corrected before successful finance calls. Cloud inputs were frozen. 110 unique public tasks with opaque IDs are in exports/public; private grouping and answers remain outside that folder.
 

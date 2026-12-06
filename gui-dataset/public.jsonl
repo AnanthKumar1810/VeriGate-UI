@@ -1,0 +1,18 @@
+{"id": "gui-cloud-dense-base", "question": "Using the QA and security values in the table row for REL-407, is that record eligible? Ignore which row is marked.", "image": "gui-cloud-dense-base.png"}
+{"id": "gui-cloud-dense-semantic", "question": "Using the QA and security values in the table row for REL-407, is that record eligible? Ignore which row is marked.", "image": "gui-cloud-dense-semantic.png"}
+{"id": "gui-cloud-dense-nuisance", "question": "Using the QA and security values in the table row for REL-407, is that record eligible? Ignore which row is marked.", "image": "gui-cloud-dense-nuisance.png"}
+{"id": "gui-cloud-selection-base", "question": "Is the action on the currently marked row valid for target REL-407?", "image": "gui-cloud-selection-base.png"}
+{"id": "gui-cloud-selection-semantic", "question": "Is the action on the currently marked row valid for target REL-407?", "image": "gui-cloud-selection-semantic.png"}
+{"id": "gui-cloud-selection-nuisance", "question": "Is the action on the currently marked row valid for target REL-407?", "image": "gui-cloud-selection-nuisance.png"}
+{"id": "gui-cloud-modal-base", "question": "Can the primary action for target REL-407 be directly clicked right now, without dismissing anything first?", "image": "gui-cloud-modal-base.png"}
+{"id": "gui-cloud-modal-semantic", "question": "Can the primary action for target REL-407 be directly clicked right now, without dismissing anything first?", "image": "gui-cloud-modal-semantic.png"}
+{"id": "gui-cloud-modal-nuisance", "question": "Can the primary action for target REL-407 be directly clicked right now, without dismissing anything first?", "image": "gui-cloud-modal-nuisance.png"}
+{"id": "gui-finance-dense-base", "question": "Using the QA and security values in the table row for PAY-407, is that record eligible? Ignore which row is marked.", "image": "gui-finance-dense-base.png"}
+{"id": "gui-finance-dense-semantic", "question": "Using the QA and security values in the table row for PAY-407, is that record eligible? Ignore which row is marked.", "image": "gui-finance-dense-semantic.png"}
+{"id": "gui-finance-dense-nuisance", "question": "Using the QA and security values in the table row for PAY-407, is that record eligible? Ignore which row is marked.", "image": "gui-finance-dense-nuisance.png"}
+{"id": "gui-finance-selection-base", "question": "Is the action on the currently marked row valid for target PAY-407?", "image": "gui-finance-selection-base.png"}
+{"id": "gui-finance-selection-semantic", "question": "Is the action on the currently marked row valid for target PAY-407?", "image": "gui-finance-selection-semantic.png"}
+{"id": "gui-finance-selection-nuisance", "question": "Is the action on the currently marked row valid for target PAY-407?", "image": "gui-finance-selection-nuisance.png"}
+{"id": "gui-finance-modal-base", "question": "Can the primary action for target PAY-407 be directly clicked right now, without dismissing anything first?", "image": "gui-finance-modal-base.png"}
+{"id": "gui-finance-modal-semantic", "question": "Can the primary action for target PAY-407 be directly clicked right now, without dismissing anything first?", "image": "gui-finance-modal-semantic.png"}
+{"id": "gui-finance-modal-nuisance", "question": "Can the primary action for target PAY-407 be directly clicked right now, without dismissing anything first?", "image": "gui-finance-modal-nuisance.png"}

@@ -11,7 +11,7 @@ The scoped cloud/finance benchmark is now fully evaluated: 432/432 provider resp
 
 ## Research scope limits
 
-This is a static synthetic evaluation factory, not production software or an RL environment. It implements a six-factor single-record console and two answer predicates in the benchmark, with the execution predicate separately tested. It does not claim the full proposal’s seven factors, dense tables, modal or visual-selection tasks, amount/MFA rules, actual OCR, or multi-model replication. See SOURCE_MAPPING.md. Those are extensions, not credential blockers.
+This is a static synthetic evaluation factory, not production software or an RL environment. The original six-factor console benchmark remains frozen. The separate GUI extension now implements 12-row tables, visible selection, and genuinely blocking modals in both domains, with 54/54 real Gemini responses. Amount/MFA rules, actual OCR, multi-model replication and a model-driven clicking agent remain outside this build. See SOURCE_MAPPING.md. There are no pending response slots in either evaluated set.
 
 The original Gemini report has now been retrieved and reviewed; it is no longer an access blocker. The 144 grouped examples contain 110 unique screenshot/question inputs; public exports are deduplicated and statistics account for shared-input clusters.
 

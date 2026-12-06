@@ -1,5 +1,15 @@
 # Phase log — 6 December 2026
 
+## Dense GUI extension follow-up
+
+Final regression suite: 27 tests passed, including resume without new calls, changed-input rejection, and identical question-only prompt hashes within triplets. Five new browser mutations were caught. Original 432 records and new 54 records each have provider response IDs; no unresolved infrastructure failures remain. Reports verify evaluated input hashes before recomputing scores.
+
+Added immutable Row/GUIState models, dense 12-row cloud/finance tables, visible radio/highlight selection, and blocking review dialogs with real pointer interception. New independent GUI oracle uses declarative condition lists over browser facts and imports no generator code. Six balanced matched triplets generated 18 PNGs. Semantic twins change exactly one approval, selected ID, or modal field; nuisance variants reverse row order. Explicit if-and-only-if policies are rendered on screen and sent identically across controls.
+
+All 54 new Gemini slots returned with no infrastructure/quota errors: image 18/18 correct, DOM-text 11/18 (1 format failure), question-only 6/18 (9 format failures). The original 432-response run remains frozen. New image/prompt hashes and raw responses are in gui-dataset/evaluation.json; observed failures are retained in errors.json. API calls were paced in three bounded 18-call batches, never changing billing. The combined two-set total is 486 response slots, not a pooled statistical score.
+
+Browser tests cover actual selection changes and blocked/unblocked modal clicks; 5/5 new rendering mutations are caught. Manual inspection is in GUI_REVIEW.md. New unit/reference/control tests extend the regression suite. viewer.html now includes all 54 triplets. New opaque public export is in gui-exports/public, with private answers outside public/. Commands: generate via verigate.gui.generate(); node render-gui.js; node audit-gui-mutations.js; python run_gui.py --max-requests 18 --delay 4.5 (three batches); python report_gui.py; python report_full.py; python build_viewer.py; python export_gui.py. Nothing was submitted.
+
 ## Final completion pass (supersedes historical checkpoint notes below)
 
 Final recorded result: 432/432 provider responses, zero unresolved infrastructure failures. Image: 98/144 correct; DOM-text: 84/144; question-only: 20/144 across all attempts, with 33 parsed and 111 strict-format failures. All wrong parsed image/DOM answers were false negatives; no false completion or invalid action acceptance was observed in those two controls (denominators in summary). The three invalid-action YES answers occurred in question-only. BENCHMARK.md, benchmark-summary.json and error-review.json are derived from the final records. All 20 tests and the 25-mutant audit passed. Source and ZIP packaging are the final remaining local steps; submission remains explicitly disabled.

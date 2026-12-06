@@ -1,5 +1,9 @@
 # Delivery status
 
+## Dense GUI extension completed
+
+Dense 12-row tables, visible radio/highlight selection and blocking modals are implemented for cloud and finance. Six balanced triplets add 18 screenshots and 54/54 real Gemini responses, with zero unresolved infrastructure failures. Image: 18/18 correct; DOM-text: 11/18 with one format failure; question-only: 6/18 with nine format failures. Combined delivered sets contain 162 grouped screenshots and 486 provider responses, reported as separate protocols. All 27 regression tests pass; five new browser fault injections are caught, and actual radio and modal pointer interactions are tested. GUI_BENCHMARK.md and gui-dataset/evaluation.json hold the evidence; gui-exports/public contains 18 opaque tasks. The original benchmark below remains unchanged.
+
 ## Completed for the revised static benchmark
 
 - 144 grouped cloud/finance screenshots, 48 matched triplets, 110 unique image/question inputs.
@@ -19,6 +23,6 @@
 
 ## Scope and evidence limits
 
-The implementation is the revised six-factor single-record static benchmark, not every proposed feature in the research report. Finance uses the same abstract policy and does not implement monetary thresholds, MFA or real AML compliance. Dense tables, visual-only selection, modals, actual OCR and interactive/RL agents are not included. PROMPT_REVIEW.md discloses the closed-world reference assumption and wording caveat. Coverage against the entire feasible state universe is 58/59 or 49/59, not a blanket 100%. Shared-input correlation is accounted for and 144 examples are not claimed to be 144 unique tasks. No model correctness, production readiness or winning claim is made.
+The project includes the original six-factor suite and the separately evaluated GUI extension, not every proposed feature in the research report. Finance uses abstract policies without monetary thresholds, MFA or real AML compliance. Actual OCR, RL training and a model-driven interactive agent are not included; the GUI's local sandbox controls are interactive and browser-tested. PROMPT_REVIEW.md explains the legacy wording caveat; the GUI set uses explicit if-and-only-if rules. Legacy coverage is 58/59 or 49/59 across all feasible states. Shared-input correlation and sample sizes are disclosed. No general model correctness, production readiness or winning claim is made.
 
 No registration or submission has been performed. The package is ready for review and further use under these stated limits.

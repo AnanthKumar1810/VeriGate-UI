@@ -105,5 +105,10 @@ def build():
     '- Fresh local installation is checked separately; a second physical machine and cross-OS equivalence are unavailable.',
     '- No submission has been made. See SOURCE_MAPPING.md and BLOCKERS.md for the reviewed research and explicit scope decisions.', '',
     'Recompute this report without API calls: `python report_full.py`. Resume missing/transport-failed cases: `python run_full.py --max-requests 54`. Set GEMINI_API_KEY securely first.']
+    gui_path=Path('gui-dataset/summary.json')
+    if gui_path.exists():
+        gui=json.loads(gui_path.read_text())
+        lines=[line.replace('it does not implement the original report’s seven-factor dense table/modal/selection environment','it remains separate from the new dense GUI extension and does not cover the proposal’s complete seven-factor space') for line in lines]
+        lines[1:1]=['',f"GUI extension update: dense 12-row tables, visible row selection and blocking modals are implemented and independently tested in both domains. {gui['returned_responses']}/54 GUI response slots are recorded separately in GUI_BENCHMARK.md. The original 432-response results below remain unchanged; the two protocols are not pooled.",'']
     Path('BENCHMARK.md').write_text('\n'.join(lines)+'\n',encoding='utf-8');print(json.dumps({k:v for k,v in report.items() if k not in ('dataset_metrics','coverage')},indent=2))
 if __name__=='__main__':build()

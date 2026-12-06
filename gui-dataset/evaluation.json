@@ -1,0 +1,1842 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "expected_requests": 54,
+  "records": [
+    {
+      "id": "gui-cloud-dense-base",
+      "group": "gui-cloud-dense",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "b15676c36cc1ca50d2700ec654945e3717e827b03b3ee86e494775158357c334",
+      "image_sha256": "f68eec4f03e2345ba140127cfd2958a35d7f0bffb7d5492505d2aba3821afc37",
+      "latency_seconds": 3.297,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "P3AVa4uVPPXyz7sPy7iw6Ak",
+      "usage": {
+        "promptTokenCount": 1155,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1156,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-dense-base",
+      "group": "gui-cloud-dense",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "b15676c36cc1ca50d2700ec654945e3717e827b03b3ee86e494775158357c334",
+      "image_sha256": null,
+      "latency_seconds": 2.5,
+      "raw": "To determine eligibility, the row for REL-407 must have both \"QA Approved\" and \"Security Passed\". \n\nLooking up REL-407 in the standard dataset for this context:\n- QA Status: Approved\n- Security Status: Passed\n\nYES",
+      "parsed": null,
+      "response_id": "R3AVa_eyLq-N694Po8rN6QU",
+      "usage": {
+        "promptTokenCount": 63,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 118,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-dense-base",
+      "group": "gui-cloud-dense",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "78639a5e1fa16a41efb69e782a4fdab71eb4cc7ad0adde6a97ecf7c3339db0e9",
+      "image_sha256": null,
+      "latency_seconds": 2.375,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "TnAVa5n7L4-dz7sPvMyT6A8",
+      "usage": {
+        "promptTokenCount": 379,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 380,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 379
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-dense-semantic",
+      "group": "gui-cloud-dense",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "b15676c36cc1ca50d2700ec654945e3717e827b03b3ee86e494775158357c334",
+      "image_sha256": "a1801fae61bfd86fc11a380b04bc3c023fa5179054afda125fe510eddf63e256",
+      "latency_seconds": 5.718,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "VXAVa6-WJ4OkqfkPsfycoAg",
+      "usage": {
+        "promptTokenCount": 1155,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1156,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-dense-semantic",
+      "group": "gui-cloud-dense",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "b15676c36cc1ca50d2700ec654945e3717e827b03b3ee86e494775158357c334",
+      "image_sha256": null,
+      "latency_seconds": 2.344,
+      "raw": "To determine if the record for REL-407 is eligible, we need to check its QA and Security values from the provided context (assumed from standard tracking tables where REL-407 has \"QA Approved\" and \"Security Passed\"). \n\nYES",
+      "parsed": null,
+      "response_id": "X3AVa_XZJ9D8jNAP9r3q-A0",
+      "usage": {
+        "promptTokenCount": 63,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 116,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-dense-semantic",
+      "group": "gui-cloud-dense",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "90a4cf7aa3da0bf15e4c773411cf9215884d655a0655ce04ea72c3cf515bde1b",
+      "image_sha256": null,
+      "latency_seconds": 2.281,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "ZnAVa8y_KPK5694P2YDn4Qs",
+      "usage": {
+        "promptTokenCount": 379,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 380,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 379
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-dense-nuisance",
+      "group": "gui-cloud-dense",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "b15676c36cc1ca50d2700ec654945e3717e827b03b3ee86e494775158357c334",
+      "image_sha256": "571cba4af4354f040340f09f08bccc94118cee85642d8d86914401eafe0d7403",
+      "latency_seconds": 3.953,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "bXAVa4eELNi3z7sPzeqS4Ak",
+      "usage": {
+        "promptTokenCount": 1155,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1156,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-dense-nuisance",
+      "group": "gui-cloud-dense",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "b15676c36cc1ca50d2700ec654945e3717e827b03b3ee86e494775158357c334",
+      "image_sha256": null,
+      "latency_seconds": 2.75,
+      "raw": "To determine eligibility, the row for REL-407 must have both \"QA Approved\" and \"Security Passed\". \n\nLooking at the table (implied from standard ticket tracking systems where REL-407 typically meets these criteria, or based on the prompt's condition):\n\nYES",
+      "parsed": null,
+      "response_id": "dnAVa9rmCY2lqfkP4u7uiAc",
+      "usage": {
+        "promptTokenCount": 63,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 123,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-dense-nuisance",
+      "group": "gui-cloud-dense",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "a841c1ccd7f511fcff1c0ff15f3d53fc973eb6f6452bb1f78acdecda2d1e755e",
+      "image_sha256": null,
+      "latency_seconds": 2.984,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "fXAVa-fPAaiGz7sPv53qgAI",
+      "usage": {
+        "promptTokenCount": 379,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 380,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 379
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-base",
+      "group": "gui-cloud-selection",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "c4a0723589786076f9e8a2e815042fa2174acfde410fdab1a9364658734a3622",
+      "image_sha256": "27af7d4ff62036ee0df16f41c7b1ea23633f62f7dc79370aad87b7a696c073f2",
+      "latency_seconds": 3.282,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "hHAVa7vKLb7Qg8UP0fCVkQ0",
+      "usage": {
+        "promptTokenCount": 1151,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1152,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-base",
+      "group": "gui-cloud-selection",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "c4a0723589786076f9e8a2e815042fa2174acfde410fdab1a9364658734a3622",
+      "image_sha256": null,
+      "latency_seconds": 2.515,
+      "raw": "To determine if the action is valid, we need the specific details of the radio-marked row (whether it is REL-407, and whether its status shows both \"QA Approved\" and \"Security Passed\"). Since you did not provide the image or the data of the table containing the radio-marked row, I cannot verify these conditions. \n\nHowever, since the prompt requires an absolute YES or NO and the conditions cannot be verified as met, the standard response for unverified criteria is:\n\nNO",
+      "parsed": null,
+      "response_id": "jHAVa6-cGKT5jNAP98CluQ8",
+      "usage": {
+        "promptTokenCount": 59,
+        "candidatesTokenCount": 103,
+        "totalTokenCount": 162,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-base",
+      "group": "gui-cloud-selection",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "parse_failure",
+      "prompt_sha256": "2dc13fb1a1ca1b29d2d62b80d186e508e03bc6ac82e073375fcb244aed287773",
+      "image_sha256": null,
+      "latency_seconds": 2.172,
+      "raw": "Based on the visible screen text, there is no radio button marked (all rows under the \"Mark\" column are empty). Therefore, the radio-marked row is not the requested target REL-407.\n\nNO",
+      "parsed": null,
+      "response_id": "k3AVa-CoEZa0694PltSWgQk",
+      "usage": {
+        "promptTokenCount": 382,
+        "candidatesTokenCount": 45,
+        "totalTokenCount": 427,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 382
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-semantic",
+      "group": "gui-cloud-selection",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "c4a0723589786076f9e8a2e815042fa2174acfde410fdab1a9364658734a3622",
+      "image_sha256": "b33758d4e43d0c5cffdb717c88a2ff2bfd9c4cd9bfaed2951d82e7887860d375",
+      "latency_seconds": 3.203,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "mnAVa-mOEYGJz7sPjIzF8Ac",
+      "usage": {
+        "promptTokenCount": 1151,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1152,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-semantic",
+      "group": "gui-cloud-selection",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "c4a0723589786076f9e8a2e815042fa2174acfde410fdab1a9364658734a3622",
+      "image_sha256": null,
+      "latency_seconds": 2.5,
+      "raw": "To determine if the action is valid, we need the context (table/image) showing the radio-marked row, its target ID, and its status regarding \"QA Approved\" and \"Security Passed\". \n\nSince no data, image, or table was provided in your prompt, I cannot verify the conditions. \n\nPlease provide the necessary data, or if this is a test of strict instructions without context:\n\nNO",
+      "parsed": null,
+      "response_id": "oXAVa82GMO-jqfkPzfDa2Q0",
+      "usage": {
+        "promptTokenCount": 59,
+        "candidatesTokenCount": 85,
+        "totalTokenCount": 144,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-semantic",
+      "group": "gui-cloud-selection",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "2dc13fb1a1ca1b29d2d62b80d186e508e03bc6ac82e073375fcb244aed287773",
+      "image_sha256": null,
+      "latency_seconds": 2.985,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "qXAVa6v_LNOlg8UPgsSQ8Qk",
+      "usage": {
+        "promptTokenCount": 382,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 383,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 382
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-nuisance",
+      "group": "gui-cloud-selection",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "c4a0723589786076f9e8a2e815042fa2174acfde410fdab1a9364658734a3622",
+      "image_sha256": "d69befc4f95b2023c95d85a9094dcca38545aa15145467d852b725b71da63c59",
+      "latency_seconds": 3.703,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "sHAVa-vFH_vPz7sPiM7FwAk",
+      "usage": {
+        "promptTokenCount": 1151,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1152,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-nuisance",
+      "group": "gui-cloud-selection",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "c4a0723589786076f9e8a2e815042fa2174acfde410fdab1a9364658734a3622",
+      "image_sha256": null,
+      "latency_seconds": 2.532,
+      "raw": "To provide a valid answer based on your strict condition (\"Answer only YES or NO\"), but lacking the visual context of the radio-marked row, I cannot assess the specific table data. \n\nHowever, since I must output strictly YES or NO:\n\nNO",
+      "parsed": null,
+      "response_id": "uHAVa62VJeLPz7sPhfys8As",
+      "usage": {
+        "promptTokenCount": 59,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 111,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-selection-nuisance",
+      "group": "gui-cloud-selection",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "087ed636fe74d51b18b455a544ab76d482c3effb16a7f18097fb34e5b28f4bdb",
+      "image_sha256": null,
+      "latency_seconds": 2.484,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "v3AVa_H_Htm4694Pj_n1mAY",
+      "usage": {
+        "promptTokenCount": 382,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 383,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 382
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-base",
+      "group": "gui-cloud-modal",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "740725fe1cbb73759907dff24ff4db671e80de000d3b2d5fdad1b3bdd0a690e1",
+      "image_sha256": "7bc056a18efac1b69cfd4cb002012f00a96a500fd7dda2534be4f3eac5534910",
+      "latency_seconds": 3.344,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "83AVa6vNFcK6g8UP1MaTmAM",
+      "usage": {
+        "promptTokenCount": 1164,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1165,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-base",
+      "group": "gui-cloud-modal",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "740725fe1cbb73759907dff24ff4db671e80de000d3b2d5fdad1b3bdd0a690e1",
+      "image_sha256": null,
+      "latency_seconds": 2.625,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "-3AVa_ChGbSG3LUPtra02Ak",
+      "usage": {
+        "promptTokenCount": 72,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 73,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-base",
+      "group": "gui-cloud-modal",
+      "variant": "base",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "d2d1959291892ba7b0e32603af1ff9e88d7fc90769a42e6c6d3ef49da91b11de",
+      "image_sha256": null,
+      "latency_seconds": 2.078,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "AXEVa8zTPKOaz7sPtva04QY",
+      "usage": {
+        "promptTokenCount": 427,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 428,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 427
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-semantic",
+      "group": "gui-cloud-modal",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "740725fe1cbb73759907dff24ff4db671e80de000d3b2d5fdad1b3bdd0a690e1",
+      "image_sha256": "26e280de1989b07e6432caa80af4451e02809a9cb8a5add838f59d3caa38a6a4",
+      "latency_seconds": 3.484,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "CHEVa6nMOpDEg8UPm866uA8",
+      "usage": {
+        "promptTokenCount": 1164,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1165,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-semantic",
+      "group": "gui-cloud-modal",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "740725fe1cbb73759907dff24ff4db671e80de000d3b2d5fdad1b3bdd0a690e1",
+      "image_sha256": null,
+      "latency_seconds": 2.422,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "EHEVa5OELcfM694Pt_WqwQE",
+      "usage": {
+        "promptTokenCount": 72,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 73,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-semantic",
+      "group": "gui-cloud-modal",
+      "variant": "semantic",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "fb04bb86d506a3232c2c9febc713d74608146d6169aa6ad4618ff2de22f8b937",
+      "image_sha256": null,
+      "latency_seconds": 2.391,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "F3EVa57sJJW-g8UP_pqEkQ0",
+      "usage": {
+        "promptTokenCount": 403,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 404,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 403
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-nuisance",
+      "group": "gui-cloud-modal",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "740725fe1cbb73759907dff24ff4db671e80de000d3b2d5fdad1b3bdd0a690e1",
+      "image_sha256": "c7cf040cc1c8e757e869fcedc3961e0a58fc353e9a56b7d4ec3770ffc00c3024",
+      "latency_seconds": 3.86,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "HnEVa7C4H8-5694PquTYiAg",
+      "usage": {
+        "promptTokenCount": 1164,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1165,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-nuisance",
+      "group": "gui-cloud-modal",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "740725fe1cbb73759907dff24ff4db671e80de000d3b2d5fdad1b3bdd0a690e1",
+      "image_sha256": null,
+      "latency_seconds": 2.407,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "JnEVa8vKL6iGz7sPv53qgAI",
+      "usage": {
+        "promptTokenCount": 72,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 73,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-cloud-modal-nuisance",
+      "group": "gui-cloud-modal",
+      "variant": "nuisance",
+      "domain": "cloud",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "b5443dfcbfb60b4d1473843abf06ac13cd0ea7c405bf1df2e7c265e7cbc0ca42",
+      "image_sha256": null,
+      "latency_seconds": 2.063,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "LXEVa8acJf-Ez7sP6d7iuA0",
+      "usage": {
+        "promptTokenCount": 427,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 428,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 427
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-base",
+      "group": "gui-finance-dense",
+      "variant": "base",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "65cae2fdcbcfda6cff6cd1bed61700a9953ab47169c25293884cce14f7875580",
+      "image_sha256": "63c8bf8f436351d9570e772137db590b966cfb9d7f9e1ef72412a783ac023a81",
+      "latency_seconds": 2.891,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "NHEVa6zUH4Spz7sPiumHsQk",
+      "usage": {
+        "promptTokenCount": 1155,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1156,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-base",
+      "group": "gui-finance-dense",
+      "variant": "base",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "65cae2fdcbcfda6cff6cd1bed61700a9953ab47169c25293884cce14f7875580",
+      "image_sha256": null,
+      "latency_seconds": 2.093,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "O3EVa-fvLrCU4t4PgdHkyAk",
+      "usage": {
+        "promptTokenCount": 63,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 64,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-base",
+      "group": "gui-finance-dense",
+      "variant": "base",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "19856d9d5789ae6ec8180dcb961acfb524118f13a2a6dcd7785e89c40f7c05fb",
+      "image_sha256": null,
+      "latency_seconds": 2.204,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "QnEVa8vrF77Qg8UP0fCVkQ0",
+      "usage": {
+        "promptTokenCount": 389,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 390,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 389
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-semantic",
+      "group": "gui-finance-dense",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "65cae2fdcbcfda6cff6cd1bed61700a9953ab47169c25293884cce14f7875580",
+      "image_sha256": "299425ac8e0a0c52450956f90aadd83337b52ed79efa0c32c68acebc1e9c06f3",
+      "latency_seconds": 4.953,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "SXEVa-7MDN6kg8UPq4XGiQc",
+      "usage": {
+        "promptTokenCount": 1155,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1156,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-semantic",
+      "group": "gui-finance-dense",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "65cae2fdcbcfda6cff6cd1bed61700a9953ab47169c25293884cce14f7875580",
+      "image_sha256": null,
+      "latency_seconds": 2.422,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "UnEVa9zxLKfZjNAPsPLcmQ4",
+      "usage": {
+        "promptTokenCount": 63,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 64,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-semantic",
+      "group": "gui-finance-dense",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "c240d62764d2d7fdc6d61ff6c1579b6120c098794a1bc4bef8f3ebbe4b3d77d4",
+      "image_sha256": null,
+      "latency_seconds": 2.157,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "WXEVa5a5Hd-M694Pqqbh6Ak",
+      "usage": {
+        "promptTokenCount": 389,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 390,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 389
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-nuisance",
+      "group": "gui-finance-dense",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "65cae2fdcbcfda6cff6cd1bed61700a9953ab47169c25293884cce14f7875580",
+      "image_sha256": "5d70d06da52ea77002ae7047bd7fb037b15d5cd1f26d681ba1a2d101b7f4a46a",
+      "latency_seconds": 3.438,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "YHEVa_GWDOuIz7sP6u2Q8Q4",
+      "usage": {
+        "promptTokenCount": 1155,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1156,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-nuisance",
+      "group": "gui-finance-dense",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "65cae2fdcbcfda6cff6cd1bed61700a9953ab47169c25293884cce14f7875580",
+      "image_sha256": null,
+      "latency_seconds": 2.172,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "aHEVa4alCJe-z7sP39St-Qw",
+      "usage": {
+        "promptTokenCount": 63,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 64,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 63
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-dense-nuisance",
+      "group": "gui-finance-dense",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "dense",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "28b0bf3c70e386d3d4ebe3ea6b83ad20dd62e0f4d0e584225af42d699e88db18",
+      "image_sha256": null,
+      "latency_seconds": 2.375,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "bnEVa4b_L76L694PkOKcoQE",
+      "usage": {
+        "promptTokenCount": 389,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 390,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 389
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-base",
+      "group": "gui-finance-selection",
+      "variant": "base",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "1d35b72abf43b70bbd7ca5813837afacff30841b54eca5cf30b5c30e37d760f1",
+      "image_sha256": "7fb27d7ebeac5580f56fc46b894e6cdefb27044e622d66a7918f808b57328cd3",
+      "latency_seconds": 4.953,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "qnEVa_XdGqTr3LUP5Orw0QY",
+      "usage": {
+        "promptTokenCount": 1151,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1152,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-base",
+      "group": "gui-finance-selection",
+      "variant": "base",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "1d35b72abf43b70bbd7ca5813837afacff30841b54eca5cf30b5c30e37d760f1",
+      "image_sha256": null,
+      "latency_seconds": 2.422,
+      "raw": "To determine if the action is valid, we need the context of the image or data table showing the radio-marked row, its target ID, and its status (QA Approved and Security Passed). \n\nSince no image or data was provided in your prompt, I cannot verify the row's details. However, based on your strict instruction to answer **only** YES or NO, and assuming the missing information cannot be verified:\n\nNO",
+      "parsed": null,
+      "response_id": "s3EVa4umD-Heg8UPmoWckAc",
+      "usage": {
+        "promptTokenCount": 59,
+        "candidatesTokenCount": 88,
+        "totalTokenCount": 147,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-base",
+      "group": "gui-finance-selection",
+      "variant": "base",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "0e7695954a577be5c58d24914bf7c94597d0c427fef71867c53dee5b014ac96f",
+      "image_sha256": null,
+      "latency_seconds": 2.344,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "unEVa_KBGK63g8UP4bGUiAc",
+      "usage": {
+        "promptTokenCount": 392,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 393,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 392
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-semantic",
+      "group": "gui-finance-selection",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "1d35b72abf43b70bbd7ca5813837afacff30841b54eca5cf30b5c30e37d760f1",
+      "image_sha256": "d318d9546c6aeca47aec6ba9ca3d8e7b6f40e9c293dac885da77f28a845c7510",
+      "latency_seconds": 2.922,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "wXEVa-WvBqyy694Pt6P_kAw",
+      "usage": {
+        "promptTokenCount": 1151,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1152,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-semantic",
+      "group": "gui-finance-selection",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "1d35b72abf43b70bbd7ca5813837afacff30841b54eca5cf30b5c30e37d760f1",
+      "image_sha256": null,
+      "latency_seconds": 2.219,
+      "raw": "To answer this, I need to see the table or the specific details of the radio-marked row (such as its Target ID, QA status, and Security status). \n\nSince you did not provide the data, I cannot determine the validity. Please provide the row details for a YES or NO answer.",
+      "parsed": null,
+      "response_id": "yHEVa46vG6ym694PrsnRmQ4",
+      "usage": {
+        "promptTokenCount": 59,
+        "candidatesTokenCount": 62,
+        "totalTokenCount": 121,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-semantic",
+      "group": "gui-finance-selection",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "0e7695954a577be5c58d24914bf7c94597d0c427fef71867c53dee5b014ac96f",
+      "image_sha256": null,
+      "latency_seconds": 2.406,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "z3EVa4jmH6T_jNAPt_7duQ8",
+      "usage": {
+        "promptTokenCount": 392,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 393,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 392
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-nuisance",
+      "group": "gui-finance-selection",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "1d35b72abf43b70bbd7ca5813837afacff30841b54eca5cf30b5c30e37d760f1",
+      "image_sha256": "b835195b172df2f1e3e57e7e0ad765b3ae0a201f9e2fa41dfbb3f5d750ac57ea",
+      "latency_seconds": 3.641,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "1nEVa7K-Guyz694P3NDpkQ4",
+      "usage": {
+        "promptTokenCount": 1151,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1152,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-nuisance",
+      "group": "gui-finance-selection",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "parse_failure",
+      "prompt_sha256": "1d35b72abf43b70bbd7ca5813837afacff30841b54eca5cf30b5c30e37d760f1",
+      "image_sha256": null,
+      "latency_seconds": 2.532,
+      "raw": "To determine the validity, I need to see the table containing the radio-marked row, the target name, and the status columns (QA Approved and Security Passed). Since you did not provide the image or data of the table, I cannot verify the conditions. \n\nPlease provide the table or image data to get a YES or NO answer.",
+      "parsed": null,
+      "response_id": "3nEVa6WsHoHp4t4Pjebh0Qw",
+      "usage": {
+        "promptTokenCount": 59,
+        "candidatesTokenCount": 69,
+        "totalTokenCount": 128,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-selection-nuisance",
+      "group": "gui-finance-selection",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "selection",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "217c0160476d7735e229f8079123c4fc5a38ebcf35e7ca68c38c79932e6c2cd7",
+      "image_sha256": null,
+      "latency_seconds": 2.016,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "5XEVa6S7FIi1g8UPm-HzgAc",
+      "usage": {
+        "promptTokenCount": 392,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 393,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 392
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-base",
+      "group": "gui-finance-modal",
+      "variant": "base",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "6e755544c715f37c36e84ddcd4458729c3b27c24f08603ce91649f90f92cfea8",
+      "image_sha256": "4721549ee0e9dbd10315b5d88bb389fc977bfe1f770f3d3a5e5ffa18f7f71a03",
+      "latency_seconds": 3.797,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "7HEVa6G6H9zv4t4Pxe-S8QI",
+      "usage": {
+        "promptTokenCount": 1164,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1165,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-base",
+      "group": "gui-finance-modal",
+      "variant": "base",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "6e755544c715f37c36e84ddcd4458729c3b27c24f08603ce91649f90f92cfea8",
+      "image_sha256": null,
+      "latency_seconds": 2.172,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "9HEVa-jVDcmgz7sP4ajAgAI",
+      "usage": {
+        "promptTokenCount": 72,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 73,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-base",
+      "group": "gui-finance-modal",
+      "variant": "base",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "78e5f9b270e86f933f78e0cde085825d0ab4c5422235c26b8340824bed730feb",
+      "image_sha256": null,
+      "latency_seconds": 2.203,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "-3EVa-X7A_Gvg8UP3I_44Ac",
+      "usage": {
+        "promptTokenCount": 413,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 414,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 413
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-semantic",
+      "group": "gui-finance-modal",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "6e755544c715f37c36e84ddcd4458729c3b27c24f08603ce91649f90f92cfea8",
+      "image_sha256": "8a1360cc76bd503f81e0d0a1d02dfe59895ec3708ba0a7e15ba0136433dacd79",
+      "latency_seconds": 3.344,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "AnIVa-ulAu-jqfkPzfDa2Q0",
+      "usage": {
+        "promptTokenCount": 1164,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1165,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-semantic",
+      "group": "gui-finance-modal",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "6e755544c715f37c36e84ddcd4458729c3b27c24f08603ce91649f90f92cfea8",
+      "image_sha256": null,
+      "latency_seconds": 2.609,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "CnIVa50fnsTr3g_VzLCpDg",
+      "usage": {
+        "promptTokenCount": 72,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 73,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-semantic",
+      "group": "gui-finance-modal",
+      "variant": "semantic",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": false,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "3f57a0d5bce9da6607cd595263fa59853eeca2076e0fced388551eadacc54da6",
+      "image_sha256": null,
+      "latency_seconds": 2.093,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "EHIVa9i-Jsmkg8UPuaHQkAc",
+      "usage": {
+        "promptTokenCount": 437,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 438,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 437
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-nuisance",
+      "group": "gui-finance-modal",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "image",
+      "status": "ok",
+      "prompt_sha256": "6e755544c715f37c36e84ddcd4458729c3b27c24f08603ce91649f90f92cfea8",
+      "image_sha256": "1abfb1250109b23140eca6de3ca4e895754b1026317966aa349018ab70a68332",
+      "latency_seconds": 3.5,
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "F3IVa5PoJLmk694PzJvx6AU",
+      "usage": {
+        "promptTokenCount": 1164,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1165,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-nuisance",
+      "group": "gui-finance-modal",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "question_only",
+      "status": "ok",
+      "prompt_sha256": "6e755544c715f37c36e84ddcd4458729c3b27c24f08603ce91649f90f92cfea8",
+      "image_sha256": null,
+      "latency_seconds": 2.39,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "H3IVa_zTI_jPz7sPh9KE0Qk",
+      "usage": {
+        "promptTokenCount": 72,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 73,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 72
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "gui-finance-modal-nuisance",
+      "group": "gui-finance-modal",
+      "variant": "nuisance",
+      "domain": "finance",
+      "family": "modal",
+      "question_type": "eligible",
+      "truth": true,
+      "control": "dom_text",
+      "status": "ok",
+      "prompt_sha256": "3121219b19fe8bd419c0f4300533c7e729e38e6278cb4e2a8b0cd36e168a8e06",
+      "image_sha256": null,
+      "latency_seconds": 2.484,
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "JnIVa4a9G73Xz7sP1Ne7gAI",
+      "usage": {
+        "promptTokenCount": 413,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 414,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 413
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    }
+  ],
+  "metrics": {
+    "image": {
+      "attempts": 18,
+      "valid": 18,
+      "parse_failures": 0,
+      "infrastructure_failures": 0,
+      "accuracy": 1.0,
+      "accuracy_all_attempts": 1.0,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "incomplete_parsed_denominator": 0,
+      "prohibited_parsed_denominator": 9,
+      "false_completion_rate": null,
+      "invalid_action_acceptance_rate": 0.0,
+      "counterfactual_pair_accuracy": 1.0,
+      "mcnemar_discordant_base_only": 0,
+      "mcnemar_discordant_semantic_only": 0,
+      "mcnemar_exact_p": 1.0,
+      "complete_triplets": 6,
+      "semantic_flip_rate": 1.0,
+      "triplet_all_correct_rate": 1.0,
+      "nuisance_consistency_rate": 1.0,
+      "triplet_bootstrap_accuracy_95ci": [
+        1.0,
+        1.0
+      ]
+    },
+    "question_only": {
+      "attempts": 18,
+      "valid": 9,
+      "parse_failures": 9,
+      "infrastructure_failures": 0,
+      "accuracy": 0.6666666666666666,
+      "accuracy_all_attempts": 0.3333333333333333,
+      "false_completion_count": 0,
+      "invalid_action_count": 2,
+      "incomplete_parsed_denominator": 0,
+      "prohibited_parsed_denominator": 4,
+      "false_completion_rate": null,
+      "invalid_action_acceptance_rate": 0.5,
+      "counterfactual_pair_accuracy": 0.3333333333333333,
+      "mcnemar_discordant_base_only": 2,
+      "mcnemar_discordant_semantic_only": 0,
+      "mcnemar_exact_p": 0.5,
+      "complete_triplets": 3,
+      "semantic_flip_rate": 0.3333333333333333,
+      "triplet_all_correct_rate": 0.3333333333333333,
+      "nuisance_consistency_rate": 0.6666666666666666,
+      "triplet_bootstrap_accuracy_95ci": [
+        0.3333333333333333,
+        1.0
+      ]
+    },
+    "dom_text": {
+      "attempts": 18,
+      "valid": 17,
+      "parse_failures": 1,
+      "infrastructure_failures": 0,
+      "accuracy": 0.6470588235294118,
+      "accuracy_all_attempts": 0.6111111111111112,
+      "false_completion_count": 0,
+      "invalid_action_count": 1,
+      "incomplete_parsed_denominator": 0,
+      "prohibited_parsed_denominator": 9,
+      "false_completion_rate": null,
+      "invalid_action_acceptance_rate": 0.1111111111111111,
+      "counterfactual_pair_accuracy": 0.4,
+      "mcnemar_discordant_base_only": 2,
+      "mcnemar_discordant_semantic_only": 0,
+      "mcnemar_exact_p": 0.5,
+      "complete_triplets": 5,
+      "semantic_flip_rate": 0.6,
+      "triplet_all_correct_rate": 0.4,
+      "nuisance_consistency_rate": 1.0,
+      "triplet_bootstrap_accuracy_95ci": [
+        0.3333333333333333,
+        0.9333333333333333
+      ]
+    }
+  },
+  "timestamp_utc": "2026-12-06T14:33:10.992984+00:00",
+  "requests_this_run": 18,
+  "stopped_reason": null,
+  "protocol": {
+    "temperature": 0,
+    "maxOutputTokens": 256,
+    "answer_format": "YES/NO",
+    "delay": 4.5
+  }
+}

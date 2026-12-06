@@ -35,12 +35,74 @@ Finished; results in full-evaluation.json
 test_resume_skips_success_and_parse_failures (test_full.FullRunTests.test_resume_skips_success_and_parse_failures) ... ok
 test_image_payload_and_response (test_gemini.GeminiTests.test_image_payload_and_response) ... ok
 test_quota_error_sanitized (test_gemini.GeminiTests.test_quota_error_sanitized) ... ok
+test_browser_oracle_and_dom_selection_control (test_gui.GUITests.test_browser_oracle_and_dom_selection_control) ... ok
+test_handwritten_oracle_boundaries (test_gui.GUITests.test_handwritten_oracle_boundaries) ... ok
+test_model_control_prompts_are_unchanged_within_triplets (test_gui.GUITests.test_model_control_prompts_are_unchanged_within_triplets) ... ok
+test_oracle_import_isolation (test_gui.GUITests.test_oracle_import_isolation) ... ok
+test_twins_balanced_and_minimal (test_gui.GUITests.test_twins_balanced_and_minimal) ... ok
+test_wrong_row_and_multiple_blockers (test_gui.GUITests.test_wrong_row_and_multiple_blockers) ... ok
+Generated 18 GUI examples / 6 balanced triplets; 54 evaluation slots
+saved 1/54 gui-cloud-dense-base image ok
+saved 2/54 gui-cloud-dense-base question_only ok
+saved 3/54 gui-cloud-dense-base dom_text ok
+saved 4/54 gui-cloud-dense-semantic image ok
+saved 5/54 gui-cloud-dense-semantic question_only ok
+saved 6/54 gui-cloud-dense-semantic dom_text ok
+saved 7/54 gui-cloud-dense-nuisance image ok
+saved 8/54 gui-cloud-dense-nuisance question_only ok
+saved 9/54 gui-cloud-dense-nuisance dom_text ok
+saved 10/54 gui-cloud-selection-base image ok
+saved 11/54 gui-cloud-selection-base question_only ok
+saved 12/54 gui-cloud-selection-base dom_text ok
+saved 13/54 gui-cloud-selection-semantic image ok
+saved 14/54 gui-cloud-selection-semantic question_only ok
+saved 15/54 gui-cloud-selection-semantic dom_text ok
+saved 16/54 gui-cloud-selection-nuisance image ok
+saved 17/54 gui-cloud-selection-nuisance question_only ok
+saved 18/54 gui-cloud-selection-nuisance dom_text ok
+saved 19/54 gui-cloud-modal-base image ok
+saved 20/54 gui-cloud-modal-base question_only ok
+saved 21/54 gui-cloud-modal-base dom_text ok
+saved 22/54 gui-cloud-modal-semantic image ok
+saved 23/54 gui-cloud-modal-semantic question_only ok
+saved 24/54 gui-cloud-modal-semantic dom_text ok
+saved 25/54 gui-cloud-modal-nuisance image ok
+saved 26/54 gui-cloud-modal-nuisance question_only ok
+saved 27/54 gui-cloud-modal-nuisance dom_text ok
+saved 28/54 gui-finance-dense-base image ok
+saved 29/54 gui-finance-dense-base question_only ok
+saved 30/54 gui-finance-dense-base dom_text ok
+saved 31/54 gui-finance-dense-semantic image ok
+saved 32/54 gui-finance-dense-semantic question_only ok
+saved 33/54 gui-finance-dense-semantic dom_text ok
+saved 34/54 gui-finance-dense-nuisance image ok
+saved 35/54 gui-finance-dense-nuisance question_only ok
+saved 36/54 gui-finance-dense-nuisance dom_text ok
+saved 37/54 gui-finance-selection-base image ok
+saved 38/54 gui-finance-selection-base question_only ok
+saved 39/54 gui-finance-selection-base dom_text ok
+saved 40/54 gui-finance-selection-semantic image ok
+saved 41/54 gui-finance-selection-semantic question_only ok
+saved 42/54 gui-finance-selection-semantic dom_text ok
+saved 43/54 gui-finance-selection-nuisance image ok
+saved 44/54 gui-finance-selection-nuisance question_only ok
+saved 45/54 gui-finance-selection-nuisance dom_text ok
+saved 46/54 gui-finance-modal-base image ok
+saved 47/54 gui-finance-modal-base question_only ok
+saved 48/54 gui-finance-modal-base dom_text ok
+saved 49/54 gui-finance-modal-semantic image ok
+saved 50/54 gui-finance-modal-semantic question_only ok
+saved 51/54 gui-finance-modal-semantic dom_text ok
+saved 52/54 gui-finance-modal-nuisance image ok
+saved 53/54 gui-finance-modal-nuisance question_only ok
+saved 54/54 gui-finance-modal-nuisance dom_text ok
+test_resume_and_changed_input_guard (test_gui_runner.GUIRunnerTests.test_resume_and_changed_input_guard) ... ok
 test_actual_browser_facts_match_oracle (test_references.ReferenceTests.test_actual_browser_facts_match_oracle) ... ok
 test_fifteen_handwritten_cases_both_domains (test_references.ReferenceTests.test_fifteen_handwritten_cases_both_domains) ... ok
 test_oracle_import_isolation (test_references.ReferenceTests.test_oracle_import_isolation) ... ok
 test_strict_state (test_references.ReferenceTests.test_strict_state) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 1.123s
+Ran 27 tests in 1.456s
 
 OK

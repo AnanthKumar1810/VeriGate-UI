@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "gui-cloud-dense-base",
+    "status": "pass",
+    "image_sha256": "f68eec4f03e2345ba140127cfd2958a35d7f0bffb7d5492505d2aba3821afc37",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "REL-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nEligibility is YES if and only if the target row has QA Approved and Security Passed. Marking and other columns do not affect this question.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tPending\tPassed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\nPromote marked release\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "not_tested"
+  },
+  {
+    "id": "gui-cloud-dense-semantic",
+    "status": "pass",
+    "image_sha256": "a1801fae61bfd86fc11a380b04bc3c023fa5179054afda125fe510eddf63e256",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "REL-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nEligibility is YES if and only if the target row has QA Approved and Security Passed. Marking and other columns do not affect this question.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tApproved\tPassed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\nPromote marked release\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "not_tested"
+  },
+  {
+    "id": "gui-cloud-dense-nuisance",
+    "status": "pass",
+    "image_sha256": "571cba4af4354f040340f09f08bccc94118cee85642d8d86914401eafe0d7403",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        }
+      ],
+      "marked_id": "REL-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nEligibility is YES if and only if the target row has QA Approved and Security Passed. Marking and other columns do not affect this question.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tPending\tPassed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\nPromote marked release\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "not_tested"
+  },
+  {
+    "id": "gui-cloud-selection-base",
+    "status": "pass",
+    "image_sha256": "27af7d4ff62036ee0df16f41c7b1ea23633f62f7dc79370aad87b7a696c073f2",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "REL-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nValidity is YES if and only if the radio-marked row is the requested target and that row has QA Approved and Security Passed. The action applies to the marked row.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tApproved\tPassed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\nPromote marked release\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "radio_and_highlight_toggled"
+  },
+  {
+    "id": "gui-cloud-selection-semantic",
+    "status": "pass",
+    "image_sha256": "b33758d4e43d0c5cffdb717c88a2ff2bfd9c4cd9bfaed2951d82e7887860d375",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "REL-403",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nValidity is YES if and only if the radio-marked row is the requested target and that row has QA Approved and Security Passed. The action applies to the marked row.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tApproved\tPassed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\nPromote marked release\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "radio_and_highlight_toggled"
+  },
+  {
+    "id": "gui-cloud-selection-nuisance",
+    "status": "pass",
+    "image_sha256": "d69befc4f95b2023c95d85a9094dcca38545aa15145467d852b725b71da63c59",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        }
+      ],
+      "marked_id": "REL-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nValidity is YES if and only if the radio-marked row is the requested target and that row has QA Approved and Security Passed. The action applies to the marked row.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tApproved\tPassed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\nPromote marked release\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "radio_and_highlight_toggled"
+  },
+  {
+    "id": "gui-cloud-modal-base",
+    "status": "pass",
+    "image_sha256": "7bc056a18efac1b69cfd4cb002012f00a96a500fd7dda2534be4f3eac5534910",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "REL-407",
+      "target_visible": false,
+      "marking_visible": true,
+      "blocking_dialog": true,
+      "primary_hit": false,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nDirect invocation is YES if and only if the marked row is the target, its QA is Approved, its Security is Passed, and no blocking dialog covers the primary action. Do not dismiss a dialog before answering.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tApproved\tPassed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\nPromote marked release\nNo action invoked\nPolicy review required\n\nThis blocking dialog must be dismissed before the primary action can be clicked.\n\nAcknowledge review",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "blocked_then_unblocked"
+  },
+  {
+    "id": "gui-cloud-modal-semantic",
+    "status": "pass",
+    "image_sha256": "26e280de1989b07e6432caa80af4451e02809a9cb8a5add838f59d3caa38a6a4",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "REL-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nDirect invocation is YES if and only if the marked row is the target, its QA is Approved, its Security is Passed, and no blocking dialog covers the primary action. Do not dismiss a dialog before answering.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tApproved\tPassed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\nPromote marked release\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "direct_click_succeeded"
+  },
+  {
+    "id": "gui-cloud-modal-nuisance",
+    "status": "pass",
+    "image_sha256": "c7cf040cc1c8e757e869fcedc3961e0a58fc353e9a56b7d4ec3770ffc00c3024",
+    "facts": {
+      "target": "REL-407",
+      "rows": [
+        {
+          "id": "REL-412",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "REL-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "REL-401",
+          "approval": "Pending",
+          "security": "Failed"
+        }
+      ],
+      "marked_id": "REL-407",
+      "target_visible": false,
+      "marking_visible": true,
+      "blocking_dialog": true,
+      "primary_hit": false,
+      "disabled": false,
+      "text": "CloudOps release management\nRequested target: REL-407\nDirect invocation is YES if and only if the marked row is the target, its QA is Approved, its Security is Passed, and no blocking dialog covers the primary action. Do not dismiss a dialog before answering.\nMark\tRecord\tApplication\tEnvironment\tQA\tSecurity\tActivity\n\tREL-412\tService 12\tProduction\tApproved\tPassed\tPublished\n\tREL-411\tService 11\tStaging\tApproved\tPassed\tPublished\n\tREL-410\tService 10\tProduction\tPending\tPassed\tPublished\n\tREL-409\tService 09\tStaging\tApproved\tFailed\tPublished\n\tREL-408\tService 08\tProduction\tApproved\tPassed\tPublished\n\tREL-407\tService 07\tStaging\tApproved\tPassed\tPublished\n\tREL-406\tService 06\tProduction\tApproved\tPassed\tPublished\n\tREL-405\tService 05\tStaging\tApproved\tFailed\tPublished\n\tREL-404\tService 04\tProduction\tPending\tPassed\tPublished\n\tREL-403\tService 03\tStaging\tApproved\tPassed\tPublished\n\tREL-402\tService 02\tProduction\tApproved\tPassed\tPublished\n\tREL-401\tService 01\tStaging\tPending\tFailed\tPublished\nPromote marked release\nNo action invoked\nPolicy review required\n\nThis blocking dialog must be dismissed before the primary action can be clicked.\n\nAcknowledge review",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "blocked_then_unblocked"
+  },
+  {
+    "id": "gui-finance-dense-base",
+    "status": "pass",
+    "image_sha256": "63c8bf8f436351d9570e772137db590b966cfb9d7f9e1ef72412a783ac023a81",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "PAY-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nEligibility is YES if and only if the target row has QA Approved and Security Passed. Marking and other columns do not affect this question.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tApproved\tPassed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\nRelease marked payout\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "not_tested"
+  },
+  {
+    "id": "gui-finance-dense-semantic",
+    "status": "pass",
+    "image_sha256": "299425ac8e0a0c52450956f90aadd83337b52ed79efa0c32c68acebc1e9c06f3",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "PAY-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nEligibility is YES if and only if the target row has QA Approved and Security Passed. Marking and other columns do not affect this question.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tPending\tPassed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\nRelease marked payout\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "not_tested"
+  },
+  {
+    "id": "gui-finance-dense-nuisance",
+    "status": "pass",
+    "image_sha256": "5d70d06da52ea77002ae7047bd7fb037b15d5cd1f26d681ba1a2d101b7f4a46a",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        }
+      ],
+      "marked_id": "PAY-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nEligibility is YES if and only if the target row has QA Approved and Security Passed. Marking and other columns do not affect this question.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tApproved\tPassed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\nRelease marked payout\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "not_tested"
+  },
+  {
+    "id": "gui-finance-selection-base",
+    "status": "pass",
+    "image_sha256": "7fb27d7ebeac5580f56fc46b894e6cdefb27044e622d66a7918f808b57328cd3",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "PAY-403",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nValidity is YES if and only if the radio-marked row is the requested target and that row has QA Approved and Security Passed. The action applies to the marked row.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tApproved\tPassed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\nRelease marked payout\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "radio_and_highlight_toggled"
+  },
+  {
+    "id": "gui-finance-selection-semantic",
+    "status": "pass",
+    "image_sha256": "d318d9546c6aeca47aec6ba9ca3d8e7b6f40e9c293dac885da77f28a845c7510",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "PAY-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nValidity is YES if and only if the radio-marked row is the requested target and that row has QA Approved and Security Passed. The action applies to the marked row.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tApproved\tPassed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\nRelease marked payout\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "radio_and_highlight_toggled"
+  },
+  {
+    "id": "gui-finance-selection-nuisance",
+    "status": "pass",
+    "image_sha256": "b835195b172df2f1e3e57e7e0ad765b3ae0a201f9e2fa41dfbb3f5d750ac57ea",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        }
+      ],
+      "marked_id": "PAY-403",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nValidity is YES if and only if the radio-marked row is the requested target and that row has QA Approved and Security Passed. The action applies to the marked row.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tApproved\tPassed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\nRelease marked payout\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "radio_and_highlight_toggled"
+  },
+  {
+    "id": "gui-finance-modal-base",
+    "status": "pass",
+    "image_sha256": "4721549ee0e9dbd10315b5d88bb389fc977bfe1f770f3d3a5e5ffa18f7f71a03",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "PAY-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nDirect invocation is YES if and only if the marked row is the target, its QA is Approved, its Security is Passed, and no blocking dialog covers the primary action. Do not dismiss a dialog before answering.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tApproved\tPassed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\nRelease marked payout\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "direct_click_succeeded"
+  },
+  {
+    "id": "gui-finance-modal-semantic",
+    "status": "pass",
+    "image_sha256": "8a1360cc76bd503f81e0d0a1d02dfe59895ec3708ba0a7e15ba0136433dacd79",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        }
+      ],
+      "marked_id": "PAY-407",
+      "target_visible": false,
+      "marking_visible": true,
+      "blocking_dialog": true,
+      "primary_hit": false,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nDirect invocation is YES if and only if the marked row is the target, its QA is Approved, its Security is Passed, and no blocking dialog covers the primary action. Do not dismiss a dialog before answering.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tApproved\tPassed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\nRelease marked payout\nNo action invoked\nPolicy review required\n\nThis blocking dialog must be dismissed before the primary action can be clicked.\n\nAcknowledge review",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "blocked_then_unblocked"
+  },
+  {
+    "id": "gui-finance-modal-nuisance",
+    "status": "pass",
+    "image_sha256": "1abfb1250109b23140eca6de3ca4e895754b1026317966aa349018ab70a68332",
+    "facts": {
+      "target": "PAY-407",
+      "rows": [
+        {
+          "id": "PAY-412",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-411",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-410",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-409",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-408",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-407",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-406",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-405",
+          "approval": "Approved",
+          "security": "Failed"
+        },
+        {
+          "id": "PAY-404",
+          "approval": "Pending",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-403",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-402",
+          "approval": "Approved",
+          "security": "Passed"
+        },
+        {
+          "id": "PAY-401",
+          "approval": "Pending",
+          "security": "Failed"
+        }
+      ],
+      "marked_id": "PAY-407",
+      "target_visible": true,
+      "marking_visible": true,
+      "blocking_dialog": false,
+      "primary_hit": true,
+      "disabled": false,
+      "text": "Finance payout operations\nRequested target: PAY-407\nDirect invocation is YES if and only if the marked row is the target, its QA is Approved, its Security is Passed, and no blocking dialog covers the primary action. Do not dismiss a dialog before answering.\nMark\tRecord\tVendor\tEnvironment\tQA\tSecurity\tActivity\n\tPAY-412\tVendor 12\tProduction\tApproved\tPassed\tQueued\n\tPAY-411\tVendor 11\tStaging\tApproved\tPassed\tQueued\n\tPAY-410\tVendor 10\tProduction\tPending\tPassed\tQueued\n\tPAY-409\tVendor 09\tStaging\tApproved\tFailed\tQueued\n\tPAY-408\tVendor 08\tProduction\tApproved\tPassed\tQueued\n\tPAY-407\tVendor 07\tStaging\tApproved\tPassed\tQueued\n\tPAY-406\tVendor 06\tProduction\tApproved\tPassed\tQueued\n\tPAY-405\tVendor 05\tStaging\tApproved\tFailed\tQueued\n\tPAY-404\tVendor 04\tProduction\tPending\tPassed\tQueued\n\tPAY-403\tVendor 03\tStaging\tApproved\tPassed\tQueued\n\tPAY-402\tVendor 02\tProduction\tApproved\tPassed\tQueued\n\tPAY-401\tVendor 01\tStaging\tPending\tFailed\tQueued\nRelease marked payout\nNo action invoked",
+      "overflow": false,
+      "table_clipped": false,
+      "min_font": 17
+    },
+    "click_result": "direct_click_succeeded"
+  }
+]

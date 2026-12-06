@@ -1,0 +1,11 @@
+# GUI implementation and visual review
+
+The assistant inspected these actual PNGs at full resolution: gui-cloud-dense-base; gui-cloud-selection-base and semantic; gui-cloud-modal-base and semantic; gui-finance-dense-base; gui-finance-selection-base; gui-finance-modal-semantic. All 12 rows, headings, QA/security values and marking controls were legible. The modal visibly dimmed the background and showed a blocking review message. No clipping or overlap outside the intended dialog was found.
+
+All 18 cases passed browser checks for table size, unique target binding, expected row values, visible radio/highlight, viewport and text overflow. Selection controls were clicked and both checked radio and highlight were observed moving. Each modal variant was tested with actual pointer clicks: a present dialog intercepted the primary action, its dismissal enabled the sandbox click, and an absent dialog allowed direct invocation. The screenshots are captured before these test interactions, and the model sees only the saved PNG.
+
+Five injected rendering faults are detected using the same browser facts and validation function: hidden radio, lost selection, corrupted target approval, pointer-transparent modal backdrop, and target occlusion. A cosmetic outline-only mutation was not used as a failure criterion because selection has redundant visual cues; the final lost-selection mutation removes the mark itself. These bounded faults do not prove universal renderer correctness.
+
+Selection base/semantic variants have identical body.innerText, verified by tests, while their actual selected row differs. This is deliberate missing information in the plain-text control. DOM-text guesses cannot be treated as visual grounding. Visible dialog text establishes blocking, but absence of that text alone cannot prove target selection. In the 54-call run all image answers matched the oracle, but only two triplets per family support that observation. The old benchmark uses different wording and remains unchanged, so scores are not pooled or attributed causally to these features.
+
+The GUI is a local sandbox with no external actions or backend effects. It is not an autonomous model-driven agent or a financial compliance system. No submission was performed.

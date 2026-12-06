@@ -3,7 +3,8 @@ from pathlib import Path
 from run_full import DATASETS
 
 groups={}
-for dataset in DATASETS:
+for dataset in (*DATASETS,'gui-dataset'):
+    if not (Path(dataset)/'private.jsonl').exists():continue
     for r in map(json.loads,(Path(dataset)/'private.jsonl').read_text().splitlines()):
         groups.setdefault(r['group'],[]).append({'id':r['id'],'variant':r['variant'],'question':r['question'],'answer':r['answer'],'image':dataset+'/'+r['image']})
 data=json.dumps(groups).replace('</','<\\/')
@@ -17,4 +18,4 @@ for(const name of Object.keys(data)){const o=document.createElement('option');o.
 function show(){const rows=data[select.value];document.getElementById('question').textContent=rows[0].question;
 document.getElementById('cards').replaceChildren(...rows.map(r=>{const c=document.createElement('article');c.className='card';const h=document.createElement('h2');h.textContent=r.variant;const a=document.createElement('a');a.href=r.image;a.target='_blank';const i=document.createElement('img');i.src=r.image;i.alt=r.id;a.append(i);const p=document.createElement('p');p.className='truth';p.textContent='Reference: '+(r.answer?'YES':'NO');c.append(h,a,p);return c}))}
 select.onchange=show;document.getElementById('reveal').onclick=()=>document.body.classList.toggle('reveal');show();</script></html>'''
-Path('viewer.html').write_text(page.replace('DATA',data),encoding='utf-8');print('Built local evaluator viewer for 48 triplets')
+Path('viewer.html').write_text(page.replace('DATA',data),encoding='utf-8');print(f'Built local evaluator viewer for {len(groups)} triplets')

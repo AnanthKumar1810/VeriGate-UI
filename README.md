@@ -2,6 +2,21 @@
 
 A deterministic synthetic visual task factory for checking action eligibility and observed completion in cloud release and finance payout consoles.
 
+## Dense GUI extension
+
+Dense 12-row tables, visual radio/highlight row selection and genuinely blocking dialogs are now implemented for both domains. The extension has 6 balanced triplets / 18 PNGs and a separate 54-slot Gemini evaluation in GUI_BENCHMARK.md. The earlier 432-response benchmark stays frozen. Open viewer.html for all 54 triplets, or the GUI HTML files for a local interactive radio/modal sandbox; these actions have no external effects.
+
+```powershell
+python -c "from verigate.gui import generate; generate()"
+node render-gui.js
+node audit-gui-mutations.js
+python run_gui.py --max-requests 18 --delay 4.5
+python report_gui.py
+python export_gui.py
+```
+
+The runner resumes saved GUI responses, verifies audited PNG hashes and oracle verdicts, and stops on any quota/connection failure. New public tasks are opaque and answer-free in gui-exports/public. DOM-text intentionally omits visual selection marks; row-selection twins have identical text. The new explicit if-and-only-if policies differ from the legacy wording, so GUI and core scores must be read separately.
+
 ## Start here
 
 - BENCHMARK.md: actual Gemini results and interpretation.
@@ -69,4 +84,4 @@ Coverage after acceptance is 58/58 for eligibility and 49/49 for completion with
 
 See PROMPT_REVIEW.md for the closed-world reference assumption and wording caveat; MANUAL_REVIEW.md, CLEAN_SETUP.md, mutation-report.json, visual-layout-audit.json and test-results.txt for executed checks. SOURCE_MAPPING.md maps the recovered Gemini report, preceding critical review and winners-strategy recommendations into this build.
 
-This is a six-factor single-record synthetic benchmark. Finance reuses the abstract policy, not real financial compliance rules. Dense tables, amount/MFA rules, modals, visual-only selection, actual OCR, RL training and autonomous clicking are outside this build. Static errors do not establish cheating. Participant-only schemas/API restrictions are unverified. No submission, organizer integration, production readiness or prize claim is made.
+The original benchmark is a six-factor single-record suite; the separate extension adds dense tables, visual selection and blocking modals. Finance reuses an abstract policy, not real financial compliance rules. Amount/MFA rules, actual OCR, RL training and a model-driven clicking agent remain outside this build. Static errors do not establish cheating. Participant-only schemas/API restrictions are unverified. No submission, organizer integration, production readiness or prize claim is made.
