@@ -27,6 +27,10 @@ def export(out=Path('exports')):
         if row['task_id'] in truth_by_id and truth_by_id[row['task_id']]!=row['answer']:raise ValueError('Identical input has contradictory labels')
         truth_by_id[row['task_id']]=row['answer']
     validate_public(tasks)
+    # Remove only obsolete generated PNGs within the verified export image folder.
+    for old in images.glob('vg_*.png'):
+        if old.resolve().parent!=images.resolve():raise ValueError('Unexpected export path')
+        if f'images/{old.name}' not in manifest:old.unlink()
     (public/'tasks.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in tasks))
     (out/'private-ground-truth.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in truth))
     (public/'sha256.json').write_text(json.dumps(manifest,indent=2))

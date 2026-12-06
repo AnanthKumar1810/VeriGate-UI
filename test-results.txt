@@ -41,6 +41,6 @@ test_oracle_import_isolation (test_references.ReferenceTests.test_oracle_import_
 test_strict_state (test_references.ReferenceTests.test_strict_state) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 1.083s
+Ran 20 tests in 1.123s
 
 OK

@@ -9,6 +9,7 @@ class ExportTests(unittest.TestCase):
             out=Path(d);export(out)
             tasks=list(map(json.loads,(out/'public/tasks.jsonl').read_text().splitlines()))
             self.assertEqual(len(tasks),110);validate_public(tasks)
+            self.assertEqual(len(list((out/'public/images').glob('*.png'))),110)
             self.assertFalse((out/'public/private-ground-truth.jsonl').exists())
             self.assertEqual(len((out/'private-ground-truth.jsonl').read_text().splitlines()),144)
             for task in tasks:self.assertTrue((out/'public'/task['image_path']).exists())
