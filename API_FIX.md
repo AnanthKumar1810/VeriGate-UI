@@ -1,5 +1,9 @@
 # API diagnosis and repair — December 6, 2026
 
+## Gemini follow-up
+
+The Windows user Gemini key was found and loaded only into the evaluation process. Listing models returned HTTP 200. An initial legacy `gemini-2.5-flash-lite` call returned 404 because the model is no longer available to new users; the API recommended `gemini-3.5-flash-lite`. The adapter now supports this model and receives real responses. See BENCHMARK.md for the recorded pilot results. Invalid-model errors now stop the evaluator instead of repeating calls. Authentication and quota failures remain distinct from parse and reasoning failures. OpenAI's expired key diagnosis below is historical and unchanged.
+
 The available OpenAI credential returns HTTP 401 with provider error code `expired_secret_key`. This was confirmed through a direct request and through the repaired production evaluator. No key values or provider messages containing key fragments are saved.
 
 The earlier Python transport exposed only a closed connection. The replacement Node fetch transport reaches the API and returns its structured status/code. It uses the credential from the environment, sends request content through stdin, enforces a timeout, and avoids putting credentials on command lines.

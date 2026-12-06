@@ -5,7 +5,7 @@
 - [x] Public questions and private reference answers separated
 - [x] Screenshot and test evidence saved
 - [ ] Participant registration and private schema checked in dashboard
-- [ ] Working live multimodal model run and failure analysis
+- [x] Working Gemini multimodal pilot with question-only and actual DOM-text controls; recorded failure analysis (small cloud pilot)
 - [ ] Representative manual screenshot review across all variants
 - [ ] Submission uploaded; receipt and exact submitted revision recorded
 

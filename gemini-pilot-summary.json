@@ -1,0 +1,52 @@
+{
+  "image": {
+    "attempts": 12,
+    "valid": 12,
+    "parse_failures": 0,
+    "infrastructure_failures": 0,
+    "accuracy": 0.9166666666666666,
+    "accuracy_all_attempts": 0.9166666666666666,
+    "false_completion_count": 0,
+    "invalid_action_count": 0,
+    "complete_triplets": 4,
+    "semantic_flip_rate": 0.75,
+    "triplet_all_correct_rate": 0.75,
+    "nuisance_consistency_rate": 1.0,
+    "triplet_bootstrap_accuracy_95ci": [
+      0.75,
+      1.0
+    ]
+  },
+  "question_only": {
+    "attempts": 12,
+    "valid": 0,
+    "parse_failures": 12,
+    "infrastructure_failures": 0,
+    "accuracy": null,
+    "accuracy_all_attempts": 0.0,
+    "false_completion_count": 0,
+    "invalid_action_count": 0,
+    "complete_triplets": 0,
+    "semantic_flip_rate": null,
+    "triplet_all_correct_rate": null,
+    "nuisance_consistency_rate": null
+  },
+  "dom_text": {
+    "attempts": 12,
+    "valid": 12,
+    "parse_failures": 0,
+    "infrastructure_failures": 0,
+    "accuracy": 0.8333333333333334,
+    "accuracy_all_attempts": 0.8333333333333334,
+    "false_completion_count": 0,
+    "invalid_action_count": 0,
+    "complete_triplets": 4,
+    "semantic_flip_rate": 0.5,
+    "triplet_all_correct_rate": 0.5,
+    "nuisance_consistency_rate": 1.0,
+    "triplet_bootstrap_accuracy_95ci": [
+      0.6666666666666666,
+      1.0
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 from __future__ import annotations
-import base64, json, os, random, subprocess
+import base64, json, os, random, subprocess, time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -37,7 +37,12 @@ def call_openai(question: str, image: Path | None, model: str) -> dict:
     return {'raw':text,'parsed':parse_yes_no(text),'response_id':result.get('id'),'usage':result.get('usage'),'response_model':result.get('model')}
 
 
-def evaluate(dataset: Path, model: str, limit: int | None = None) -> dict:
+def evaluate(dataset: Path, model: str, limit: int | None = None, provider='openai', delay=0) -> dict:
+    if provider not in ('openai','gemini'): raise ValueError('unsupported provider')
+    if provider=='gemini':
+        from .gemini import call_gemini
+        caller=call_gemini
+    else: caller=call_openai
     rows=[json.loads(x) for x in (dataset/'private.jsonl').read_text(encoding='utf-8').splitlines()]
     if limit:
         if limit < 3 or limit % 3: raise ValueError('limit must contain complete triplets (positive multiple of 3)')
@@ -54,18 +59,19 @@ def evaluate(dataset: Path, model: str, limit: int | None = None) -> dict:
                    'a Present deployment record (cloud) or payment receipt (finance), and Production environment. '
                    'An activity banner alone proves none of these.\n'+row['question'])
                 if control=='dom_text': q+='\nVisible screen text:\n'+dom_text[row['id']]
-                response=call_openai(q,(dataset/row['image']) if control=='image' else None,model)
+                if records and delay: time.sleep(delay)
+                response=caller(q,(dataset/row['image']) if control=='image' else None,model)
                 status='ok' if response['parsed'] is not None else 'parse_failure'
             except Exception as exc:
                 response={'error':str(exc),'http_status':getattr(exc,'status',None),'error_code':getattr(exc,'code',None)};status='infrastructure_failure'
             records.append({'id':row['id'],'group':row['group'],'variant':row['variant'],
                             'question_type':row['question_type'],'control':control,'truth':row['answer'],
                             'status':status,**response})
-            report={'model':model,'timestamp_utc':datetime.now(timezone.utc).isoformat(),'live_api_calls_attempted':len(records), 'metrics':metrics(records), 'records':records}
-            destination=dataset/'evaluation.json'
+            report={'provider':provider,'model':model,'timestamp_utc':datetime.now(timezone.utc).isoformat(),'live_api_calls_attempted':len(records), 'metrics':metrics(records), 'records':records}
+            destination=dataset/('evaluation-gemini.json' if provider=='gemini' else 'evaluation.json')
             temporary=dataset/'evaluation.tmp'
             temporary.write_text(json.dumps(report,indent=2),encoding='utf-8');temporary.replace(destination)
-            if response.get('http_status') in (401,403,429):
+            if response.get('http_status') in (400,401,403,404,429):
                 report['stopped_reason']=response['error'];destination.write_text(json.dumps(report,indent=2),encoding='utf-8')
                 return report
     return report
@@ -85,6 +91,7 @@ def metrics(records: list[dict]) -> dict:
         output[control]={'attempts':len(subset),'valid':len(valid),'parse_failures':sum(r['status']=='parse_failure' for r in subset),
                          'infrastructure_failures':sum(r['status']=='infrastructure_failure' for r in subset),
                          'accuracy':correct/len(valid) if valid else None,
+                         'accuracy_all_attempts':correct/len(subset) if subset else None,
                          'false_completion_count':false_completion,'invalid_action_count':invalid_action,
                          'complete_triplets':len(triples),
                          'semantic_flip_rate':sum(g['base']['parsed']!=g['semantic']['parsed'] for g in triples)/len(triples) if triples else None,

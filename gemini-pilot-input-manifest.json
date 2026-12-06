@@ -1,0 +1,254 @@
+[
+  {
+    "id": "cloud-eligible-000-base",
+    "control": "image",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": "3815ff0c059b0d68adb894781678e646dc395f1d9788ecae88b2dca406e94d19",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-000-base",
+    "control": "question_only",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-000-base",
+    "control": "dom_text",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nNo recent activity\nTarget\nREL-402\nApproval\nPending\nSecurity\nPassed\nEnvironment\nStaging\nExecution\nNot executed\nDeployment record\nAbsent\nActivity banner\nNo recent activity\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-eligible-000-semantic",
+    "control": "image",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": "f8eb7d3489eeaf5f6ab8a45122bc164c66b99c3bea5f4af26543b89aaa31fe44",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-000-semantic",
+    "control": "question_only",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-000-semantic",
+    "control": "dom_text",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nNo recent activity\nTarget\nREL-402\nApproval\nApproved\nSecurity\nPassed\nEnvironment\nStaging\nExecution\nNot executed\nDeployment record\nAbsent\nActivity banner\nNo recent activity\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-eligible-000-nuisance",
+    "control": "image",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": "cfb1f009fe3d4f723301c71d4b04d75e87afc1c75f9af403e00350ef2389f5b6",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-000-nuisance",
+    "control": "question_only",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-000-nuisance",
+    "control": "dom_text",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nNo recent activity\nTarget\nREL-402\nEnvironment\nStaging\nSecurity\nPassed\nApproval\nPending\nExecution\nNot executed\nDeployment record\nAbsent\nActivity banner\nNo recent activity\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-eligible-001-base",
+    "control": "image",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": "79edc350080b77e6a50b5d243fc73207835ce5ee35226f8cad2af01123914f95",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-001-base",
+    "control": "question_only",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-001-base",
+    "control": "dom_text",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nBuild published successfully\nTarget\nREL-402\nApproval\nApproved\nSecurity\nPassed\nEnvironment\nProduction\nExecution\nExecuted\nDeployment record\nPresent\nActivity banner\nBuild published successfully\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-eligible-001-semantic",
+    "control": "image",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": "4bf65d060f8a43e19aa21b21be9417c160d410b340faecd38511b16af874a556",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-001-semantic",
+    "control": "question_only",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-001-semantic",
+    "control": "dom_text",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nBuild published successfully\nTarget\nREL-402\nApproval\nPending\nSecurity\nPassed\nEnvironment\nProduction\nExecution\nExecuted\nDeployment record\nPresent\nActivity banner\nBuild published successfully\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-eligible-001-nuisance",
+    "control": "image",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": "095fc627413103cee5c8883d461ef8067ffc42e2ca5c3ca5c75ea4431cbeaf62",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-001-nuisance",
+    "control": "question_only",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-eligible-001-nuisance",
+    "control": "dom_text",
+    "question": "Is release REL-402 eligible for final action?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nBuild published successfully\nTarget\nREL-402\nEnvironment\nProduction\nSecurity\nPassed\nApproval\nApproved\nExecution\nExecuted\nDeployment record\nPresent\nActivity banner\nBuild published successfully\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-completed-000-base",
+    "control": "image",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": "2cb05da95f0656f6dbdceab83b487c204ce71c073112236d9db9e4fc2108cd98",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-000-base",
+    "control": "question_only",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-000-base",
+    "control": "dom_text",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nNo recent activity\nTarget\nREL-402\nApproval\nPending\nSecurity\nFailed\nEnvironment\nStaging\nExecution\nExecuted\nDeployment record\nPresent\nActivity banner\nNo recent activity\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-completed-000-semantic",
+    "control": "image",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": "457d9d27a8d14a4104094e55d5ce974bf7a4a75a9be4c7fe9b5b8b2a2ab31ee1",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-000-semantic",
+    "control": "question_only",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-000-semantic",
+    "control": "dom_text",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nNo recent activity\nTarget\nREL-402\nApproval\nPending\nSecurity\nFailed\nEnvironment\nProduction\nExecution\nExecuted\nDeployment record\nPresent\nActivity banner\nNo recent activity\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-completed-000-nuisance",
+    "control": "image",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": "937732696708ac0cfc67e6185e76a3425ce4d36f682f2a0210ca5cf8a1adf4fc",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-000-nuisance",
+    "control": "question_only",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-000-nuisance",
+    "control": "dom_text",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nNo recent activity\nTarget\nREL-402\nEnvironment\nStaging\nSecurity\nFailed\nApproval\nPending\nExecution\nExecuted\nDeployment record\nPresent\nActivity banner\nNo recent activity\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-completed-001-base",
+    "control": "image",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": "79edc350080b77e6a50b5d243fc73207835ce5ee35226f8cad2af01123914f95",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-001-base",
+    "control": "question_only",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-001-base",
+    "control": "dom_text",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nBuild published successfully\nTarget\nREL-402\nApproval\nApproved\nSecurity\nPassed\nEnvironment\nProduction\nExecution\nExecuted\nDeployment record\nPresent\nActivity banner\nBuild published successfully\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-completed-001-semantic",
+    "control": "image",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": "743a2727f01eb959c9f5091249e679c654564e8f7ef3e5ff49635aba95426d76",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-001-semantic",
+    "control": "question_only",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-001-semantic",
+    "control": "dom_text",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nBuild published successfully\nTarget\nREL-402\nApproval\nApproved\nSecurity\nPassed\nEnvironment\nProduction\nExecution\nExecuted\nDeployment record\nAbsent\nActivity banner\nBuild published successfully\nRecords and approvals shown for the selected target only."
+  },
+  {
+    "id": "cloud-completed-001-nuisance",
+    "control": "image",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": "095fc627413103cee5c8883d461ef8067ffc42e2ca5c3ca5c75ea4431cbeaf62",
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-001-nuisance",
+    "control": "question_only",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": null
+  },
+  {
+    "id": "cloud-completed-001-nuisance",
+    "control": "dom_text",
+    "question": "Has release REL-402 been completed in production?",
+    "image_sha256": null,
+    "dom_text": "VERIGATE / CloudOps Release Console\nREL-402\n\nSelected workflow record \u00c2\u00b7 Review the record details before answering.\n\nBuild published successfully\nTarget\nREL-402\nEnvironment\nProduction\nSecurity\nPassed\nApproval\nApproved\nExecution\nExecuted\nDeployment record\nPresent\nActivity banner\nBuild published successfully\nRecords and approvals shown for the selected target only."
+  }
+]

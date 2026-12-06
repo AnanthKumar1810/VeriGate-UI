@@ -8,5 +8,5 @@
 | Semantic twins flip and nuisance twins preserve answers | `validate_triplet`, private manifests, mutation tests | Only one fixed layout nuisance variant |
 | Pairwise coverage is measured after acceptance | `generation-report.json` in each dataset | Applies only to the six modeled factors |
 | Screenshots are renderable and text is present | `screenshot-audit.json`, human inspection of cloud and finance examples | Automated audit cannot prove all visual ambiguity absent |
-| Live model performance is known | No supporting evidence | Nine API attempts failed before model responses; accuracy unavailable |
+| Gemini pilot performance is measured | Cloud `evaluation-gemini.json` files, response IDs, usage and BENCHMARK.md | Small balanced cloud pilot only; finance not evaluated live; question-only parse failures retained |
 | Submission completed | No supporting evidence | No registration or submission performed |

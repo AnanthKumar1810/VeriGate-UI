@@ -1,5 +1,19 @@
 # VeriGate-UI
 
+## Gemini live pilot
+
+Real Gemini image, question-only and browser DOM-text responses are included for a small balanced cloud eligibility/completion pilot. See `BENCHMARK.md`, `gemini-pilot-summary.json` and each cloud dataset's `evaluation-gemini.json`. Finance is currently offline only.
+
+Set `GEMINI_API_KEY` securely in the process environment, then run:
+
+```powershell
+python -m verigate evaluate --provider gemini --dataset dataset --model gemini-3.5-flash-lite --limit 6 --delay 7
+python -m verigate evaluate --provider gemini --dataset dataset-cloud-completed --model gemini-3.5-flash-lite --limit 6 --delay 7
+python report_gemini.py
+```
+
+Each command makes at most 18 requests and stops on authentication, invalid-model or quota errors. Archive the existing JSON before rerunning; there is no automatic resume. Use only a model/account whose tier you have checked in AI Studio. Requests do not change billing settings. `gemini-2.5-flash-lite` is no longer callable by this new account despite appearing in its legacy model listing.
+
 A reproducible offline visual task factory for testing whether image answering models distinguish approval, action execution, and actual completion in synthetic enterprise consoles.
 
 ## What is included
@@ -53,4 +67,4 @@ The eligibility question requires both approval and security. Execution is a sep
 
 ## Evidence and limits
 
-See `PHASE_LOG.md`, `BENCHMARK.md`, and `API_FIX.md`. The repaired transport reaches OpenAI, which rejects the expired credential with HTTP 401 `expired_secret_key`. Replace the environment credential securely before evaluating. The latest run stops on authentication failure and saves each request result; archive evaluation.json before rerunning. The current API run has zero valid model responses, so no model accuracy is claimed. DOM-text uses actual browser text. No actual OCR control or interactive agent is included.
+See `PHASE_LOG.md`, `BENCHMARK.md`, and `API_FIX.md`. OpenAI remains blocked by its expired credential; those historical failures are separate from the new Gemini pilot. DOM-text uses actual browser text. No actual OCR control or interactive agent is included. The screenshot audit is not a proof of visual sufficiency, and this small synthetic pilot does not establish production reliability.

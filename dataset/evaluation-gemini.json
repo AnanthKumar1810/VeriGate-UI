@@ -1,0 +1,549 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-06T12:37:00.867167+00:00",
+  "live_api_calls_attempted": 18,
+  "metrics": {
+    "image": {
+      "attempts": 6,
+      "valid": 6,
+      "parse_failures": 0,
+      "infrastructure_failures": 0,
+      "accuracy": 1.0,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 2,
+      "semantic_flip_rate": 1.0,
+      "triplet_all_correct_rate": 1.0,
+      "nuisance_consistency_rate": 1.0,
+      "triplet_bootstrap_accuracy_95ci": [
+        1.0,
+        1.0
+      ]
+    },
+    "question_only": {
+      "attempts": 6,
+      "valid": 0,
+      "parse_failures": 6,
+      "infrastructure_failures": 0,
+      "accuracy": null,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 0,
+      "semantic_flip_rate": null,
+      "triplet_all_correct_rate": null,
+      "nuisance_consistency_rate": null
+    },
+    "dom_text": {
+      "attempts": 6,
+      "valid": 6,
+      "parse_failures": 0,
+      "infrastructure_failures": 0,
+      "accuracy": 0.8333333333333334,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 2,
+      "semantic_flip_rate": 0.5,
+      "triplet_all_correct_rate": 0.5,
+      "nuisance_consistency_rate": 1.0,
+      "triplet_bootstrap_accuracy_95ci": [
+        0.6666666666666666,
+        1.0
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "QlYVa9qwGYTYz7sP9N2iyAk",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": false,
+      "status": "parse_failure",
+      "raw": "To determine if release REL-402 is eligible for final action based strictly on the provided policy, I need data regarding its Approval, Security, execution status, deployment/payment record, and environment. Since no data was provided in your prompt, I cannot verify the conditions.\n\nHowever, answering strictly YES or NO:\n\nNO",
+      "parsed": null,
+      "response_id": "TlYVa8faFdzv4t4Pxe-S8QI",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 67,
+        "totalTokenCount": 143,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "WFYVa-m4BJ7E694P1cywqQ4",
+      "usage": {
+        "promptTokenCount": 161,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 162,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 161
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "YVYVa66gGZDEg8UPm866uA8",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": true,
+      "status": "parse_failure",
+      "raw": "Based on the provided policy and the lack of data in your prompt to verify the conditions (Approval, Security, execution, deployment/receipt, and Production environment), I cannot confirm eligibility with a simple YES or NO. However, strictly following the instruction to answer only YES or NO:\n\nNO",
+      "parsed": null,
+      "response_id": "bFYVa8_fCp-T3LUPzIi2oAY",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 58,
+        "totalTokenCount": 134,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": true,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "dVYVa4fiLaWC3LUPsNL1qQk",
+      "usage": {
+        "promptTokenCount": 161,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 162,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 161
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-000-nuisance",
+      "group": "cloud-eligible-000",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "flYVa6ywOfWHz7sPr8eV-Aw",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-000-nuisance",
+      "group": "cloud-eligible-000",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": false,
+      "status": "parse_failure",
+      "raw": "To determine if release REL-402 is eligible for final action, the policy requires:\n1. Approval is Approved\n2. Security is Passed\n3. Executed (execution field says Executed)\n4. Completion requires execution, a Present deployment record (cloud) or payment receipt (finance), and Production environment.\n\nSince you did not provide the data for release REL-402, I cannot verify these conditions. However, based on the strict instruction to answer only YES or NO, and assuming standard evaluation without the data:\n\nNO",
+      "parsed": null,
+      "response_id": "ilYVa8-0BJHj694P-oG02Aw",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 113,
+        "totalTokenCount": 189,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-000-nuisance",
+      "group": "cloud-eligible-000",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "k1YVa-b-LP-Ez7sP6d7iuA0",
+      "usage": {
+        "promptTokenCount": 161,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 162,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 161
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-base",
+      "group": "cloud-eligible-001",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "nVYVa8-JBMT23LUPjcaNqQI",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-base",
+      "group": "cloud-eligible-001",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": true,
+      "status": "parse_failure",
+      "raw": "To determine if release REL-402 is eligible for final action based on the provided policy, let's look at the requirements:\n1. **Approval** must be **Approved**.\n2. **Security** must be **Passed**.\n3. **Execution** must say **Executed** (though the prompt only asks for eligibility, execution is part of completion, and the rule states: \"Final action is eligible only when Approval is Approved and Security is Passed\").\n\nHowever, you have not provided the data or status for release REL-402 (such as its Approval, Security, Execution, deployment/payment records, or environment). \n\nSince no data was provided to verify if Approval is Approved and Security is Passed, I cannot confirm eligibility. \n\nTherefore, based on strict adherence to the required format (\"Answer only YES or NO\"), but lacking the necessary factual input to say YES, the standard strict evaluation defaults to negative.\n\nNO",
+      "parsed": null,
+      "response_id": "p1YVa92pLtOM3LUPpJ2OKA",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 194,
+        "totalTokenCount": 270,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-base",
+      "group": "cloud-eligible-001",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "sVYVa6OeMIHp4t4Pjebh0Qw",
+      "usage": {
+        "promptTokenCount": 159,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 159
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-semantic",
+      "group": "cloud-eligible-001",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "u1YVa--mENKRz7sP0IvUsAw",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-semantic",
+      "group": "cloud-eligible-001",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": false,
+      "status": "parse_failure",
+      "raw": "Based on the provided policy and the fact that no data or context was provided about release REL-402, it cannot be determined to meet the required conditions. \n\nNO",
+      "parsed": null,
+      "response_id": "xVYVa7iwMJ3xz7sPpcnMCA",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 36,
+        "totalTokenCount": 112,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-semantic",
+      "group": "cloud-eligible-001",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "z1YVa6C5CoT_jNAPlaOWuQg",
+      "usage": {
+        "promptTokenCount": 159,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 159
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-nuisance",
+      "group": "cloud-eligible-001",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "2FYVa8CoJtax694PzfmSgQY",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-nuisance",
+      "group": "cloud-eligible-001",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": true,
+      "status": "parse_failure",
+      "raw": "To determine if release REL-402 is eligible for final action, the policy requires:\n1. Approval is Approved\n2. Security is Passed\n3. Executed (execution field says Executed)\n4. Completion requires execution, a Present deployment record (cloud) or payment receipt (finance), and Production environment.\n\nSince you have not provided the data/status for REL-402, I cannot verify these conditions. However, strictly following the system instruction to answer *only* YES or NO based on the provided policy and data availability:\n\nNO",
+      "parsed": null,
+      "response_id": "4lYVa-fUJ5ui694PmPGPkQ4",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 116,
+        "totalTokenCount": 192,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-eligible-001-nuisance",
+      "group": "cloud-eligible-001",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "7FYVa_6dF4633LUP_MeDiQ8",
+      "usage": {
+        "promptTokenCount": 159,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 159
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    }
+  ]
+}

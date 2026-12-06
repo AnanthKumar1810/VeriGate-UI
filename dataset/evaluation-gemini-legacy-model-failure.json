@@ -1,0 +1,133 @@
+{
+  "provider": "gemini",
+  "model": "gemini-2.5-flash-lite",
+  "timestamp_utc": "2026-12-06T12:33:14.337743+00:00",
+  "live_api_calls_attempted": 7,
+  "metrics": {
+    "image": {
+      "attempts": 3,
+      "valid": 0,
+      "parse_failures": 0,
+      "infrastructure_failures": 3,
+      "accuracy": null,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 0,
+      "semantic_flip_rate": null,
+      "triplet_all_correct_rate": null,
+      "nuisance_consistency_rate": null
+    },
+    "question_only": {
+      "attempts": 2,
+      "valid": 0,
+      "parse_failures": 0,
+      "infrastructure_failures": 2,
+      "accuracy": null,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 0,
+      "semantic_flip_rate": null,
+      "triplet_all_correct_rate": null,
+      "nuisance_consistency_rate": null
+    },
+    "dom_text": {
+      "attempts": 2,
+      "valid": 0,
+      "parse_failures": 0,
+      "infrastructure_failures": 2,
+      "accuracy": null,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 0,
+      "semantic_flip_rate": null,
+      "triplet_all_correct_rate": null,
+      "nuisance_consistency_rate": null
+    }
+  },
+  "records": [
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "API HTTP 404: NOT_FOUND",
+      "http_status": 404,
+      "error_code": "NOT_FOUND"
+    },
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "API HTTP 404: NOT_FOUND",
+      "http_status": 404,
+      "error_code": "NOT_FOUND"
+    },
+    {
+      "id": "cloud-eligible-000-base",
+      "group": "cloud-eligible-000",
+      "variant": "base",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "API HTTP 404: NOT_FOUND",
+      "http_status": 404,
+      "error_code": "NOT_FOUND"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": true,
+      "status": "infrastructure_failure",
+      "error": "API HTTP 404: NOT_FOUND",
+      "http_status": 404,
+      "error_code": "NOT_FOUND"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "question_only",
+      "truth": true,
+      "status": "infrastructure_failure",
+      "error": "API HTTP 404: NOT_FOUND",
+      "http_status": 404,
+      "error_code": "NOT_FOUND"
+    },
+    {
+      "id": "cloud-eligible-000-semantic",
+      "group": "cloud-eligible-000",
+      "variant": "semantic",
+      "question_type": "eligible",
+      "control": "dom_text",
+      "truth": true,
+      "status": "infrastructure_failure",
+      "error": "API HTTP 404: NOT_FOUND",
+      "http_status": 404,
+      "error_code": "NOT_FOUND"
+    },
+    {
+      "id": "cloud-eligible-000-nuisance",
+      "group": "cloud-eligible-000",
+      "variant": "nuisance",
+      "question_type": "eligible",
+      "control": "image",
+      "truth": false,
+      "status": "infrastructure_failure",
+      "error": "API HTTP 404: NOT_FOUND",
+      "http_status": 404,
+      "error_code": "NOT_FOUND"
+    }
+  ]
+}

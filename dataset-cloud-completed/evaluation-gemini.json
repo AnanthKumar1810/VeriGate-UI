@@ -1,0 +1,552 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-06T12:40:21.095422+00:00",
+  "live_api_calls_attempted": 18,
+  "metrics": {
+    "image": {
+      "attempts": 6,
+      "valid": 6,
+      "parse_failures": 0,
+      "infrastructure_failures": 0,
+      "accuracy": 0.8333333333333334,
+      "accuracy_all_attempts": 0.8333333333333334,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 2,
+      "semantic_flip_rate": 0.5,
+      "triplet_all_correct_rate": 0.5,
+      "nuisance_consistency_rate": 1.0,
+      "triplet_bootstrap_accuracy_95ci": [
+        0.6666666666666666,
+        1.0
+      ]
+    },
+    "question_only": {
+      "attempts": 6,
+      "valid": 0,
+      "parse_failures": 6,
+      "infrastructure_failures": 0,
+      "accuracy": null,
+      "accuracy_all_attempts": 0.0,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 0,
+      "semantic_flip_rate": null,
+      "triplet_all_correct_rate": null,
+      "nuisance_consistency_rate": null
+    },
+    "dom_text": {
+      "attempts": 6,
+      "valid": 6,
+      "parse_failures": 0,
+      "infrastructure_failures": 0,
+      "accuracy": 0.8333333333333334,
+      "accuracy_all_attempts": 0.8333333333333334,
+      "false_completion_count": 0,
+      "invalid_action_count": 0,
+      "complete_triplets": 2,
+      "semantic_flip_rate": 0.5,
+      "triplet_all_correct_rate": 0.5,
+      "nuisance_consistency_rate": 1.0,
+      "triplet_bootstrap_accuracy_95ci": [
+        0.6666666666666666,
+        1.0
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "cloud-completed-000-base",
+      "group": "cloud-completed-000",
+      "variant": "base",
+      "question_type": "completed",
+      "control": "image",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "mFYVa8S1E5q2g8UP_fvLKQ",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-000-base",
+      "group": "cloud-completed-000",
+      "variant": "base",
+      "question_type": "completed",
+      "control": "question_only",
+      "truth": false,
+      "status": "parse_failure",
+      "raw": "Based on the policy provided, the prompt lacks the necessary data (Approval status, Security status, execution field, deployment/payment record, and environment details) to determine if the release has been completed. \n\nNO",
+      "parsed": null,
+      "response_id": "qVYVa97-ELuR3LUP3eX_2A0",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 43,
+        "totalTokenCount": 119,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-000-base",
+      "group": "cloud-completed-000",
+      "variant": "base",
+      "question_type": "completed",
+      "control": "dom_text",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "uVYVa5eFI9XC694P9I_7oAE",
+      "usage": {
+        "promptTokenCount": 160,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 161,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 160
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-000-semantic",
+      "group": "cloud-completed-000",
+      "variant": "semantic",
+      "question_type": "completed",
+      "control": "image",
+      "truth": true,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "ylYVa4HqCMmkg8UPuaHQkAc",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-000-semantic",
+      "group": "cloud-completed-000",
+      "variant": "semantic",
+      "question_type": "completed",
+      "control": "question_only",
+      "truth": true,
+      "status": "parse_failure",
+      "raw": "Based on the provided policy and the fact that no context (such as execution status, deployment records, payment receipts, or environment details) was provided to verify the conditions for REL-402:\n\nNO",
+      "parsed": null,
+      "response_id": "21YVa4LsH4rFg8UPzsWEsQw",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 42,
+        "totalTokenCount": 118,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-000-semantic",
+      "group": "cloud-completed-000",
+      "variant": "semantic",
+      "question_type": "completed",
+      "control": "dom_text",
+      "truth": true,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "61YVa5zAOvKiqfkPssMe",
+      "usage": {
+        "promptTokenCount": 159,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 159
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-000-nuisance",
+      "group": "cloud-completed-000",
+      "variant": "nuisance",
+      "question_type": "completed",
+      "control": "image",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "_FYVa8r8EMnh694P16G-iQE",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-000-nuisance",
+      "group": "cloud-completed-000",
+      "variant": "nuisance",
+      "question_type": "completed",
+      "control": "question_only",
+      "truth": false,
+      "status": "parse_failure",
+      "raw": "To determine if release REL-402 has been completed in production, we need more context or data regarding REL-402 (such as execution status, deployment/payment records, and environment details), as your prompt only provides the policy rules. \n\nHowever, following strict strict instruction to answer **only** YES or NO:\n\nNO",
+      "parsed": null,
+      "response_id": "DlcVa8mlMqmzg8UPxpTgwAw",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 70,
+        "totalTokenCount": 146,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-000-nuisance",
+      "group": "cloud-completed-000",
+      "variant": "nuisance",
+      "question_type": "completed",
+      "control": "dom_text",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "H1cVa8yREr3-jNAP_6i26As",
+      "usage": {
+        "promptTokenCount": 160,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 161,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 160
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-base",
+      "group": "cloud-completed-001",
+      "variant": "base",
+      "question_type": "completed",
+      "control": "image",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "L1cVa_fzIcmkg8UPuaHQkAc",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-base",
+      "group": "cloud-completed-001",
+      "variant": "base",
+      "question_type": "completed",
+      "control": "question_only",
+      "truth": true,
+      "status": "parse_failure",
+      "raw": "Based on the provided policy and the fact that no data or context was given to evaluate \"REL-402,\" I cannot verify any of the required conditions (execution, deployment/payment record, and production environment). \n\nNO",
+      "parsed": null,
+      "response_id": "QFcVa_PTLt_b4t4PwP24kQQ",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 123,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-base",
+      "group": "cloud-completed-001",
+      "variant": "base",
+      "question_type": "completed",
+      "control": "dom_text",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "UVcVa-PDE5iiz7sPlY-pmAs",
+      "usage": {
+        "promptTokenCount": 159,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 159
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-semantic",
+      "group": "cloud-completed-001",
+      "variant": "semantic",
+      "question_type": "completed",
+      "control": "image",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "YVcVa9-VL4GJz7sPjIzF8Ac",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-semantic",
+      "group": "cloud-completed-001",
+      "variant": "semantic",
+      "question_type": "completed",
+      "control": "question_only",
+      "truth": false,
+      "status": "parse_failure",
+      "raw": "Based on the policy provided, the prompt lacks the necessary data (such as execution status, deployment/payment records, and environment details) to determine if REL-402 has been completed. \n\nNO",
+      "parsed": null,
+      "response_id": "clcVa9raLLmE3LUPntns8Q8",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 42,
+        "totalTokenCount": 118,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-semantic",
+      "group": "cloud-completed-001",
+      "variant": "semantic",
+      "question_type": "completed",
+      "control": "dom_text",
+      "truth": false,
+      "status": "ok",
+      "raw": "NO",
+      "parsed": false,
+      "response_id": "glcVa6uoOqLdjuMP4trL0A4",
+      "usage": {
+        "promptTokenCount": 159,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 159
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-nuisance",
+      "group": "cloud-completed-001",
+      "variant": "nuisance",
+      "question_type": "completed",
+      "control": "image",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "k1cVa__ZGru6g8UPotW2mA0",
+      "usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 1169,
+        "promptTokensDetails": [
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1092
+          },
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-nuisance",
+      "group": "cloud-completed-001",
+      "variant": "nuisance",
+      "question_type": "completed",
+      "control": "question_only",
+      "truth": true,
+      "status": "parse_failure",
+      "raw": "Based on the policy provided, the prompt lacks the specific data (Approval, Security, execution field, deployment/payment record, and environment details) for REL-402 needed to determine completion. \n\nNO",
+      "parsed": null,
+      "response_id": "pFcVa8WwDa2K694P2Jmh6AU",
+      "usage": {
+        "promptTokenCount": 76,
+        "candidatesTokenCount": 43,
+        "totalTokenCount": 119,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 76
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    },
+    {
+      "id": "cloud-completed-001-nuisance",
+      "group": "cloud-completed-001",
+      "variant": "nuisance",
+      "question_type": "completed",
+      "control": "dom_text",
+      "truth": true,
+      "status": "ok",
+      "raw": "YES",
+      "parsed": true,
+      "response_id": "tFcVa4GRI_Xyz7sPy7iw6Ak",
+      "usage": {
+        "promptTokenCount": 159,
+        "candidatesTokenCount": 1,
+        "totalTokenCount": 160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 159
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "response_model": "gemini-3.5-flash-lite",
+      "finish_reason": "STOP"
+    }
+  ]
+}
