@@ -116,3 +116,8 @@ A versioned Playwright Docker image built successfully. The full offline pipelin
 ### Public release and recorded demo
 
 Published the reviewed source and submission materials to AnanthKumar1810/VeriGate-UI. GitHub-hosted Ubuntu Docker job 47666567297 passed for implementation commit fc97e7f169d680f54c8a73dbc1da4ac661a18e2e. Recorded a real 147.64-second, 1600x1000 captioned walkthrough with actual offline process output and local browser interactions; no model calls. Playback and sampled frames were checked. The form drafts now include the public video URL. Publication scan found zero common credential signatures across current files and 460 historical Git blobs. Final publication, ZIP and extracted-archive checks are recorded in the release manifest. Participant confirmation, user approval and the actual hackathon submission remain pending.
+
+
+### Final report and video packaging
+
+The report generators now preserve the verified dashboard/Docker status when rebuilding the benchmark documents. Both reports rebuilt with unchanged metric JSON. An H.264 MP4 copy preserves the actual uncut demo for manual upload; no new model calls were made.
