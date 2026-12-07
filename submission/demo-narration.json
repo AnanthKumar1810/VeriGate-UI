@@ -3,46 +3,52 @@
   "language": "English (India)",
   "segments": [
     {
-      "id": "01-problem",
-      "chapter": "THE PROBLEM",
-      "caption": "Can a model tell an allowed action from a completed one?",
-      "speech": "A release or payout may look ready while its approval, security check, or completion record says otherwise. VeriGate-UI tests whether a model reads the screen evidence before answering."
+      "id": "01-hook",
+      "chapter": "THE DECISION",
+      "caption": "PAY-407 is marked · checks pass · a blocking dialog changes the answer",
+      "speech": "This is the decision: PAY-407 is marked in a twelve-row payout table. QA and security pass, but a review dialog covers the button. Can it be clicked now? This is synthetic; no payment is sent."
     },
     {
-      "id": "02-factory",
-      "chapter": "THE TASK FACTORY",
-      "caption": "Matched cases · independent oracle · no hand-labelled shortcuts",
-      "speech": "Each balanced set keeps the same question. One screen changes a decisive fact; another only rearranges details. A separate rule checker verifies the expected answers."
+      "id": "02-oracle",
+      "chapter": "THE ORACLE",
+      "caption": "Typed state → browser render → separate declarative oracle",
+      "speech": "The factory builds typed state, renders a browser screen, and checks visible facts with a separate declarative oracle. It never imports generator policy. The oracle checks the target row, approvals, security, and whether a dialog blocks the action."
     },
     {
-      "id": "03-controls",
-      "chapter": "COMPARE THE INPUTS",
-      "caption": "The same case is tested with a full image, visible DOM text, and question only.",
-      "speech": "Compare this cloud release triplet: the question stays fixed, while approval changes in one screen. Each card shows saved Gemini answers from the image, visible page text, and question-only controls."
+      "id": "03-triplet",
+      "chapter": "THE MATCHED CASE",
+      "caption": "One question · base YES · semantic twin NO · nuisance twin YES",
+      "speech": "One question, three screens. Base: no blocker, YES. Semantic twin: one dialog, NO. Nuisance twin: rows reorder, YES. Model inputs omit labels and answers. Judges can reveal the reference after inspection."
     },
     {
-      "id": "04-interactions",
-      "chapter": "TEST THE INTERACTION",
-      "caption": "Selection marks move. A blocking dialog stops the primary action.",
-      "speech": "The GUI cases add dense tables, row selection, and blocking dialogs. Try a different row. These local simulations never deploy software or send payments."
+      "id": "04-interaction",
+      "chapter": "THE LIVE CHECK",
+      "caption": "The mark follows the row · the dialog intercepts · sandbox only",
+      "speech": "I move the mark from PAY-407 to PAY-408; radio and highlight follow. Returning restores the target. The dialog intercepts the primary click. I dismiss it; a harmless sandbox action runs. This is browser behavior, not agent autonomy."
     },
     {
-      "id": "05-results",
-      "chapter": "READ THE RESULTS",
-      "caption": "432 core attempts · 54 GUI attempts · failures kept in the denominator",
-      "speech": "Across one hundred and forty-four core examples per control, image input was correct on ninety-eight, page text on eighty-four, and question only on twenty. The GUI image result was eighteen of eighteen across just six triplets. In this finance dialog, page text says NO while the reference says YES. That mismatch counts as a wrong answer."
+      "id": "05-model-errors",
+      "chapter": "THE MODEL EVIDENCE",
+      "caption": "Compare saved predictions with the independent answer",
+      "speech": "Saved Gemini outputs: image answers YES on base and NO on dialog; both match the reference. DOM text answers NO then YES; both are wrong. Question-only says YES twice; one is lucky. Same prompt; auditable contrast."
     },
     {
-      "id": "06-replay",
-      "chapter": "REPLAY OFFLINE",
-      "caption": "One click reruns tests, browser audits, mutations, and answer-free exports.",
-      "speech": "Run offline verification here or with Docker. It removes API keys, makes no model calls, and preserves these saved responses."
+      "id": "06-results",
+      "chapter": "THE RESULTS",
+      "caption": "Separate protocols · parse failures included · small GUI sample disclosed",
+      "speech": "Core: image 98/144, DOM text 84, question-only 20; the latter has 111 strict-format failures counted wrong. Core spans four cloud and finance task families. GUI is separate: image 18/18 across six triplets. Descriptive only, not broad reliability."
     },
     {
-      "id": "07-handoff",
-      "chapter": "YOUR REVIEW PATH",
-      "caption": "Start the local console · choose a triplet · inspect · reveal · verify",
-      "speech": "Start the judge console at localhost port eighty-seven sixty-five. Browse, compare, reveal, and verify. This is a synthetic benchmark, not financial compliance software or an autonomous agent."
+      "id": "07-replay",
+      "chapter": "THE REPLAY",
+      "caption": "34 tests · 162 screenshot audits · 30 injected faults · no model calls",
+      "speech": "Offline replay passed 34 tests, audited 144 core and 18 GUI screenshots, caught 30 injected faults. No model key or network. Raw responses and failure categories let judges diagnose, rather than read a single score."
+    },
+    {
+      "id": "08-handoff",
+      "chapter": "JUDGE HANDOFF",
+      "caption": "Select · inspect · compare · reveal · rerun",
+      "speech": "Open the console, select the finance triplet, compare controls, reveal the independent reference, rerun checks. Judges need no model key. Screens are synthetic and answers static; this is not a financial product or computer-use agent."
     }
   ]
 }

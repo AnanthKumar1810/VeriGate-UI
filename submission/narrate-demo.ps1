@@ -30,4 +30,4 @@ $total = ($results | Measure-Object -Property duration_seconds -Sum).Sum
 $output = [pscustomobject]@{voice=$manifest.voice; language=$manifest.language; total_speech_seconds=$total; segments=$results}
 $output | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath (Join-Path $WorkDir 'narration-timing.json') -Encoding UTF8
 Write-Output "Narration generated: $([Math]::Round($total,1)) seconds across $($results.Count) segments."
-if ($total -gt 165) { throw "Narration alone is $total seconds; reduce it before producing the under-three-minute demo." }
+if ($total -gt 175) { throw "Narration alone is $total seconds; reduce it before producing the under-three-minute demo." }

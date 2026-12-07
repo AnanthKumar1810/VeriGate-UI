@@ -1,5 +1,5 @@
 {
-  "duration_seconds": 109.87,
+  "duration_seconds": 167.51,
   "width": 1600,
   "height": 900,
   "container": "MP4",
@@ -9,13 +9,20 @@
   "decoded_full_file": true,
   "sampled_timeline_seconds": [
     0,
-    30,
-    68,
-    105
+    60,
+    80,
+    105,
+    155,
+    167
   ],
   "sampled_frames_visually_reviewed": [
-    "delivered-000.png",
-    "delivered-068.png"
+    "final-000.png",
+    "final-060.png",
+    "final-080.png",
+    "final-155.png",
+    "final-167.png"
   ],
-  "new_model_calls": 0
+  "new_model_calls": 0,
+  "offline_verification_exit_code": 0,
+  "offline_verification_elapsed_seconds": 78
 }

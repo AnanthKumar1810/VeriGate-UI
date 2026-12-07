@@ -4,13 +4,16 @@ A deterministic synthetic visual task factory for checking action eligibility an
 
 ## Judge console
 
-Start a local browser interface that makes the project easier to inspect:
+Start the local browser interface. On Windows, use the launcher so it checks for Python and tells you when the server is ready:
 
 ```powershell
-python judge_console.py
+npm ci
+.\start-verigate.ps1
 ```
 
-Open `http://127.0.0.1:8765`. The console provides a guided case browser for all 54 triplets, side-by-side screenshots, the three saved Gemini controls, a deliberate reference-answer reveal, links to the reports and submission materials, and a button that replays the complete offline verification. It binds to the local computer only, uses no external web fonts or services, strips model credentials from the verification child process, and makes no model calls. See [JUDGE_GUIDE.md](JUDGE_GUIDE.md) for a reviewer walkthrough.
+When the terminal says **Judge console ready**, open `http://127.0.0.1:8765/`. Keep the terminal open while testing. If the browser says **connection refused**, the server has stopped or did not start; read the terminal error. If Python is installed outside PATH, pass its executable with `-PythonPath "C:\path\to\python.exe"`. On macOS or Linux, run `python3 judge_console.py` after installing Python 3.11+.
+
+The console provides a guided case browser for all 54 triplets, side-by-side screenshots, the three saved Gemini controls, a deliberate reference-answer reveal, links to the reports and submission materials, and a button that replays the complete offline verification. It binds to the local computer only, uses no external web fonts or services, strips model credentials from the verification child process, and makes no model calls. See [JUDGE_GUIDE.md](JUDGE_GUIDE.md) for a reviewer walkthrough.
 
 Requires Python 3.11+ and Node 20+ with the project’s locked Playwright dependency installed (`npm ci`).
 
