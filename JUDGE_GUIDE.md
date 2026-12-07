@@ -5,7 +5,7 @@
 1. Install the locked browser dependency once: `npm ci`.
 2. On Windows, start the local console with `.\start-verigate.ps1`; on macOS or Linux, use `python3 judge_console.py`. Python 3.11+ is required.
 3. Wait for **Judge console ready**, keep the terminal open, then open `http://127.0.0.1:8765/` in a browser. A connection-refused page means the server is not running; check the terminal message.
-4. Browse a cloud or finance triplet. Compare the base, semantic-change, and nuisance screens; the question stays fixed across all three.
+4. Select **Evidence explorer** from the operations workspace, then browse a cloud or finance triplet. Compare the base, semantic-change, and nuisance screens; the question stays fixed across all three.
 5. Inspect the saved image, DOM-text, and question-only Gemini responses beneath each screen. Use **Reveal reference** only after forming your own expected answer.
 6. In the dense GUI extension, open a row-selection or modal case’s **interactive screen**. Select another row or dismiss the dialog to see the browser interaction.
 7. Select **Run full offline verification** to replay generation, rendering, screenshots, browser interactions, mutations, tests, and public exports.
