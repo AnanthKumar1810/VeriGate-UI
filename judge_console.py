@@ -2,6 +2,9 @@
 from __future__ import annotations
 
 import argparse
+import secrets
+from http.cookies import SimpleCookie
+from verigate.workspace import Workspace
 import json
 import os
 import subprocess
@@ -153,6 +156,7 @@ def start_check(root: Path = ROOT):
 
 def make_handler(root: Path = ROOT):
     root = root.resolve()
+    workspace = Workspace(root / "workspace.sqlite3")
 
     class Handler(BaseHTTPRequestHandler):
         server_version = "VeriGateJudge/1.0"
@@ -165,16 +169,37 @@ def make_handler(root: Path = ROOT):
             self.send_header("Content-Type", mime)
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Cache-Control", "no-store")
+            if getattr(self, "new_session", None):
+                self.send_header("Set-Cookie", f"verigate_session={self.new_session}; HttpOnly; SameSite=Strict; Path=/")
             self.end_headers()
             self.wfile.write(body)
 
         def _json(self, payload, status=200):
             self._send(json.dumps(payload, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8", status)
 
+        def session(self):
+            cookie = SimpleCookie()
+            try:
+                cookie.load(self.headers.get("Cookie", ""))
+                value = cookie.get("verigate_session")
+                value = value.value if value else ""
+            except Exception:
+                value = ""
+            if len(value) != 48 or any(c not in "0123456789abcdef" for c in value):
+                value = secrets.token_hex(24)
+                self.new_session = value
+            return value
+
         def do_GET(self):
             parsed = urlparse(self.path)
             path = unquote(parsed.path)
-            if path == "/" or path == "/judge_console.html":
+            if path in {"/", "/app"}:
+                self._file(root / "workspace.html", "text/html; charset=utf-8")
+            elif path in {"/workspace.css", "/workspace.js"}:
+                self._file(root / path[1:], "text/css; charset=utf-8" if path.endswith("css") else "text/javascript; charset=utf-8")
+            elif path == "/api/workspace":
+                self._json(workspace.apply(self.session()))
+            elif path in {"/evidence", "/judge_console.html"}:
                 self._file(root / "judge_console.html", "text/html; charset=utf-8")
             elif path == "/judge_console.js":
                 self._file(root / "judge_console.js", "text/javascript; charset=utf-8")
@@ -220,6 +245,22 @@ def make_handler(root: Path = ROOT):
                 self._json({"error": "Not found"}, 404)
 
         def do_POST(self):
+            if urlparse(self.path).path == "/api/workspace":
+                origin = self.headers.get("Origin")
+                if origin and origin != f"http://{self.headers.get('Host')}":
+                    self._json({"error": "Cross-origin requests are not accepted"}, 403)
+                    return
+                try:
+                    length = int(self.headers.get("Content-Length", "0"))
+                    if not 0 < length <= 8192:
+                        raise ValueError("Request must contain a JSON object under 8 KB.")
+                    payload = json.loads(self.rfile.read(length))
+                    if not isinstance(payload, dict):
+                        raise ValueError("Expected a JSON object.")
+                    self._json(workspace.apply(self.session(), payload))
+                except (ValueError, UnicodeDecodeError) as exc:
+                    self._json({"error": str(exc)}, 400)
+                return
             if urlparse(self.path).path != "/api/run-checks":
                 self._json({"error": "Not found"}, 404)
                 return

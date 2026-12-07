@@ -2,6 +2,26 @@
 
 A deterministic synthetic visual task factory for checking action eligibility and observed completion in cloud release and finance payout consoles.
 
+## Interactive operations workspace
+
+The homepage is a working local prototype with cloud releases, finance payouts, record creation, search, status filters, review dialogs, policy gates, execution confirmation, JSON exports, and a persistent activity log. Start it with `python3 judge_console.py` (Windows: `python judge_console.py`) and open `http://127.0.0.1:8765/`.
+
+State is stored in the ignored `workspace.sqlite3` file, isolated by a browser-session cookie. Refresh retains records; each browser session has its own workspace. No cloud deployment or real payment is performed. Both gates are enforced on the server; completed records are immutable. Reset restores only that browser workspace. The frozen benchmark files and model responses remain unchanged.
+
+Manual walkthrough:
+
+1. Review **Identity service**. Deployment is blocked until Security passes.
+2. Check Security, deploy, and confirm. The record becomes **Complete** in **Production**.
+3. Refresh and check the Activity log: the recorded execution persists.
+4. Create a release. It starts with both checks pending; pass them to enable execution.
+5. Switch to Finance payouts and repeat with a payout. Search, status filters, and JSON export work in both domains.
+6. Open **Evidence explorer** to inspect the 54 existing benchmark triplets and offline verification.
+7. Use **Reset demo workspace** when you want the original sample records again.
+
+Validation: `python3 -m unittest discover -s tests -v`; browser workflow checks: `node verify-workspace.cjs`. Install Chromium once using `npx playwright install chromium`, or set `CHROMIUM_PATH` to an installed executable. `VERIGATE_URL` optionally changes the test server address. Browser tests exercise disposable session data.
+
+This is a local manual-testing prototype, without production authentication, real cloud/payment integrations, or a live model runner.
+
 ## Judge console
 
 Start the local browser interface. On Windows, use the launcher so it checks for Python and tells you when the server is ready:

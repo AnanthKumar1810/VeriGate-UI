@@ -8,3 +8,7 @@ node_modules/
 *.zip
 submission/evidence/recording/
 work/
+
+# Local prototype state
+workspace.sqlite3*
+node_modules/
