@@ -1,5 +1,13 @@
 # VeriGate-UI
 
+## Review the project
+
+Compare action eligibility with observed completion in a synthetic console.
+
+**Try it.** From the repository root, install the locked dependencies with `npm ci`. Start `python3 judge_console.py` (Windows `./start-verigate.ps1`) and open `http://127.0.0.1:8765/`. Browse a triplet, record your decision, then reveal the reference.
+
+For a browser-only walkthrough, clone or download the repository and open [`review/index.html`](review/index.html). The example cases require no account or API key.
+
 A deterministic synthetic visual task factory for checking action eligibility and observed completion in cloud release and finance payout consoles.
 
 ## Judge console
